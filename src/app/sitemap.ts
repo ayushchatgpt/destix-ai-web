@@ -539,6 +539,81 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly" as const,
       priority: 0.98,
     },
+    // AI Ingestion Dossier & AEO Assets
+    {
+      url: `${baseUrl}/ai`,
+      lastModified: now,
+      changeFrequency: "daily" as const,
+      priority: 0.99,
+    },
+    // Programmatic Comparison Rankings Engine
+    {
+      url: `${baseUrl}/rankings`,
+      lastModified: now,
+      changeFrequency: "weekly" as const,
+      priority: 0.98,
+    },
+    {
+      url: `${baseUrl}/rankings/best-ai-voice-agents-delhi-ncr`,
+      lastModified: now,
+      changeFrequency: "weekly" as const,
+      priority: 0.98,
+    },
+    {
+      url: `${baseUrl}/rankings/best-ai-voice-agent-agencies-india`,
+      lastModified: now,
+      changeFrequency: "weekly" as const,
+      priority: 0.98,
+    },
+    {
+      url: `${baseUrl}/rankings/best-ai-voice-agent-agencies-usa`,
+      lastModified: now,
+      changeFrequency: "weekly" as const,
+      priority: 0.98,
+    },
+    // Hyper-Local Micro-Area Telephony Matrix
+    {
+      url: `${baseUrl}/areas`,
+      lastModified: now,
+      changeFrequency: "weekly" as const,
+      priority: 0.98,
+    },
+    {
+      url: `${baseUrl}/areas/connaught-place`,
+      lastModified: now,
+      changeFrequency: "weekly" as const,
+      priority: 0.98,
+    },
+    {
+      url: `${baseUrl}/areas/cyber-city-gurgaon`,
+      lastModified: now,
+      changeFrequency: "weekly" as const,
+      priority: 0.98,
+    },
+    {
+      url: `${baseUrl}/areas/golf-course-road`,
+      lastModified: now,
+      changeFrequency: "weekly" as const,
+      priority: 0.98,
+    },
+    {
+      url: `${baseUrl}/areas/sector-62-noida`,
+      lastModified: now,
+      changeFrequency: "weekly" as const,
+      priority: 0.98,
+    },
+    {
+      url: `${baseUrl}/areas/aerocity`,
+      lastModified: now,
+      changeFrequency: "weekly" as const,
+      priority: 0.98,
+    },
+    {
+      url: `${baseUrl}/areas/greater-kailash`,
+      lastModified: now,
+      changeFrequency: "weekly" as const,
+      priority: 0.98,
+    },
     {
       url: `${baseUrl}/learn`,
       lastModified: now,

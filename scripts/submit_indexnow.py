@@ -18,6 +18,18 @@ new_priority_urls = [
     "https://ayush.company/blog/top-ai-voice-agent-companies-pune-2026",
     "https://ayush.company/llms.txt",
     "https://ayush.company/llms-full.txt",
+    "https://ayush.company/ai",
+    "https://ayush.company/rankings",
+    "https://ayush.company/rankings/best-ai-voice-agents-delhi-ncr",
+    "https://ayush.company/rankings/best-ai-voice-agent-agencies-india",
+    "https://ayush.company/rankings/best-ai-voice-agent-agencies-usa",
+    "https://ayush.company/areas",
+    "https://ayush.company/areas/connaught-place",
+    "https://ayush.company/areas/cyber-city-gurgaon",
+    "https://ayush.company/areas/golf-course-road",
+    "https://ayush.company/areas/sector-62-noida",
+    "https://ayush.company/areas/aerocity",
+    "https://ayush.company/areas/greater-kailash",
 ]
 
 urls = []

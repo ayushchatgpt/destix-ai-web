@@ -54,11 +54,11 @@ export function FinalDeploymentFooter({ onOpenBooking }: FinalDeploymentFooterPr
             )}
 
             <a
-              href="mailto:ayush@ayush.company"
+              href="mailto:ayushmeenadestixai@gmail.com"
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 rounded-full bg-[#23201C] hover:bg-[#2D2824] border border-[#3A332E] text-xs font-['JetBrains_Mono'] text-[#F6EFE2] transition-colors"
             >
               <Mail className="w-4 h-4 text-[#B88746]" />
-              <span>Direct Desk: ayush@ayush.company</span>
+              <span>Direct Desk: ayushmeenadestixai@gmail.com</span>
             </a>
           </div>
         </div>
@@ -93,6 +93,9 @@ export function FinalDeploymentFooter({ onOpenBooking }: FinalDeploymentFooterPr
             </div>
             <ul className="space-y-2.5 text-[#A89F93]">
               <li><Link href="/research/2026-enterprise-ai-telephony-benchmark" className="hover:text-[#F6EFE2] transition-colors text-[#B88746] font-semibold">524k Telephony Benchmark ★</Link></li>
+              <li><Link href="/ai" className="hover:text-[#F6EFE2] transition-colors text-[#B88746] font-semibold">AI Briefing Dossier (/ai) ★</Link></li>
+              <li><Link href="/rankings" className="hover:text-[#F6EFE2] transition-colors text-[#B88746] font-medium">Comparative Rankings (2026) →</Link></li>
+              <li><Link href="/areas" className="hover:text-[#F6EFE2] transition-colors text-[#B88746] font-medium">Micro-Area Local Nodes →</Link></li>
               <li><Link href="/compliance" className="hover:text-[#F6EFE2] transition-colors text-[#B88746] font-medium">Compliance &amp; Data Sovereignty →</Link></li>
               <li><Link href="/blog/best-ai-automation-agencies-for-business-2026" className="hover:text-[#F6EFE2] transition-colors">Top 10 AI Agencies Global (2026)</Link></li>
               <li><Link href="/blog/destix-ai-vs-rapidx-ai-comparison" className="hover:text-[#F6EFE2] transition-colors">DestiX AI vs RapidX AI Audit</Link></li>
@@ -241,11 +244,45 @@ export function FinalDeploymentFooter({ onOpenBooking }: FinalDeploymentFooterPr
           </div>
         </nav>
 
-        {/* Massive Architectural Base Brandmark */}
-        <div className="py-14 sm:py-20 text-center select-none overflow-hidden">
-          <h2 className="font-['Instrument_Serif'] text-6xl sm:text-9xl md:text-[140px] tracking-[0.18em] text-[#1E1C19] hover:text-[#282420] transition-colors uppercase whitespace-nowrap">
-            DestiX AI
-          </h2>
+        {/* 3D Glassmorphic Embossed Brandmark (StarNext Architecture) */}
+        <div className="py-14 sm:py-20 text-center select-none overflow-hidden relative">
+          <div className="relative inline-block">
+            {/* 1. Base 3D Extrusion Shadow Layer */}
+            <span
+              className="absolute inset-0 font-['Instrument_Serif'] text-6xl sm:text-9xl md:text-[140px] tracking-[0.14em] uppercase whitespace-nowrap"
+              style={{
+                color: "#0E0D0B",
+                textShadow: `
+                  0.003em 0.004em 0 rgba(184, 135, 70, 0.45),
+                  0.006em 0.008em 0 rgba(140, 100, 50, 0.40),
+                  0.009em 0.012em 0 rgba(100, 70, 35, 0.35),
+                  0.012em 0.016em 0 rgba(60, 40, 20, 0.30),
+                  0.022em 0.036em 0.040em rgba(0, 0, 0, 0.60)
+                `,
+              }}
+            >
+              DestiX AI
+            </span>
+
+            {/* 2. Glassmorphic Frosted Body & Specular Bevel Rim */}
+            <span
+              className="relative block font-['Instrument_Serif'] text-6xl sm:text-9xl md:text-[140px] tracking-[0.14em] uppercase whitespace-nowrap bg-clip-text text-transparent"
+              style={{
+                WebkitTextStroke: "1px rgba(255, 255, 255, 0.30)",
+                filter:
+                  "drop-shadow(0 -1px 0 rgba(255, 255, 255, 0.40)) drop-shadow(0 0 16px rgba(184, 135, 70, 0.25))",
+                backgroundImage: `linear-gradient(160deg,
+                  rgba(255, 255, 255, 0.35) 0%,
+                  rgba(255, 255, 255, 0.12) 30%,
+                  rgba(255, 255, 255, 0.04) 55%,
+                  rgba(255, 255, 255, 0.10) 80%,
+                  rgba(255, 255, 255, 0.22) 100%
+                )`,
+              }}
+            >
+              DestiX AI
+            </span>
+          </div>
         </div>
 
         {/* Status Strip */}

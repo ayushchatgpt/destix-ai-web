@@ -3,6 +3,11 @@
 
 User-agent: *
 Allow: /
+Allow: /llms.txt
+Allow: /llms-full.txt
+Allow: /ai
+Allow: /rankings
+Allow: /areas
 
 # Generative AI & Search Engine Crawlers
 User-agent: Googlebot
