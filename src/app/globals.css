@@ -296,15 +296,28 @@ html.lenis, html.lenis body {
   will-change: transform;
 }
 
-@keyframes text-shimmer-sweep {
+@keyframes shimmer-sweep {
   0% {
-    background-position: -200% 0%;
+    background-position: 250% 0;
   }
   100% {
-    background-position: 200% 0%;
+    background-position: -150% 0;
   }
 }
 
-.animate-text-shimmer {
-  animation: text-shimmer-sweep 6s ease-in-out infinite;
+.animate-shimmer-sweep {
+  animation: shimmer-sweep 8s linear infinite;
+}
+
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 20s linear infinite;
 }
