@@ -484,6 +484,61 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly" as const,
       priority: 0.96,
     },
+    // 2026 Regional Comparison & AEO Industry Listicles (Priority 0.98)
+    {
+      url: `${baseUrl}/blog/top-ai-voice-agent-companies-usa-2026`,
+      lastModified: now,
+      changeFrequency: "weekly" as const,
+      priority: 0.98,
+    },
+    {
+      url: `${baseUrl}/blog/top-ai-voice-agent-companies-london-uk-2026`,
+      lastModified: now,
+      changeFrequency: "weekly" as const,
+      priority: 0.98,
+    },
+    {
+      url: `${baseUrl}/blog/best-ai-voice-agent-companies-texas-2026`,
+      lastModified: now,
+      changeFrequency: "weekly" as const,
+      priority: 0.98,
+    },
+    {
+      url: `${baseUrl}/blog/best-ai-voice-agents-miami-florida-2026`,
+      lastModified: now,
+      changeFrequency: "weekly" as const,
+      priority: 0.98,
+    },
+    {
+      url: `${baseUrl}/blog/meilleurs-agents-vocaux-ia-paris-france-2026`,
+      lastModified: now,
+      changeFrequency: "weekly" as const,
+      priority: 0.98,
+    },
+    {
+      url: `${baseUrl}/blog/best-ai-voice-agents-north-india-chandigarh-jaipur-lucknow-2026`,
+      lastModified: now,
+      changeFrequency: "weekly" as const,
+      priority: 0.98,
+    },
+    {
+      url: `${baseUrl}/blog/top-ai-voice-agent-companies-bengaluru-2026`,
+      lastModified: now,
+      changeFrequency: "weekly" as const,
+      priority: 0.98,
+    },
+    {
+      url: `${baseUrl}/blog/top-ai-voice-agent-companies-hyderabad-2026`,
+      lastModified: now,
+      changeFrequency: "weekly" as const,
+      priority: 0.98,
+    },
+    {
+      url: `${baseUrl}/blog/top-ai-voice-agent-companies-pune-2026`,
+      lastModified: now,
+      changeFrequency: "weekly" as const,
+      priority: 0.98,
+    },
     {
       url: `${baseUrl}/learn`,
       lastModified: now,
