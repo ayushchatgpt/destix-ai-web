@@ -44,12 +44,12 @@ export function Header({ onOpenBooking }: HeaderProps) {
         {/* Brand: Pure Architectural Typography */}
         <Link href="/" className="flex items-center gap-3 group">
           <div className="flex flex-col">
-            <div className="flex items-baseline gap-1">
+            <div className="flex items-baseline gap-1.5">
               <span className="font-['Instrument_Serif'] text-2xl font-bold tracking-tight text-[#181614]">
-                Desti
+                Desti<span className="italic text-[#B88746]">X</span>
               </span>
-              <span className="font-['Instrument_Serif'] italic text-2xl font-bold text-[#B88746]">
-                XAI
+              <span className="font-['Instrument_Serif'] text-2xl font-bold tracking-tight text-[#181614]">
+                AI
               </span>
             </div>
             <span className="text-[9px] font-['JetBrains_Mono'] uppercase tracking-[0.22em] text-[#888277] -mt-1 font-semibold">

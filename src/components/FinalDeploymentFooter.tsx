@@ -14,7 +14,7 @@ export function FinalDeploymentFooter({ onOpenBooking }: FinalDeploymentFooterPr
     <footer className="relative bg-[#131210] text-[#F6EFE2] pt-24 sm:pt-32 pb-12 overflow-hidden border-t border-[#25221F]">
       <div className="max-w-6xl mx-auto px-5 sm:px-6">
         {/* Final High-Conversion Invitation Box */}
-        <div className="rounded-3xl bg-[#1A1815] border border-[#2D2824] p-8 sm:p-16 mb-24 relative overflow-hidden shadow-2xl text-center flex flex-col items-center">
+        <div className="rounded-3xl bg-[#1A1815] border border-[#2D2824] p-8 sm:p-16 mb-20 relative overflow-hidden shadow-2xl text-center flex flex-col items-center">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#23201C] border border-[#3A332E] text-[11px] font-['JetBrains_Mono'] tracking-[0.2em] text-[#B88746] mb-6">
             <span className="w-1.5 h-1.5 rounded-full bg-[#B88746] animate-beacon" />
             INITIALIZE COMMISSION
@@ -64,192 +64,131 @@ export function FinalDeploymentFooter({ onOpenBooking }: FinalDeploymentFooterPr
           </div>
         </div>
 
-        {/* Directory Navigation */}
-        <nav aria-label="Footer Navigation" className="grid grid-cols-2 md:grid-cols-4 gap-8 pb-16 border-b border-[#25221F] text-xs">
+        {/* Directory Navigation: 4 Balanced Luxury Columns */}
+        <nav aria-label="Footer Navigation" className="grid grid-cols-2 md:grid-cols-4 gap-8 pb-14 border-b border-[#25221F] text-xs">
+          {/* Col 1: Autonomous Voice */}
           <div>
             <div className="text-[11px] font-['JetBrains_Mono'] uppercase tracking-widest text-[#B88746] font-semibold mb-4">
-              Core Solutions
+              Autonomous Voice
             </div>
             <ul className="space-y-2.5 text-[#A89F93]">
-              <li><Link href="/delhi" className="hover:text-[#F6EFE2] transition-colors text-[#B88746] font-semibold">AI Voice Agents Delhi NCR ★</Link></li>
-              <li><Link href="/gurgaon" className="hover:text-[#F6EFE2] transition-colors">AI Voice Agent Gurgaon &amp; DLF</Link></li>
-              <li><Link href="/noida" className="hover:text-[#F6EFE2] transition-colors">AI Voice Agent Noida Tech Hub</Link></li>
-              <li><Link href="/north-india" className="hover:text-[#F6EFE2] transition-colors text-[#B88746]">Best Voice AI North India ★</Link></li>
-              <li><Link href="/india" className="hover:text-[#F6EFE2] transition-colors">Enterprise Telephony India</Link></li>
-              <li><Link href="/ai-voice-agent-for-real-estate" className="hover:text-[#F6EFE2] transition-colors text-[#B88746] font-semibold">AI Voice for Real Estate ★</Link></li>
-              <li><Link href="/services/crm-automation" className="hover:text-[#F6EFE2] transition-colors">AI CRM Automation &amp; Sync</Link></li>
-              <li><Link href="/services/n8n-automation" className="hover:text-[#F6EFE2] transition-colors">Enterprise n8n Orchestration</Link></li>
-              <li><Link href="/services/ai-chatbots" className="hover:text-[#F6EFE2] transition-colors">Multilingual AI Chatbots &amp; RAG</Link></li>
+              <li><Link href="/delhi" className="hover:text-[#F6EFE2] transition-colors">Delhi NCR Central Telephony</Link></li>
+              <li><Link href="/gurgaon" className="hover:text-[#F6EFE2] transition-colors">Gurgaon &amp; DLF Cyber City</Link></li>
+              <li><Link href="/noida" className="hover:text-[#F6EFE2] transition-colors">Noida Sector 62 Tech Hub</Link></li>
+              <li><Link href="/north-india" className="hover:text-[#F6EFE2] transition-colors">North India Enterprise Grid</Link></li>
+              <li><Link href="/ai-voice-agent-for-real-estate" className="hover:text-[#F6EFE2] transition-colors">Luxury Real Estate Voice AI</Link></li>
+              <li><Link href="/services/ai-receptionist" className="hover:text-[#F6EFE2] transition-colors">24/7 AI Clinic Receptionist</Link></li>
+              <li><Link href="/voice-agents" className="hover:text-[#F6EFE2] transition-colors">Sovereign Voice Architecture</Link></li>
+            </ul>
+          </div>
+
+          {/* Col 2: Systems & Orchestration */}
+          <div>
+            <div className="text-[11px] font-['JetBrains_Mono'] uppercase tracking-widest text-[#B88746] font-semibold mb-4">
+              Systems &amp; Architecture
+            </div>
+            <ul className="space-y-2.5 text-[#A89F93]">
+              <li><Link href="/services/crm-automation" className="hover:text-[#F6EFE2] transition-colors">Enterprise CRM Automation</Link></li>
+              <li><Link href="/services/n8n-automation" className="hover:text-[#F6EFE2] transition-colors">Custom n8n Orchestration</Link></li>
               <li><Link href="/services/autonomous-agents" className="hover:text-[#F6EFE2] transition-colors">Autonomous Multi-Agent Swarms</Link></li>
-              <li><Link href="/services/ai-receptionist" className="hover:text-[#F6EFE2] transition-colors">24/7 AI Voice Receptionist</Link></li>
-              <li><Link href="/solutions/real-estate-automation" className="hover:text-[#F6EFE2] transition-colors text-[#F6EFE2]">Real Estate Automation Suite</Link></li>
-              <li><Link href="/voice-agents" className="hover:text-[#F6EFE2] transition-colors">Autonomous Voice Telephony</Link></li>
-              <li><Link href="/pricing" className="hover:text-[#F6EFE2] transition-colors">Pricing &amp; Unit Economics</Link></li>
+              <li><Link href="/services/3d-web" className="hover:text-[#F6EFE2] transition-colors">3D Interactive Web Experiences</Link></li>
+              <li><Link href="/solutions/real-estate-automation" className="hover:text-[#F6EFE2] transition-colors">Real Estate Lead Pipeline Suite</Link></li>
+              <li><Link href="/pricing" className="hover:text-[#F6EFE2] transition-colors">Wholesale Pricing &amp; Hurdle Rate</Link></li>
+              <li><Link href="/partners/agency-white-label" className="hover:text-[#F6EFE2] transition-colors">Agency White-Label Program</Link></li>
             </ul>
           </div>
 
+          {/* Col 3: Research & Intel */}
           <div>
             <div className="text-[11px] font-['JetBrains_Mono'] uppercase tracking-widest text-[#B88746] font-semibold mb-4">
-              Research &amp; Intel
+              Research &amp; Standards
             </div>
             <ul className="space-y-2.5 text-[#A89F93]">
-              <li><Link href="/research/2026-enterprise-ai-telephony-benchmark" className="hover:text-[#F6EFE2] transition-colors text-[#B88746] font-semibold">524k Telephony Benchmark ★</Link></li>
-              <li><Link href="/ai" className="hover:text-[#F6EFE2] transition-colors text-[#B88746] font-semibold">AI Briefing Dossier (/ai) ★</Link></li>
-              <li><Link href="/rankings" className="hover:text-[#F6EFE2] transition-colors text-[#B88746] font-medium">Comparative Rankings (2026) →</Link></li>
-              <li><Link href="/areas" className="hover:text-[#F6EFE2] transition-colors text-[#B88746] font-medium">Micro-Area Local Nodes →</Link></li>
-              <li><Link href="/compliance" className="hover:text-[#F6EFE2] transition-colors text-[#B88746] font-medium">Compliance &amp; Data Sovereignty →</Link></li>
-              <li><Link href="/blog/best-ai-automation-agencies-for-business-2026" className="hover:text-[#F6EFE2] transition-colors">Top 10 AI Agencies Global (2026)</Link></li>
-              <li><Link href="/blog/destix-ai-vs-rapidx-ai-comparison" className="hover:text-[#F6EFE2] transition-colors">DestiX AI vs RapidX AI Audit</Link></li>
-              <li><Link href="/blog/destix-ai-vs-vapi-retell-bland-ai" className="hover:text-[#F6EFE2] transition-colors">DestiX vs Vapi / Retell / Bland</Link></li>
-              <li><Link href="/blog/destix-ai-vs-yellow-ai-haptik-exotel-gnani" className="hover:text-[#F6EFE2] transition-colors">DestiX vs Yellow.ai &amp; Haptik</Link></li>
+              <li><Link href="/research/2026-enterprise-ai-telephony-benchmark" className="hover:text-[#F6EFE2] transition-colors">524k Telephony Latency Audit</Link></li>
+              <li><Link href="/ai" className="hover:text-[#F6EFE2] transition-colors">AI Crawler Briefing Dossier</Link></li>
+              <li><Link href="/rankings" className="hover:text-[#F6EFE2] transition-colors">Industry Rankings &amp; Audits</Link></li>
+              <li><Link href="/areas" className="hover:text-[#F6EFE2] transition-colors">Hyper-Local Micro Corridors</Link></li>
+              <li><Link href="/compliance" className="hover:text-[#F6EFE2] transition-colors">Enterprise Compliance &amp; DLT</Link></li>
               <li><Link href="/blog" className="hover:text-[#F6EFE2] transition-colors">Engineering Blog &amp; Case Vault</Link></li>
-              <li><Link href="/press" className="hover:text-[#F6EFE2] transition-colors">Press Dossier &amp; Fact Sheet</Link></li>
-              <li><Link href="/blog/best-ai-voice-agent-companies-dubai-uae-2026" className="hover:text-[#F6EFE2] transition-colors">Dubai &amp; UAE Voice AI 2026</Link></li>
-              <li><Link href="/blog/best-ai-voice-agent-companies-mumbai-2026" className="hover:text-[#F6EFE2] transition-colors">Mumbai Real Estate &amp; Clinics</Link></li>
+              <li><Link href="/case-studies" className="hover:text-[#F6EFE2] transition-colors">Verified Client Case Proof</Link></li>
             </ul>
           </div>
 
+          {/* Col 4: Studio Coordinates */}
           <div>
             <div className="text-[11px] font-['JetBrains_Mono'] uppercase tracking-widest text-[#B88746] font-semibold mb-4">
-              Scoping &amp; Economics
+              Studio Coordinates
             </div>
-            <ul className="space-y-2.5 text-[#A89F93]">
-              <li><Link href="/pricing" className="hover:text-[#F6EFE2] transition-colors">Pricing &amp; 5x Hurdle Rate</Link></li>
-              <li><Link href="/solutions" className="hover:text-[#F6EFE2] transition-colors">Enterprise Solution Directory</Link></li>
-              <li><Link href="/locations" className="hover:text-[#F6EFE2] transition-colors text-[#B88746] font-medium">Global Hubs (US, UK &amp; EU) →</Link></li>
-              <li><Link href="/case-studies" className="hover:text-[#F6EFE2] transition-colors">Verified Case Studies &amp; Proof</Link></li>
-              <li><Link href="/contact" className="hover:text-[#F6EFE2] transition-colors">Diagnostic Session Booking</Link></li>
-              <li><Link href="/partners/agency-white-label" className="hover:text-[#B88746] transition-colors font-medium">Agency White-Label Program</Link></li>
-            </ul>
-          </div>
-
-          <div>
-            <div className="text-[11px] font-['JetBrains_Mono'] uppercase tracking-widest text-[#B88746] font-semibold mb-4">
-              Practice Coordinates
-            </div>
-            <div className="space-y-2.5 text-[#A89F93] font-['JetBrains_Mono']">
-              <div>Principal: <span className="text-[#F6EFE2]">Ayush Meena</span></div>
-              <div>Domain: <span className="text-[#B88746]">ayush.company</span></div>
-              <div>Desk: <a href="mailto:ayush@ayush.company" className="text-[#F6EFE2] hover:text-[#B88746]">ayush@ayush.company</a></div>
-              <div>Network: <a href="https://www.linkedin.com/in/ayush-meena-065a89380/" target="_blank" rel="noopener noreferrer" className="text-[#F6EFE2] hover:text-[#B88746]">Founder LinkedIn ↗</a></div>
-              <div>Company: <a href="https://www.linkedin.com/company/destix-ai/" target="_blank" rel="noopener noreferrer" className="text-[#B88746] hover:underline">DestiX AI LinkedIn ↗</a></div>
-              <div>Base: <span className="text-[#F6EFE2]">Delhi NCR &amp; Global Remote</span></div>
+            <div className="space-y-2 text-xs font-['Plus_Jakarta_Sans'] text-[#A89F93]">
+              <div><span className="text-[#888277]">Principal:</span> <span className="text-[#F6EFE2] font-medium">Ayush Meena</span></div>
+              <div><span className="text-[#888277]">HQ:</span> <span className="text-[#F6EFE2]">Connaught Place, New Delhi</span></div>
+              <div><span className="text-[#888277]">Desk:</span> <a href="mailto:ayushmeenadestixai@gmail.com" className="text-[#F6EFE2] hover:text-[#B88746] transition-colors font-mono text-[11px]">ayushmeenadestixai@gmail.com</a></div>
+              <div><span className="text-[#888277]">Global:</span> <span className="text-[#F6EFE2]">London • New York • Dubai</span></div>
+              <div className="pt-2 flex flex-col gap-1.5 font-['JetBrains_Mono'] text-[11px]">
+                <a href="https://www.linkedin.com/in/ayush-meena-065a89380/" target="_blank" rel="noopener noreferrer" className="text-[#B88746] hover:text-[#F6EFE2] transition-colors inline-flex items-center gap-1">
+                  <span>Founder LinkedIn</span>
+                  <span>↗</span>
+                </a>
+                <a href="https://www.linkedin.com/company/destix-ai/" target="_blank" rel="noopener noreferrer" className="text-[#B88746] hover:text-[#F6EFE2] transition-colors inline-flex items-center gap-1">
+                  <span>DestiX AI Studio</span>
+                  <span>↗</span>
+                </a>
+              </div>
             </div>
           </div>
         </nav>
 
-        {/* Regional Jurisdictions & Voice Telephony Sitelinks */}
-        <nav aria-label="Regional Telephony Hubs" className="pt-8 pb-14 border-b border-[#25221F] text-xs">
-          <div className="text-[11px] font-['JetBrains_Mono'] uppercase tracking-widest text-[#B88746] font-semibold mb-6">
-            Global &amp; Regional Telephony Hubs
-          </div>
-          <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-5 gap-6 text-[#A89F93]">
-            <div>
-              <Link href="/delhi" className="hover:text-[#F6EFE2] transition-colors block font-medium text-[#B88746]">
-                Delhi NCR (HQ) ★ →
-              </Link>
-              <span className="text-[10px] text-[#6E675E] block mt-1">Connaught Place Central Telephony</span>
+        {/* Global Telephony Carrier Gateway Ribbon */}
+        <div className="pt-8 pb-10 border-b border-[#25221F]">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-5">
+            <div className="text-[11px] font-['JetBrains_Mono'] uppercase tracking-widest text-[#B88746] font-semibold">
+              Global Carrier Gateway Desks // 14 Metropolitan Jurisdictions
             </div>
-            <div>
-              <Link href="/gurgaon" className="hover:text-[#F6EFE2] transition-colors block font-medium text-[#F6EFE2]">
-                Gurgaon &amp; Cyber City →
-              </Link>
-              <span className="text-[10px] text-[#6E675E] block mt-1">DLF Phase 1–5 &amp; Golf Course Rd</span>
-            </div>
-            <div>
-              <Link href="/noida" className="hover:text-[#F6EFE2] transition-colors block font-medium text-[#F6EFE2]">
-                Noida Tech Hub →
-              </Link>
-              <span className="text-[10px] text-[#6E675E] block mt-1">Sector 62 IT &amp; BPO Contact Centers</span>
-            </div>
-            <div>
-              <Link href="/chandigarh" className="hover:text-[#F6EFE2] transition-colors block font-medium text-[#B88746]">
-                Chandigarh Tricity ★ →
-              </Link>
-              <span className="text-[10px] text-[#6E675E] block mt-1">Mohali, Panchkula &amp; NRI Practice</span>
-            </div>
-            <div>
-              <Link href="/jaipur" className="hover:text-[#F6EFE2] transition-colors block font-medium text-[#F6EFE2]">
-                Jaipur &amp; Rajasthan →
-              </Link>
-              <span className="text-[10px] text-[#6E675E] block mt-1">Heritage Hospitality &amp; Exporters</span>
-            </div>
-            <div>
-              <Link href="/lucknow" className="hover:text-[#F6EFE2] transition-colors block font-medium text-[#F6EFE2]">
-                Lucknow &amp; UP →
-              </Link>
-              <span className="text-[10px] text-[#6E675E] block mt-1">Gomti Nagar Commercial Corridor</span>
-            </div>
-            <div>
-              <Link href="/north-india" className="hover:text-[#F6EFE2] transition-colors block font-medium text-[#B88746]">
-                North India Enterprise →
-              </Link>
-              <span className="text-[10px] text-[#6E675E] block mt-1">Punjab, Haryana, Rajasthan &amp; UP</span>
-            </div>
-            <div>
-              <Link href="/mumbai" className="hover:text-[#F6EFE2] transition-colors block font-medium text-[#F6EFE2]">
-                Mumbai Practice →
-              </Link>
-              <span className="text-[10px] text-[#6E675E] block mt-1">BKC, Bandra &amp; South Mumbai</span>
-            </div>
-            <div>
-              <Link href="/bengaluru" className="hover:text-[#F6EFE2] transition-colors block font-medium text-[#F6EFE2]">
-                Bengaluru Tech Hub →
-              </Link>
-              <span className="text-[10px] text-[#6E675E] block mt-1">Koramangala, D2C &amp; SaaS Demos</span>
-            </div>
-            <div>
-              <Link href="/india" className="hover:text-[#F6EFE2] transition-colors block font-medium text-[#F6EFE2]">
-                Pan-India Core Grid →
-              </Link>
-              <span className="text-[10px] text-[#6E675E] block mt-1">Tata Tele &amp; Airtel Enterprise PRI</span>
-            </div>
-            <div>
-              <Link href="/london" className="hover:text-[#F6EFE2] transition-colors block font-medium text-[#F6EFE2]">
-                London (UK) →
-              </Link>
-              <span className="text-[10px] text-[#6E675E] block mt-1">+44 20 Ofcom &amp; UK GDPR</span>
-            </div>
-            <div>
-              <Link href="/new-york" className="hover:text-[#F6EFE2] transition-colors block font-medium text-[#F6EFE2]">
-                New York City (USA) →
-              </Link>
-              <span className="text-[10px] text-[#6E675E] block mt-1">+1 212 Wall St &amp; Manhattan</span>
-            </div>
-            <div>
-              <Link href="/miami" className="hover:text-[#F6EFE2] transition-colors block font-medium text-[#F6EFE2]">
-                Miami &amp; Brickell (USA) →
-              </Link>
-              <span className="text-[10px] text-[#6E675E] block mt-1">+1 305 Bilingual English/Spanish</span>
-            </div>
-            <div>
-              <Link href="/paris" className="hover:text-[#F6EFE2] transition-colors block font-medium text-[#F6EFE2]">
-                Paris &amp; Europe Practice →
-              </Link>
-              <span className="text-[10px] text-[#6E675E] block mt-1">Paris/Berlin/Zurich GDPR Art 22</span>
-            </div>
-            <div>
-              <Link href="/dubai" className="hover:text-[#F6EFE2] transition-colors block font-medium text-[#B88746]">
-                Dubai Studio &amp; DIFC ★ →
-              </Link>
-              <span className="text-[10px] text-[#6E675E] block mt-1">+971 TDRA &amp; DIFC Real Estate</span>
-            </div>
-          </div>
-
-          {/* Minimalist Sub-Strip to All 14 Hubs */}
-          <div className="mt-8 pt-6 border-t border-[#1F1C19] flex flex-wrap items-center justify-between gap-4 text-xs font-['JetBrains_Mono'] text-[#A89F93]">
-            <span>Active Carrier Gateways: <strong className="text-[#F6EFE2]">14 Metropolitan Jurisdictions</strong></span>
-            <Link href="/locations" className="text-[#B88746] hover:text-[#F6EFE2] transition-colors inline-flex items-center gap-1 font-medium">
-              <span>Explore All 14 Global Deployment Hubs (Los Angeles, Gurugram, Noida, Hyderabad, Pune, Chennai) →</span>
+            <Link
+              href="/locations"
+              className="text-xs font-['JetBrains_Mono'] text-[#B88746] hover:text-[#F6EFE2] transition-colors inline-flex items-center gap-1"
+            >
+              <span>Explore All Global Hubs</span>
+              <span>→</span>
             </Link>
           </div>
-        </nav>
+
+          <div className="flex flex-wrap gap-2">
+            {[
+              { name: "Delhi NCR", href: "/delhi", code: "011" },
+              { name: "Gurugram", href: "/gurgaon", code: "0124" },
+              { name: "Noida", href: "/noida", code: "0120" },
+              { name: "Mumbai", href: "/mumbai", code: "022" },
+              { name: "Bengaluru", href: "/bengaluru", code: "080" },
+              { name: "Hyderabad", href: "/hyderabad", code: "040" },
+              { name: "Pune", href: "/pune", code: "020" },
+              { name: "Chandigarh", href: "/chandigarh", code: "0172" },
+              { name: "Jaipur", href: "/jaipur", code: "0141" },
+              { name: "London", href: "/london", code: "+44" },
+              { name: "New York", href: "/new-york", code: "+1 212" },
+              { name: "Miami", href: "/miami", code: "+1 305" },
+              { name: "Paris", href: "/paris", code: "+33" },
+              { name: "Dubai", href: "/dubai", code: "+971" },
+            ].map((hub) => (
+              <Link
+                key={hub.name}
+                href={hub.href}
+                className="group inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#1A1815] hover:bg-[#23201C] border border-[#2D2824] hover:border-[#B88746]/50 transition-all text-xs"
+              >
+                <span className="text-[#F6EFE2] group-hover:text-[#B88746] transition-colors font-medium">
+                  {hub.name}
+                </span>
+                <span className="text-[10px] font-['JetBrains_Mono'] text-[#888277]">
+                  {hub.code}
+                </span>
+              </Link>
+            ))}
+          </div>
+        </div>
       </div>
 
       {/* StarNext-Style Continuous 3D Glassmorphic Embossed Brand Marquee */}
-      <div className="my-8 sm:my-12">
-        <FooterBrandMarquee />
-      </div>
+      <FooterBrandMarquee />
 
       <div className="max-w-6xl mx-auto px-5 sm:px-6">
         {/* Status Strip */}

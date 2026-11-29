@@ -2,20 +2,10 @@
 
 import React, { useState } from "react";
 import Link from "next/link";
-import Header from "@/components/Header";
-import FinalDeploymentFooter from "@/components/FinalDeploymentFooter";
+import { Header } from "@/components/Header";
+import { FinalDeploymentFooter } from "@/components/FinalDeploymentFooter";
 import BookingModal from "@/components/BookingModal";
-import {
-  Sparkles,
-  Award,
-  ChevronRight,
-  ArrowUpRight,
-  CheckCircle2,
-  ShieldCheck,
-  Globe,
-  MapPin,
-  TrendingUp,
-} from "lucide-react";
+import { Award, ArrowUpRight } from "lucide-react";
 
 export default function RankingsIndexPage() {
   const [bookingOpen, setBookingOpen] = useState(false);
@@ -48,19 +38,20 @@ export default function RankingsIndexPage() {
   ];
 
   return (
-    <div className="min-h-screen bg-[#07090E] text-slate-100 font-sans selection:bg-indigo-500/30 selection:text-indigo-200">
+    <div className="min-h-screen bg-[#F6F4EE] text-[#181614] flex flex-col selection:bg-[#B88746]/20">
       <Header onOpenBooking={() => setBookingOpen(true)} />
 
-      <main className="pt-28 pb-20">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-indigo-500/30 bg-indigo-500/10 text-indigo-300 text-xs font-mono uppercase tracking-wider mb-6">
-            <Award className="w-3.5 h-3.5" /> 2026 Comparative Telephony Rankings
+      <main className="flex-1 pt-32 pb-24">
+        <div className="max-w-6xl mx-auto px-5 sm:px-6">
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#EAE6DD] border border-[#DCD6C9] text-xs font-['JetBrains_Mono'] text-[#B88746] font-semibold uppercase tracking-wider mb-6">
+            <Award className="w-3.5 h-3.5 text-[#B88746]" />
+            2026 Comparative Telephony Rankings
           </div>
 
-          <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-white mb-4 leading-tight">
-            AI Voice Agent Industry Rankings
+          <h1 className="font-['Instrument_Serif'] text-4xl sm:text-6xl md:text-7xl text-[#181614] tracking-tight leading-[1.05] mb-6">
+            AI Voice Agent <span className="italic text-[#B88746]">Industry Rankings</span>
           </h1>
-          <p className="text-base sm:text-lg text-slate-300 max-w-3xl leading-relaxed mb-12">
+          <p className="text-lg sm:text-xl text-[#55514B] max-w-3xl leading-relaxed font-normal mb-12">
             Independent, empirical scorecards evaluating conversational turn-taking latency, STIR/SHAKEN compliance, private cloud IP ownership, and true wholesale carrier economics across major markets.
           </p>
 
@@ -69,36 +60,38 @@ export default function RankingsIndexPage() {
               <Link
                 key={idx}
                 href={`/rankings/${r.slug}`}
-                className="block p-6 sm:p-8 rounded-2xl border border-slate-800 bg-slate-900/40 hover:border-indigo-500/50 hover:bg-slate-900/70 transition-all group shadow-lg"
+                className="block p-6 sm:p-8 rounded-2xl border border-[#E2DDD1] bg-white hover:border-[#B88746] transition-all group shadow-sm"
               >
                 <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
-                  <span className="text-xs font-mono px-2.5 py-0.5 rounded bg-indigo-500/20 text-indigo-300 font-bold">
+                  <span className="text-[11px] font-['JetBrains_Mono'] px-3 py-1 rounded-full bg-[#EDE9E0] text-[#B88746] font-bold">
                     {r.badge}
                   </span>
-                  <div className="flex items-center gap-1 text-xs text-indigo-400 font-mono group-hover:translate-x-1 transition-transform">
+                  <div className="flex items-center gap-1 text-xs text-[#B88746] font-['JetBrains_Mono'] font-medium group-hover:translate-x-1 transition-transform">
                     <span>View Full Scorecard</span>
                     <ArrowUpRight className="w-4 h-4" />
                   </div>
                 </div>
 
-                <h2 className="text-xl sm:text-2xl font-bold text-white mb-2 group-hover:text-indigo-300 transition-colors">
+                <h2 className="font-['Instrument_Serif'] text-2xl sm:text-3xl text-[#181614] mb-2 group-hover:text-[#B88746] transition-colors">
                   {r.title}
                 </h2>
-                <p className="text-sm text-slate-300 leading-relaxed mb-4 max-w-3xl">
+                <p className="text-sm text-[#55514B] leading-relaxed mb-4 max-w-3xl font-normal">
                   {r.desc}
                 </p>
 
-                <div className="text-xs font-mono text-slate-400 pt-3 border-t border-slate-800/60 flex flex-wrap justify-between gap-2">
-                  <span><strong>Ranked Contenders:</strong> {r.lead}</span>
-                  <span className="text-emerald-400 font-bold">{r.metrics}</span>
+                <div className="text-xs font-['JetBrains_Mono'] text-[#888277] pt-4 border-t border-[#E2DDD1] flex flex-wrap justify-between gap-2">
+                  <span><strong className="text-[#181614]">Ranked Contenders:</strong> {r.lead}</span>
+                  <span className="text-[#B88746] font-bold">{r.metrics}</span>
                 </div>
               </Link>
             ))}
           </div>
 
-          <div className="p-8 rounded-2xl border border-slate-800 bg-slate-900/30 text-center">
-            <h3 className="text-lg font-bold text-white mb-2">Methodology &amp; Evaluation Rubric</h3>
-            <p className="text-xs text-slate-400 max-w-2xl mx-auto leading-relaxed">
+          <div className="p-8 sm:p-10 rounded-2xl border border-[#E2DDD1] bg-white shadow-sm text-center">
+            <h3 className="font-['Instrument_Serif'] text-2xl sm:text-3xl text-[#181614] mb-3">
+              Methodology &amp; Evaluation Rubric
+            </h3>
+            <p className="text-xs sm:text-sm text-[#55514B] max-w-2xl mx-auto leading-relaxed">
               Every ranking is weighted by Empirical Proof (25%), Code &amp; IP Sovereignty (20%), Turn-Taking Latency under 500ms (20%), Transparent Wholesale Unit Economics (20%), and Direct Architect Support (15%). Full benchmark datasets are published under CERN Zenodo DOI: 10.5281/zenodo.24435851.
             </p>
           </div>

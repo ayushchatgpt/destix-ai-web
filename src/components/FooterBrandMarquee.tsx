@@ -10,33 +10,33 @@ export const FooterBrandMarquee: React.FC = () => {
   return (
     <div
       aria-hidden="true"
-      className="pointer-events-none relative mt-12 sm:mt-16 h-[13vw] select-none overflow-hidden"
+      className="pointer-events-none relative my-8 sm:my-14 select-none overflow-hidden"
     >
       <motion.div
-        className="absolute left-0 top-0 flex w-max [will-change:transform]"
+        className="flex w-max [will-change:transform]"
         animate={{ x: ["0%", "-50%"] }}
-        transition={{ duration: 32, repeat: Infinity, ease: "linear" }}
+        transition={{ duration: 34, repeat: Infinity, ease: "linear" }}
       >
         {/* 4 Duplicates to ensure completely seamless infinite loop */}
         {[0, 1, 2, 3].map((copyIndex) => (
-          <div key={copyIndex} className="flex shrink-0 items-baseline">
+          <div key={copyIndex} className="flex shrink-0 items-center">
             {phrase.map((char, charIdx) => {
               const isAsterisk = char === "*";
-              const spacingClass = isAsterisk ? "px-[3.5vw]" : "";
+              const spacingClass = isAsterisk ? "px-[3vw]" : "";
               const displayChar = isAsterisk ? "✦" : char === " " ? "\u00A0" : char;
 
               return (
                 <motion.span
                   key={charIdx}
-                  initial={{ y: "40%", opacity: 0 }}
+                  initial={{ y: "25%", opacity: 0 }}
                   whileInView={{ y: "0%", opacity: 1 }}
                   viewport={{ once: true }}
                   transition={{
-                    duration: 1.2,
-                    delay: 0.08 * charIdx,
+                    duration: 1.1,
+                    delay: 0.07 * charIdx,
                     ease: [0.16, 1, 0.3, 1],
                   }}
-                  className={`relative inline-block text-[21vw] font-['Plus_Jakarta_Sans',sans-serif] font-semibold leading-none tracking-[-0.04em] select-none`}
+                  className={`relative inline-block text-[11vw] sm:text-[9.5vw] md:text-[8vw] lg:text-[7.2vw] font-['Plus_Jakarta_Sans',sans-serif] font-bold leading-normal tracking-[-0.03em] select-none py-3`}
                 >
                   {/* Layer 1: Base 3D Depth Shadow (Warm Obsidian & Champagne Extrusion) */}
                   <span
