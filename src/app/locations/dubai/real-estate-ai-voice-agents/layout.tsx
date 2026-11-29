@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     "Ayush Meena Dubai",
   ],
   alternates: {
-    canonical: "https://ayush.company/locations/dubai/real-estate-ai-voice-agents",
+    canonical: "https://ayush.company/dubai",
   },
   openGraph: {
     title: "AI Voice Agents in Dubai | DestiX AI",

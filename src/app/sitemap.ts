@@ -309,72 +309,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.98,
     },
     {
-      url: `${baseUrl}/locations/delhi-ncr/ai-voice-agents`,
-      lastModified: now,
-      changeFrequency: "weekly" as const,
-      priority: 0.99,
-    },
-    {
-      url: `${baseUrl}/locations/delhi-ncr/ai-voice-agents-for-real-estate`,
-      lastModified: now,
-      changeFrequency: "weekly" as const,
-      priority: 0.98,
-    },
-    {
-      url: `${baseUrl}/locations/delhi-ncr/ai-voice-agents-for-clinics`,
-      lastModified: now,
-      changeFrequency: "weekly" as const,
-      priority: 0.96,
-    },
-    {
-      url: `${baseUrl}/locations/delhi-ncr/hindi-ai-voice-agent`,
-      lastModified: now,
-      changeFrequency: "weekly" as const,
-      priority: 0.97,
-    },
-    {
-      url: `${baseUrl}/locations/gurugram/ai-voice-agents`,
-      lastModified: now,
-      changeFrequency: "weekly" as const,
-      priority: 0.97,
-    },
-    {
-      url: `${baseUrl}/locations/noida/ai-voice-agents`,
-      lastModified: now,
-      changeFrequency: "weekly" as const,
-      priority: 0.97,
-    },
-    {
-      url: `${baseUrl}/locations/mumbai/ai-voice-agents`,
-      lastModified: now,
-      changeFrequency: "weekly" as const,
-      priority: 0.98,
-    },
-    {
-      url: `${baseUrl}/locations/mumbai/ai-voice-receptionist`,
-      lastModified: now,
-      changeFrequency: "weekly" as const,
-      priority: 0.96,
-    },
-    {
-      url: `${baseUrl}/locations/dubai/real-estate-ai-voice-agents`,
-      lastModified: now,
-      changeFrequency: "weekly" as const,
-      priority: 0.97,
-    },
-    {
-      url: `${baseUrl}/locations/bengaluru/ai-voice-agents`,
-      lastModified: now,
-      changeFrequency: "weekly" as const,
-      priority: 0.97,
-    },
-    {
-      url: `${baseUrl}/locations/india/ai-voice-agents`,
-      lastModified: now,
-      changeFrequency: "weekly" as const,
-      priority: 0.97,
-    },
-    {
       url: `${baseUrl}/ai-voice-receptionist`,
       lastModified: now,
       changeFrequency: "weekly" as const,
@@ -649,18 +583,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/europe`, lastModified: now, changeFrequency: "daily" as const, priority: 1.0 },
     { url: `${baseUrl}/uk`, lastModified: now, changeFrequency: "daily" as const, priority: 1.0 },
     { url: `${baseUrl}/us`, lastModified: now, changeFrequency: "daily" as const, priority: 1.0 },
-
-    // Global Market Hubs
-    { url: `${baseUrl}/locations/usa/ai-voice-agents`, lastModified: now, changeFrequency: "weekly" as const, priority: 0.98 },
-    { url: `${baseUrl}/locations/usa/new-york/ai-voice-agents`, lastModified: now, changeFrequency: "weekly" as const, priority: 0.97 },
-    { url: `${baseUrl}/locations/usa/miami/ai-voice-agents`, lastModified: now, changeFrequency: "weekly" as const, priority: 0.97 },
-    { url: `${baseUrl}/locations/usa/los-angeles/ai-voice-agents`, lastModified: now, changeFrequency: "weekly" as const, priority: 0.97 },
-    { url: `${baseUrl}/locations/uk/ai-voice-agents`, lastModified: now, changeFrequency: "weekly" as const, priority: 0.98 },
-    { url: `${baseUrl}/locations/uk/london/ai-voice-agents`, lastModified: now, changeFrequency: "weekly" as const, priority: 0.97 },
-    { url: `${baseUrl}/locations/europe/ai-voice-agents`, lastModified: now, changeFrequency: "weekly" as const, priority: 0.97 },
-    { url: `${baseUrl}/locations/hyderabad/ai-voice-agents`, lastModified: now, changeFrequency: "weekly" as const, priority: 0.96 },
-    { url: `${baseUrl}/locations/chennai/ai-voice-agents`, lastModified: now, changeFrequency: "weekly" as const, priority: 0.96 },
-    { url: `${baseUrl}/locations/pune/ai-voice-agents`, lastModified: now, changeFrequency: "weekly" as const, priority: 0.96 },
   ];
 
   return routes;

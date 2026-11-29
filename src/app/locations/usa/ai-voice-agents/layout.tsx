@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     "AI voice agent for SaaS", "automated calling system USA",
     "AI phone agent USA", "conversational AI agency America"
   ],
-  alternates: { canonical: "https://ayush.company/locations/usa/ai-voice-agents" },
+  alternates: { canonical: "https://ayush.company/us" },
   openGraph: {
     title: "AI Voice Agents in the USA | DestiX AI",
     description: "Enterprise autonomous voice agents and AI operating systems deployed across all major US markets. Sub-500ms voice parity, 100% code ownership.",

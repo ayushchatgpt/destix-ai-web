@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     "Newport Beach AI real estate",
   ],
   alternates: {
-    canonical: "https://ayush.company/locations/usa/los-angeles/ai-voice-agents",
+    canonical: "https://ayush.company/los-angeles",
   },
   openGraph: {
     title: "AI Voice Agents in Los Angeles | DestiX AI",

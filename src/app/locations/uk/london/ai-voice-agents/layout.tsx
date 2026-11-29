@@ -45,7 +45,7 @@ export const metadata: Metadata = {
     "Ayush Meena London",
   ],
   alternates: {
-    canonical: "https://ayush.company/locations/uk/london/ai-voice-agents",
+    canonical: "https://ayush.company/london",
   },
   openGraph: {
     title: "AI Voice Agents in London | DestiX AI",

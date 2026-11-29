@@ -44,7 +44,7 @@ export const metadata: Metadata = {
     "ICBM": "48.8566, 2.3522",
   },
   alternates: {
-    canonical: "https://ayush.company/locations/europe/ai-voice-agents",
+    canonical: "https://ayush.company/paris",
   },
   openGraph: {
     title: "AI Voice Agents in Europe | Paris, Berlin, Amsterdam, Zurich | DestiX AI",

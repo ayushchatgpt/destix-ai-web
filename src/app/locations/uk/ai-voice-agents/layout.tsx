@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     "BT Openreach SIP trunking AI",
   ],
   alternates: {
-    canonical: "https://ayush.company/locations/uk/ai-voice-agents",
+    canonical: "https://ayush.company/uk",
   },
   openGraph: {
     title: "AI Voice Agents in the UK | London, Manchester, Birmingham | DestiX AI",

@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     "Maharashtra voice automation",
   ],
   alternates: {
-    canonical: "https://ayush.company/locations/pune/ai-voice-agents",
+    canonical: "https://ayush.company/pune",
   },
   openGraph: {
     title: "AI Voice Agents in Pune | DestiX AI",

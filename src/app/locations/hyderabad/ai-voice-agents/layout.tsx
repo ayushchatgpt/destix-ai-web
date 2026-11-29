@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     "Telangana voice AI automation",
   ],
   alternates: {
-    canonical: "https://ayush.company/locations/hyderabad/ai-voice-agents",
+    canonical: "https://ayush.company/hyderabad",
   },
   openGraph: {
     title: "AI Voice Agents in Hyderabad | DestiX AI",

@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     "Tamil Nadu voice automation",
   ],
   alternates: {
-    canonical: "https://ayush.company/locations/chennai/ai-voice-agents",
+    canonical: "https://ayush.company/chennai",
   },
   openGraph: {
     title: "AI Voice Agents in Chennai | DestiX AI",

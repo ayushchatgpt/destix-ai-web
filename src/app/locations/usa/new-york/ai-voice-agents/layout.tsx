@@ -43,7 +43,7 @@ export const metadata: Metadata = {
     "Queens AI calling system",
   ],
   alternates: {
-    canonical: "https://ayush.company/locations/usa/new-york/ai-voice-agents",
+    canonical: "https://ayush.company/new-york",
   },
   openGraph: {
     title: "AI Voice Agents in New York City | DestiX AI",

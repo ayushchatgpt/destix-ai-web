@@ -44,7 +44,7 @@ export const metadata: Metadata = {
     "Mumbai BFSI voice agent",
   ],
   alternates: {
-    canonical: "https://ayush.company/locations/mumbai/ai-voice-receptionist",
+    canonical: "https://ayush.company/mumbai",
   },
   openGraph: {
     title: "AI Voice Agents in Mumbai | DestiX AI",

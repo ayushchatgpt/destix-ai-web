@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     "Telephony Automation Karnataka",
   ],
   alternates: {
-    canonical: "https://ayush.company/locations/bengaluru/ai-voice-agents",
+    canonical: "https://ayush.company/bengaluru",
   },
   openGraph: {
     title: "AI Voice Agents in Bengaluru | DestiX AI",

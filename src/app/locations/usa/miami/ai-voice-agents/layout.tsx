@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     "sub 500ms voice agent Florida",
   ],
   alternates: {
-    canonical: "https://ayush.company/locations/usa/miami/ai-voice-agents",
+    canonical: "https://ayush.company/miami",
   },
   openGraph: {
     title: "AI Voice Agents in Miami & South Florida | DestiX AI",

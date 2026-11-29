@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     "telephony automation India",
   ],
   alternates: {
-    canonical: "https://ayush.company/locations/delhi-ncr/ai-voice-agents",
+    canonical: "https://ayush.company/delhi",
   },
   openGraph: {
     title: "AI Voice Agents in Delhi NCR | DestiX AI",

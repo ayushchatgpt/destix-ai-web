@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     "DestiX AI Hindi voice",
   ],
   alternates: {
-    canonical: "https://ayush.company/locations/delhi-ncr/hindi-ai-voice-agent",
+    canonical: "https://ayush.company/delhi",
   },
   openGraph: {
     title: "Hindi AI Voice Agent for Delhi NCR | DestiX AI",
