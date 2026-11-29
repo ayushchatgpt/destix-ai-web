@@ -292,7 +292,7 @@ html.lenis, html.lenis body {
 }
 
 .animate-marquee {
-  animation: marquee-scroll 32s linear infinite;
+  animation: marquee-scroll 40s linear infinite;
   will-change: transform;
 }
 
