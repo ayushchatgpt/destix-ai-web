@@ -3,6 +3,7 @@
 import React from "react";
 import Link from "next/link";
 import { ArrowUpRight, Mail } from "lucide-react";
+import FooterBrandMarquee from "./FooterBrandMarquee";
 
 interface FinalDeploymentFooterProps {
   onOpenBooking?: () => void;
@@ -243,48 +244,14 @@ export function FinalDeploymentFooter({ onOpenBooking }: FinalDeploymentFooterPr
             </Link>
           </div>
         </nav>
+      </div>
 
-        {/* 3D Glassmorphic Embossed Brandmark (StarNext Architecture) */}
-        <div className="py-14 sm:py-20 text-center select-none overflow-hidden relative">
-          <div className="relative inline-block">
-            {/* 1. Base 3D Extrusion Shadow Layer */}
-            <span
-              className="absolute inset-0 font-['Instrument_Serif'] text-6xl sm:text-9xl md:text-[140px] tracking-[0.14em] uppercase whitespace-nowrap"
-              style={{
-                color: "#0E0D0B",
-                textShadow: `
-                  0.003em 0.004em 0 rgba(184, 135, 70, 0.45),
-                  0.006em 0.008em 0 rgba(140, 100, 50, 0.40),
-                  0.009em 0.012em 0 rgba(100, 70, 35, 0.35),
-                  0.012em 0.016em 0 rgba(60, 40, 20, 0.30),
-                  0.022em 0.036em 0.040em rgba(0, 0, 0, 0.60)
-                `,
-              }}
-            >
-              DestiX AI
-            </span>
+      {/* StarNext-Style Continuous 3D Glassmorphic Embossed Brand Marquee */}
+      <div className="my-8 sm:my-12">
+        <FooterBrandMarquee />
+      </div>
 
-            {/* 2. Glassmorphic Frosted Body & Specular Bevel Rim */}
-            <span
-              className="relative block font-['Instrument_Serif'] text-6xl sm:text-9xl md:text-[140px] tracking-[0.14em] uppercase whitespace-nowrap bg-clip-text text-transparent"
-              style={{
-                WebkitTextStroke: "1px rgba(255, 255, 255, 0.30)",
-                filter:
-                  "drop-shadow(0 -1px 0 rgba(255, 255, 255, 0.40)) drop-shadow(0 0 16px rgba(184, 135, 70, 0.25))",
-                backgroundImage: `linear-gradient(160deg,
-                  rgba(255, 255, 255, 0.35) 0%,
-                  rgba(255, 255, 255, 0.12) 30%,
-                  rgba(255, 255, 255, 0.04) 55%,
-                  rgba(255, 255, 255, 0.10) 80%,
-                  rgba(255, 255, 255, 0.22) 100%
-                )`,
-              }}
-            >
-              DestiX AI
-            </span>
-          </div>
-        </div>
-
+      <div className="max-w-6xl mx-auto px-5 sm:px-6">
         {/* Status Strip */}
         <div className="flex flex-col sm:flex-row items-center justify-between gap-4 pt-6 text-[11px] font-['JetBrains_Mono'] text-[#888277]">
           <div className="flex items-center gap-2">
