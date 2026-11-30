@@ -165,6 +165,31 @@ export default function GuideDetailView({ data }: { data: GuidePageData }) {
           </ol>
         </section>
 
+        {/* Dual-Market Sovereign Context */}
+        <section className="mb-14 p-7 sm:p-9 rounded-3xl bg-[#FAF8F5] border border-[#E2DDD1]">
+          <h2 className="font-['Instrument_Serif'] text-2xl sm:text-3xl text-[#181614] mb-4">
+            Applying This Across Luxury Flagships &amp; High-Volume Mass Market Operations
+          </h2>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 text-xs sm:text-sm text-[#55514B] font-['Plus_Jakarta_Sans'] leading-relaxed">
+            <div className="p-5 rounded-2xl bg-white border border-[#E2DDD1]">
+              <h3 className="font-semibold text-[#181614] font-mono text-xs uppercase tracking-wider text-[#B88746] mb-2">
+                Luxury &amp; Ultra-High-Ticket Flagships
+              </h3>
+              <p>
+                Built for flagship residential developers and wealth desks (DLF Camellias Gurugram, Worli Mumbai, Palm Jebel Ali Dubai, Mayfair London, Brickell Miami) demanding zero awkward latency over 435ms P50, calm executive cadence, bilingual precision, and bespoke private VPC security.
+              </p>
+            </div>
+            <div className="p-5 rounded-2xl bg-white border border-[#E2DDD1]">
+              <h3 className="font-semibold text-[#181614] font-mono text-xs uppercase tracking-wider text-[#B88746] mb-2">
+                Mass-Market Volume &amp; Unit Economics
+              </h3>
+              <p>
+                Built identically for high-volume D2C COD confirmation, courier NDR rescue, diagnostic clinics, coaching admissions, and multi-location US home services running wholesale carrier rates (₹3.50/min India, $0.065/min USA, £0.045/min UK, AED 0.25/min UAE) with 0% SaaS seat tax.
+              </p>
+            </div>
+          </div>
+        </section>
+
         {/* CTA Banner */}
         <section className="mb-14 p-8 rounded-3xl bg-[#181614] text-[#F6EFE2] flex flex-col sm:flex-row items-center justify-between gap-6">
           <div className="max-w-lg">
