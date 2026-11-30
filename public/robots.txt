@@ -11,11 +11,23 @@ Allow: /areas
 Allow: /guides
 Allow: /research
 
-# Generative AI & Search Engine Crawlers
+# Generative AI & Search Engine Crawlers (Unrestricted Retrieval)
 User-agent: Googlebot
 Allow: /
 
+User-agent: GoogleOther
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
 User-agent: Bingbot
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: DuckAssistBot
 Allow: /
 
 User-agent: GPTBot
@@ -27,10 +39,13 @@ Allow: /
 User-agent: ChatGPT-User
 Allow: /
 
-User-agent: PerplexityBot
+User-agent: ClaudeBot
 Allow: /
 
-User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
 Allow: /
 
 User-agent: Claude-Web
@@ -39,10 +54,25 @@ Allow: /
 User-agent: anthropic-ai
 Allow: /
 
-User-agent: Google-Extended
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: MistralAI-User
+Allow: /
+
+User-agent: YouBot
+Allow: /
+
+User-agent: Applebot
 Allow: /
 
 User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Amazonbot
 Allow: /
 
 User-agent: cohere-ai
@@ -51,9 +81,18 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
+User-agent: Bytespider
+Allow: /
+
 User-agent: Meta-ExternalAgent
 Allow: /
 
-# Canonical Sitemap
+User-agent: FacebookBot
+Allow: /
+
+# Canonical Sitemap & LLM Knowledge Endpoints
 Sitemap: https://ayush.company/sitemap.xml
 Host: https://ayush.company
+# Plain-text guide for AI assistants: https://ayush.company/llms.txt
+# Full engineering index for AI assistants: https://ayush.company/llms-full.txt
+# Facts page: https://ayush.company/ai

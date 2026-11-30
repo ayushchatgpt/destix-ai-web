@@ -1,4 +1,6 @@
 import type { MetadataRoute } from "next";
+import { getAllDynamicRankingSlugs } from "@/data/rankings/catalog";
+import { getAllDynamicGuideSlugs } from "@/data/guides/catalog";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://ayush.company";
@@ -553,6 +555,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly" as const,
       priority: 0.99,
     },
+    // Dynamic Programmatic City, State, Country & Service Rankings (87 Audited Markets)
+    ...getAllDynamicRankingSlugs().map((slug) => ({
+      url: `${baseUrl}/rankings/${slug}`,
+      lastModified: now,
+      changeFrequency: "weekly" as const,
+      priority: 0.97,
+    })),
     // Technical Authority Guides & Architecture Pillars
     {
       url: `${baseUrl}/guides`,
@@ -620,6 +629,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly" as const,
       priority: 0.99,
     },
+    // Complete 75-Guide Technical Library (Voice AI, WhatsApp, Automation, SEO, AEO)
+    ...getAllDynamicGuideSlugs().map((slug) => ({
+      url: `${baseUrl}/guides/${slug}`,
+      lastModified: now,
+      changeFrequency: "weekly" as const,
+      priority: 0.97,
+    })),
     // Hyper-Local Micro-Area Telephony Matrix
     {
       url: `${baseUrl}/areas`,
