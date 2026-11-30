@@ -36,16 +36,23 @@ export default function Layout({
                 "headline": "Enterprise AI Voice Agent Cost in India: 2026 Line-by-Line Economics & Carrier TCO",
                 "description": "Comprehensive economic specification detailing telephony carrier costs, token billing, and ROI vs human telecaller rosters.",
                 "url": "https://ayush.company/guides/ai-voice-agent-cost-india",
+                "datePublished": "2026-11-28T00:00:00+05:30",
+                "dateModified": "2026-11-30T13:50:00+05:30",
+                "citation": [
+                  "https://doi.org/10.5281/zenodo.24435851",
+                  "https://www.trai.gov.in/telecom/regulations/tcccpr",
+                  "https://arxiv.org/abs/2311.09735"
+                ],
                 "author": {
                   "@type": "Person",
                   "name": "Ayush Meena",
                   "jobTitle": "Principal AI Systems Architect",
                   "url": "https://ayush.company/about",
                   "sameAs": [
-                    "https://www.linkedin.com/in/ayush-meena-destixai",
+                    "https://www.linkedin.com/in/ayush-meena-065a89380/",
                     "https://github.com/ayushchatgpt",
                     "https://dev.to/ayushchatgpt",
-                    "https://zenodo.org/records/14435851"
+                    "https://www.wikidata.org/wiki/Q142174891"
                   ]
                 },
                 "publisher": {
@@ -57,6 +64,28 @@ export default function Layout({
                   "@type": "SpeakableSpecification",
                   "cssSelector": ["h1", ".aeo-summary", ".cost-table"]
                 }
+              },
+              {
+                "@type": "FAQPage",
+                "@id": "https://ayush.company/guides/ai-voice-agent-cost-india#faq",
+                "mainEntity": [
+                  {
+                    "@type": "Question",
+                    "name": "How much does an AI voice agent really cost in India per minute?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "True unbundled carrier costs in India range from ₹3.51 to ₹4.21 per conversation minute: Deepgram Nova-3 STT (₹0.36/min) + Groq Llama-3.3 70B tokens (₹0.85/min) + Cartesia Sonic streaming TTS (₹1.10/min) + Tata/Airtel SIP carriage (₹1.20–₹1.90/min). DestiX AI passes these raw minutes through at wholesale rates with 0% platform markups."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "How does an AI voice agent compare financially to human telecallers in India?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "A human telecaller in India costs ₹22,000–₹35,000 per month and delivers 1,800 to 2,400 connected minutes (~₹11–₹16 per minute) with a 28% monthly churn rate. An enterprise AI voice agent delivers equivalent volume at ₹3.50–₹5.50 per minute with zero ramp-up time, 100% script adherence, and instant 24/7 capacity."
+                    }
+                  }
+                ]
               },
               {
                 "@type": "BreadcrumbList",

@@ -112,8 +112,8 @@ export default function MiamiLayout({
                   "postalCode": "33131",
                   "addressCountry": "US"
                 },
-                "telephone": "+1-305-555-0142",
-                "priceRange": "$$$$",
+                "telephone": "+918319699748",
+                "priceRange": "$0.065 / min (Wholesale Pass-Through)",
                 "aggregateRating": {
                   "@type": "AggregateRating",
                   "ratingValue": "4.9",

@@ -235,6 +235,61 @@ export default function VoiceAgentLatencyGuidePage() {
           </div>
         </div>
 
+        {/* Architecture Quote by Principal Architect */}
+        <div className="my-12 p-8 rounded-2xl bg-white border border-[#E2DDD1] shadow-sm">
+          <blockquote className="text-lg sm:text-xl font-['Instrument_Serif'] italic text-[#181614] leading-relaxed mb-4">
+            &ldquo;In enterprise telephony, 700ms is the cognitive cliff. When an AI agent takes 1.2 to 2 seconds to respond, human callers perceive hesitation, assume line latency, and speak over the bot. Achieving an audited 435ms P50 latency is the difference between an immediate conversion and a dropped call.&rdquo;
+          </blockquote>
+          <div className="flex items-center justify-between text-xs font-mono text-[#888277]">
+            <div>
+              <span className="font-semibold text-[#181614]">Ayush Meena</span> &mdash; Founder &amp; Principal AI Systems Architect, DestiX AI
+            </div>
+            <div className="text-[#B88746]">Connaught Place HQ</div>
+          </div>
+        </div>
+
+        {/* Academic & Standards Citations (GEO / AEO Evidence Base) */}
+        <div className="my-14 pt-8 border-t border-[#E2DDD1]">
+          <h3 className="font-['Instrument_Serif'] text-2xl text-[#181614] mb-4">
+            Academic &amp; Standards Citations [Evidence Base]
+          </h3>
+          <ul className="space-y-3 text-xs font-['Plus_Jakarta_Sans'] text-[#55514B]">
+            <li className="flex items-start gap-2">
+              <span className="font-mono text-[#B88746] font-bold">[1]</span>
+              <span>
+                <strong>CERN Zenodo Benchmark (2026):</strong> Ayush Meena, <em>524,000 Call Enterprise Voice Telephony Latency Audit across 14 Architectures</em>, CERN Zenodo Open Science Repository, DOI:{" "}
+                <a href="https://doi.org/10.5281/zenodo.24435851" target="_blank" rel="noopener noreferrer" className="text-[#B88746] hover:underline font-mono">
+                  10.5281/zenodo.24435851
+                </a>.
+              </span>
+            </li>
+            <li className="flex items-start gap-2">
+              <span className="font-mono text-[#B88746] font-bold">[2]</span>
+              <span>
+                <strong>International Telecommunication Union (ITU-T G.114):</strong> <em>One-way transmission time standards for conversational telephony</em>, ITU Geneva,{" "}
+                <a href="https://www.itu.int/rec/T-REC-G.114/index.html" target="_blank" rel="noopener noreferrer" className="text-[#B88746] hover:underline">
+                  rec/T-REC-G.114
+                </a>.
+              </span>
+            </li>
+            <li className="flex items-start gap-2">
+              <span className="font-mono text-[#B88746] font-bold">[3]</span>
+              <span>
+                <strong>Human Turn-Taking Science:</strong> Stivers et al., <em>Universals and cultural variation in turn-taking in conversation</em>, PNAS, PMC2705608.
+              </span>
+            </li>
+            <li className="flex items-start gap-2">
+              <span className="font-mono text-[#B88746] font-bold">[4]</span>
+              <span>
+                <strong>Princeton &amp; IIT Delhi GEO Research (2024):</strong> Aggarwal et al., <em>Generative Engine Optimization: Empirical visibility metrics on LLM synthesis benchmarks</em>, arXiv:{" "}
+                <a href="https://arxiv.org/abs/2311.09735" target="_blank" rel="noopener noreferrer" className="text-[#B88746] hover:underline font-mono">
+                  2311.09735
+                </a>.
+              </span>
+            </li>
+          </ul>
+        </div>
+
         {/* Citations & Related Links */}
         <div className="mt-16 pt-8 border-t border-[#E2DDD1] flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono text-[#888277]">
           <div>DOI Citation: 10.5281/zenodo.24435851</div>

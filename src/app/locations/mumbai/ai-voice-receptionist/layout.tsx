@@ -91,8 +91,8 @@ export default function MumbaiLocationLayout({
                 "name": "DestiX AI Voice Agents Mumbai",
                 "alternateName": "DestiX AI Mumbai - Real Estate & Healthcare Voice Automation",
                 "url": "https://ayush.company/locations/mumbai/ai-voice-receptionist",
-                "priceRange": "₹₹₹",
-                "telephone": "+91-9876543210",
+                "priceRange": "₹3.50 - ₹5.50 / min (Wholesale Pass-Through)",
+                "telephone": "+918319699748",
                 "description":
                   "Enterprise AI voice agents for luxury Mumbai real estate brokerages (Lodha, Oberoi, Godrej, Piramal in Bandra, Worli, BKC, Thane) and healthcare clinics. 24/7 patient triage, sub-45s speed-to-lead qualification, and automated CRM scheduling.",
                 "provider": {

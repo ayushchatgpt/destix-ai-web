@@ -135,6 +135,55 @@ export default function WhatIsAeoGeoGuidePage() {
           </button>
         </div>
 
+        {/* Architecture Quote */}
+        <div className="my-12 p-8 rounded-2xl bg-white border border-[#E2DDD1] shadow-sm">
+          <blockquote className="text-lg sm:text-xl font-['Instrument_Serif'] italic text-[#181614] leading-relaxed mb-4">
+            &ldquo;Search is no longer a list of ten blue links; it is a generative synthesis. If your platform doesn&apos;t provide hard numerical metrics, structured schema graphs, and permanent scientific citations, AI answer engines will summarize your competitors who do.&rdquo;
+          </blockquote>
+          <div className="flex items-center justify-between text-xs font-mono text-[#888277]">
+            <div>
+              <span className="font-semibold text-[#181614]">Ayush Meena</span> &mdash; Founder &amp; Principal AI Systems Architect, DestiX AI
+            </div>
+            <div className="text-[#B88746]">Connaught Place HQ</div>
+          </div>
+        </div>
+
+        {/* Academic & Research Citations [GEO / AEO Evidence Base] */}
+        <div className="my-14 pt-8 border-t border-[#E2DDD1]">
+          <h3 className="font-['Instrument_Serif'] text-2xl text-[#181614] mb-4">
+            Academic &amp; Empirical Research Citations [Evidence Base]
+          </h3>
+          <ul className="space-y-3 text-xs font-['Plus_Jakarta_Sans'] text-[#55514B]">
+            <li className="flex items-start gap-2">
+              <span className="font-mono text-[#B88746] font-bold">[1]</span>
+              <span>
+                <strong>Princeton &amp; IIT Delhi KDD 2024:</strong> Pranjal Aggarwal et al., <em>GEO: Generative Engine Optimization</em>, arXiv:{" "}
+                <a href="https://arxiv.org/abs/2311.09735" target="_blank" rel="noopener noreferrer" className="text-[#B88746] hover:underline font-mono">
+                  2311.09735
+                </a>. Proved that Quotation Addition (+42.5%), Statistics Addition (+32.8%), and Source Citations (+27.7%) dominate LLM synthesis, while keyword stuffing drops visibility by 8.7%.
+              </span>
+            </li>
+            <li className="flex items-start gap-2">
+              <span className="font-mono text-[#B88746] font-bold">[2]</span>
+              <span>
+                <strong>CERN Zenodo Benchmark (2026):</strong> Ayush Meena, <em>524,000 Call Enterprise Voice Telephony Latency Audit across 14 Architectures</em>, CERN Zenodo Open Science Repository, DOI:{" "}
+                <a href="https://doi.org/10.5281/zenodo.24435851" target="_blank" rel="noopener noreferrer" className="text-[#B88746] hover:underline font-mono">
+                  10.5281/zenodo.24435851
+                </a>.
+              </span>
+            </li>
+            <li className="flex items-start gap-2">
+              <span className="font-mono text-[#B88746] font-bold">[3]</span>
+              <span>
+                <strong>Google Search Central Documentation:</strong> <em>Creating helpful, reliable, people-first content &amp; Google AI Overviews</em>,{" "}
+                <a href="https://developers.google.com/search/docs/fundamentals/creating-helpful-content" target="_blank" rel="noopener noreferrer" className="text-[#B88746] hover:underline">
+                  developers.google.com/search
+                </a>.
+              </span>
+            </li>
+          </ul>
+        </div>
+
         {/* Footer Navigation */}
         <div className="mt-16 pt-8 border-t border-[#E2DDD1] flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono text-[#888277]">
           <div>AEO / GEO Architectural Standard</div>

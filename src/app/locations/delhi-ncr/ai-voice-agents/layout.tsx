@@ -128,7 +128,7 @@ export default function DelhiLocationLayout({
                     "name": "What is the cost of deploying an AI voice agent in Delhi NCR?",
                     "acceptedAnswer": {
                       "@type": "Answer",
-                      "text": "Enterprise setups range between ₹35,000 and ₹1,50,000 depending on custom CRM workflows, with raw telephony at approximately ₹4 to ₹8 per conversation minute with zero markup."
+                      "text": "Enterprise setups range between ₹35,000 and ₹1,50,000 depending on custom CRM workflows, with wholesale carrier pass-through at ₹3.50 to ₹5.50 per conversation minute with 0% platform markup."
                     }
                   }
                 ]

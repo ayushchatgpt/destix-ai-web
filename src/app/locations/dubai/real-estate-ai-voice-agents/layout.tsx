@@ -55,10 +55,12 @@ export default function DubaiLocationLayout({
             "@context": "https://schema.org",
             "@graph": [
               {
-                "@type": "Service",
+                "@type": "ProfessionalService",
                 "@id": "https://ayush.company/locations/dubai/real-estate-ai-voice-agents/#service",
                 "name": "Dubai Real Estate AI Voice Agents & 3D Web Architecture",
                 "serviceType": "Luxury Real Estate Telephony & Spatial WebGL Platforms",
+                "priceRange": "AED 0.25 / min (Wholesale Pass-Through)",
+                "telephone": "+918319699748",
                 "provider": {
                   "@type": "Organization",
                   "name": "DestiX AI",
