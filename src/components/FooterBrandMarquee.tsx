@@ -10,10 +10,10 @@ export const FooterBrandMarquee: React.FC = () => {
   return (
     <div
       aria-hidden="true"
-      className="pointer-events-none relative mt-8 sm:mt-12 h-[19vw] select-none overflow-hidden"
+      className="pointer-events-none relative mt-8 sm:mt-12 h-[26vw] select-none overflow-hidden"
     >
       <motion.div
-        className="absolute left-0 top-0 flex w-max [will-change:transform]"
+        className="absolute left-0 top-[1vw] flex w-max [will-change:transform]"
         animate={{ x: ["0%", "-50%"] }}
         transition={{ duration: 32, repeat: Infinity, ease: "linear" }}
       >
