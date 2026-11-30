@@ -13,29 +13,48 @@ export function Hero({ onOpenBooking, onScrollToDemo }: HeroProps) {
   const [isPlayingAudio, setIsPlayingAudio] = useState(false);
   const [transcriptIndex, setTranscriptIndex] = useState(0);
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
+  const audioRef = useRef<HTMLAudioElement | null>(null);
+  const isPlayingRef = useRef(false);
 
   const transcripts = [
     {
       speaker: "DestiX Agent",
+      voiceLabel: "Sarvam Neural · Amelia",
+      audioUrl: "/audio/hero-turn-0.mp3",
       text: "Good afternoon. I noticed your private inquiry regarding the Palm Jebel Ali seafront residences with Premier UAE Luxury Real Estate Advisory. Are you exploring this for portfolio capital allocation or a family residence?",
     },
     {
       speaker: "Prospect (Investor)",
+      voiceLabel: "Sarvam Neural · Varun",
+      audioUrl: "/audio/hero-turn-1.mp3",
       text: "Looking for an oceanfront family estate within the next 90 days. Budget is around AED 25 million.",
     },
     {
       speaker: "DestiX Agent",
+      voiceLabel: "Sarvam Neural · Amelia",
+      audioUrl: "/audio/hero-turn-2.mp3",
       text: "Understood. I have dispatched the confidential Palm Jebel Ali briefing dossier directly to your WhatsApp and scheduled a private briefing with our Senior Managing Advisor for tomorrow at 11 AM.",
     },
   ];
 
-  // Rotate transcript lines
+  // Rotate transcript lines only while idle so audio playback stays synced to visible quote
   useEffect(() => {
+    if (isPlayingAudio) return;
     const interval = setInterval(() => {
       setTranscriptIndex((prev) => (prev + 1) % transcripts.length);
     }, 4200);
     return () => clearInterval(interval);
-  }, [transcripts.length]);
+  }, [isPlayingAudio, transcripts.length]);
+
+  useEffect(() => {
+    return () => {
+      isPlayingRef.current = false;
+      if (audioRef.current) {
+        audioRef.current.pause();
+        audioRef.current = null;
+      }
+    };
+  }, []);
 
   // Audio wave canvas simulation
   useEffect(() => {
@@ -81,27 +100,59 @@ export function Hero({ onOpenBooking, onScrollToDemo }: HeroProps) {
     return () => cancelAnimationFrame(animId);
   }, [isPlayingAudio]);
 
+  const stopPlayback = () => {
+    isPlayingRef.current = false;
+    setIsPlayingAudio(false);
+    if (audioRef.current) {
+      audioRef.current.onended = null;
+      audioRef.current.onerror = null;
+      audioRef.current.pause();
+      audioRef.current.currentTime = 0;
+      audioRef.current = null;
+    }
+  };
+
+  const playTurnAudio = (index: number) => {
+    if (typeof window === "undefined") return;
+    if (audioRef.current) {
+      audioRef.current.onended = null;
+      audioRef.current.onerror = null;
+      audioRef.current.pause();
+      audioRef.current = null;
+    }
+
+    setTranscriptIndex(index);
+    const clip = transcripts[index];
+    const audio = new Audio(clip.audioUrl);
+    audioRef.current = audio;
+
+    audio.onended = () => {
+      if (!isPlayingRef.current) return;
+      if (index < transcripts.length - 1) {
+        playTurnAudio(index + 1);
+      } else {
+        stopPlayback();
+      }
+    };
+
+    audio.onerror = () => {
+      stopPlayback();
+    };
+
+    audio.play().catch(() => {
+      stopPlayback();
+    });
+  };
+
   const handleToggleAudio = () => {
     if (typeof window === "undefined") return;
 
     if (!isPlayingAudio) {
+      isPlayingRef.current = true;
       setIsPlayingAudio(true);
-      if ("speechSynthesis" in window) {
-        window.speechSynthesis.cancel();
-        const utterance = new SpeechSynthesisUtterance(transcripts[transcriptIndex].text);
-        utterance.rate = 1.02;
-        utterance.pitch = 0.98;
-        utterance.onend = () => setIsPlayingAudio(false);
-        utterance.onerror = () => setIsPlayingAudio(false);
-        window.speechSynthesis.speak(utterance);
-      } else {
-        setTimeout(() => setIsPlayingAudio(false), 3000);
-      }
+      playTurnAudio(transcriptIndex);
     } else {
-      setIsPlayingAudio(false);
-      if ("speechSynthesis" in window) {
-        window.speechSynthesis.cancel();
-      }
+      stopPlayback();
     }
   };
 
@@ -260,15 +311,46 @@ export function Hero({ onOpenBooking, onScrollToDemo }: HeroProps) {
                 </div>
 
                 {/* Live Rotating Transcript Box */}
-                <div className="p-4 rounded-xl bg-[#F6F4EE] border border-[#E2DDD1] flex items-start gap-3">
-                  <div className="w-2 h-2 rounded-full bg-[#B88746] mt-1.5 shrink-0 animate-ping" />
-                  <div className="text-xs font-['Plus_Jakarta_Sans'] leading-relaxed">
-                    <span className="font-['JetBrains_Mono'] font-bold text-[#181614] mr-2">
-                      [{transcripts[transcriptIndex].speaker}]:
+                <div className="p-4 rounded-xl bg-[#F6F4EE] border border-[#E2DDD1] space-y-2.5">
+                  <div className="flex items-center justify-between gap-2 flex-wrap">
+                    <span className="text-[10px] font-['JetBrains_Mono'] uppercase tracking-wider text-[#B88746] font-semibold">
+                      {transcripts[transcriptIndex].voiceLabel}
                     </span>
-                    <span className="text-[#55514B]">
-                      "{transcripts[transcriptIndex].text}"
-                    </span>
+                    <div className="flex items-center gap-1">
+                      {transcripts.map((t, idx) => (
+                        <button
+                          key={idx}
+                          type="button"
+                          onClick={() => {
+                            if (isPlayingAudio) {
+                              isPlayingRef.current = true;
+                              playTurnAudio(idx);
+                            } else {
+                              setTranscriptIndex(idx);
+                            }
+                          }}
+                          className={`px-2 py-0.5 rounded text-[10px] font-['JetBrains_Mono'] font-semibold transition-colors cursor-pointer ${
+                            transcriptIndex === idx
+                              ? "bg-[#181614] text-[#F6F4EE]"
+                              : "bg-[#EDE8DC] text-[#55514B] hover:text-[#181614]"
+                          }`}
+                          title={`Jump to ${t.speaker}`}
+                        >
+                          0{idx + 1}
+                        </button>
+                      ))}
+                    </div>
+                  </div>
+                  <div className="flex items-start gap-3">
+                    <div className="w-2 h-2 rounded-full bg-[#B88746] mt-1.5 shrink-0 animate-ping" />
+                    <div className="text-xs font-['Plus_Jakarta_Sans'] leading-relaxed">
+                      <span className="font-['JetBrains_Mono'] font-bold text-[#181614] mr-2">
+                        [{transcripts[transcriptIndex].speaker}]:
+                      </span>
+                      <span className="text-[#55514B]">
+                        "{transcripts[transcriptIndex].text}"
+                      </span>
+                    </div>
                   </div>
                 </div>
 

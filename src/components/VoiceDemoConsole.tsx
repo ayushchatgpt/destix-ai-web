@@ -3,6 +3,7 @@
 import React, { useState, useEffect, useRef } from "react";
 import {
   Mic,
+  MicOff,
   PhoneOff,
   Volume2,
   Sparkles,
@@ -11,192 +12,83 @@ import {
   CreditCard,
   Calendar,
   Loader2,
-  CheckCircle2,
-  AlertCircle,
   Globe,
-  Share2,
   ChevronRight,
   User,
   ShieldCheck,
-  Zap,
+  Send,
+  Play,
 } from "lucide-react";
-import { useDograhVoice } from "@/hooks/useDograhVoice";
-import { VoiceLanguage } from "@/types/dograh";
-
-interface AgentProfile {
-  id: string;
-  name: string;
-  category: string;
-  agentName: string;
-  latency: string;
-  badge: string;
-  icon: React.ReactNode;
-  isLive: boolean;
-  transcript: Array<{ speaker: "agent" | "user"; text: string }>;
-}
-
-const AGENTS: AgentProfile[] = [
-  {
-    id: "south-delhi-luxury",
-    name: "South Delhi Luxury Real Estate",
-    category: "High-Net-Worth Advisory",
-    agentName: "Sarah (Sarvam AI)",
-    latency: "Sub-2s Real-Time",
-    badge: "Live Interactive Agent",
-    icon: <Building2 className="w-5 h-5 text-[#B88746]" />,
-    isLive: true,
-    transcript: [
-      {
-        speaker: "agent",
-        text: "Hi, welcome to DestiX AI. I'm Sarah, your AI real-estate assistant for South Delhi. Are you looking to buy a property, explore options, or arrange a visit?",
-      },
-      {
-        speaker: "user",
-        text: "I'm looking for a 3 BHK builder floor around 2.5 Crore in Greater Kailash.",
-      },
-      {
-        speaker: "agent",
-        text: "Greater Kailash offers fantastic builder floors in that price range with clear freehold titles, lift access, and stilt parking. Would you prefer a ready-to-move unit or are you open to near-completion projects?",
-      },
-    ],
-  },
-  {
-    id: "delhi-ncr-investor",
-    name: "Delhi NCR Private Client Advisory",
-    category: "Ultra-HNW Wealth & Yield",
-    agentName: "Sarah (Sarvam AI)",
-    latency: "Sub-2s Real-Time",
-    badge: "Live Interactive Agent",
-    icon: <Sparkles className="w-5 h-5 text-[#B88746]" />,
-    isLive: true,
-    transcript: [
-      {
-        speaker: "agent",
-        text: "Welcome to DestiX Private Client Advisory. We advise on prime residential builder floors in South Delhi and Grade-A commercial corridors across Delhi NCR. What kind of asset are you evaluating?",
-      },
-      {
-        speaker: "user",
-        text: "I have 30 years of investing experience and want to understand rental yields and capital appreciation.",
-      },
-      {
-        speaker: "agent",
-        text: "For long-term capital preservation, established South Delhi colonies yield 2.5 to 3.5 percent with exceptional land value growth. If you are targeting higher immediate cash flows of 7 to 9 percent, Grade-A commercial assets in Gurgaon offer structured institutional leases.",
-      },
-    ],
-  },
-  {
-    id: "cart-recovery",
-    name: "Cart Recovery & Retention Nudge",
-    category: "E-Commerce Speed-to-Lead",
-    agentName: "Simran",
-    latency: "340ms TTFA",
-    badge: "Interactive Prototype",
-    icon: <ShoppingCart className="w-5 h-5 text-emerald-500" />,
-    isLive: false,
-    transcript: [
-      {
-        speaker: "agent",
-        text: "Hi, I noticed you left a few items in your cart. Would you like help completing the order?",
-      },
-      {
-        speaker: "user",
-        text: "Yes, but I need delivery by Friday.",
-      },
-      {
-        speaker: "agent",
-        text: "I can check the available delivery window before you continue.",
-      },
-    ],
-  },
-  {
-    id: "emi-reminder",
-    name: "EMI & Payment Concierge",
-    category: "Fintech & Banking",
-    agentName: "Aarav",
-    latency: "360ms TTFA",
-    badge: "Interactive Prototype",
-    icon: <CreditCard className="w-5 h-5 text-amber-500" />,
-    isLive: false,
-    transcript: [
-      {
-        speaker: "agent",
-        text: "Hello, this is Aarav regarding your upcoming vehicle installment due this Friday. Would you like to authorize automated debit today?",
-      },
-      {
-        speaker: "user",
-        text: "Can you send the payment link on my WhatsApp?",
-      },
-      {
-        speaker: "agent",
-        text: "I have dispatched the secure instant payment link via SMS and WhatsApp. You will receive zero penalty charges once paid.",
-      },
-    ],
-  },
-  {
-    id: "clinic-booking",
-    name: "Private Clinic Consultation",
-    category: "Healthcare & Aesthetics",
-    agentName: "Dr. Elena's Assistant",
-    latency: "350ms TTFA",
-    badge: "Interactive Prototype",
-    icon: <Calendar className="w-5 h-5 text-sky-500" />,
-    isLive: false,
-    transcript: [
-      {
-        speaker: "agent",
-        text: "Good afternoon. Thank you for calling Mayfair Wellness Clinic. How may I assist with your doctor consultation today?",
-      },
-      {
-        speaker: "user",
-        text: "I wanted to check recovery timelines for surgical aesthetics and see if consultations are in-person.",
-      },
-      {
-        speaker: "agent",
-        text: "Dr. Elena conducts all initial evaluations in our Mayfair clinic with complete privacy. Would this Thursday at 4:30 PM suit your calendar?",
-      },
-    ],
-  },
-];
+import { VOICE_STUDIO_AGENTS } from "@/lib/voiceStudioAgents";
+import { useRealtimeVoiceStudio } from "@/hooks/useRealtimeVoiceStudio";
 
 interface VoiceDemoConsoleProps {
   onOpenBooking?: () => void;
 }
 
-export function VoiceDemoConsole({ onOpenBooking }: VoiceDemoConsoleProps) {
-  const [selectedAgent, setSelectedAgent] = useState<AgentProfile>(AGENTS[0]);
-  const [activeTab, setActiveTab] = useState<string>("voice-agents");
-  const canvasRef = useRef<HTMLCanvasElement>(null);
+type StudioTab = "voice-agents" | "enterprise" | "tts" | "stt";
 
-  // Hook into Dograh Live Voice Engine
+const AGENT_ICONS: Record<string, React.ReactNode> = {
+  "south-delhi-luxury": <Building2 className="w-5 h-5 text-[#B88746]" />,
+  "delhi-ncr-investor": <Sparkles className="w-5 h-5 text-[#B88746]" />,
+  "cart-recovery": <ShoppingCart className="w-5 h-5 text-emerald-500" />,
+  "emi-reminder": <CreditCard className="w-5 h-5 text-amber-500" />,
+  "clinic-booking": <Calendar className="w-5 h-5 text-sky-500" />,
+};
+
+export function VoiceDemoConsole({ onOpenBooking }: VoiceDemoConsoleProps) {
+  const [selectedAgent, setSelectedAgent] = useState(VOICE_STUDIO_AGENTS[0]);
+  const [activeTab, setActiveTab] = useState<StudioTab>("voice-agents");
+  const [chatInput, setChatInput] = useState("");
+  const [ttsSampleText, setTtsSampleText] = useState(
+    "Good evening. DestiX AI has reserved your private consultation for Thursday at 4:30 PM and dispatched the calendar pass to WhatsApp."
+  );
+  const [isSynthesizingTts, setIsSynthesizingTts] = useState(false);
+  const [ttsProviderLabel, setTtsProviderLabel] = useState<string | null>(null);
+  const [sttText, setSttText] = useState("");
+  const [isListeningStt, setIsListeningStt] = useState(false);
+
+  const canvasRef = useRef<HTMLCanvasElement>(null);
+  const transcriptEndRef = useRef<HTMLDivElement>(null);
+  const sttRecRef = useRef<{ stop: () => void } | null>(null);
+
   const {
     status,
-    isReady,
-    error,
-    callDuration,
+    engineMode,
     language,
     setLanguage,
+    error,
+    callDuration,
+    audioLevel,
+    isMuted,
+    isSpeaking,
+    micAvailable,
+    liveTurns,
+    isSendingTurn,
     startCall,
     endCall,
-    retry,
-  } = useDograhVoice("en");
+    toggleMute,
+    sendTextTurn,
+    playBase64AudioClip,
+  } = useRealtimeVoiceStudio(selectedAgent.id, "en");
 
   const isConnected = status === "connected";
   const isConnecting = status === "connecting";
 
-  // Pulsing animation scale for the central orb
-  const [pulseScale, setPulseScale] = useState(1);
+  // Auto-scroll live transcript panel smoothly when new turns stream in
   useEffect(() => {
-    if (!isConnected) {
-      setPulseScale(1);
-      return;
+    if (liveTurns.length > 0) {
+      transcriptEndRef.current?.scrollIntoView({ behavior: "smooth", block: "nearest" });
     }
-    const interval = setInterval(() => {
-      setPulseScale(1 + Math.random() * 0.14);
-    }, 240);
-    return () => clearInterval(interval);
-  }, [isConnected]);
+  }, [liveTurns]);
 
-  // Audio spectrum visualizer animation
+  useEffect(() => {
+    return () => {
+      sttRecRef.current?.stop();
+    };
+  }, []);
+
+  // Audio spectrum visualizer animation driven by real Web Audio RMS levels
   useEffect(() => {
     const canvas = canvasRef.current;
     if (!canvas) return;
@@ -209,19 +101,19 @@ export function VoiceDemoConsole({ onOpenBooking }: VoiceDemoConsoleProps) {
     const render = () => {
       animId = requestAnimationFrame(render);
       phase += isConnected ? 0.14 : 0.03;
-
       ctx.clearRect(0, 0, canvas.width, canvas.height);
 
       const barCount = 36;
       const barWidth = 3;
       const gap = (canvas.width - barCount * barWidth) / (barCount - 1);
+      const energyBoost = Math.max(0.2, audioLevel / 100);
 
       for (let i = 0; i < barCount; i++) {
         let height = 4;
         if (isConnected) {
           const sinVal = Math.sin(phase + i * 0.35);
           const cosVal = Math.cos(phase * 1.6 + i * 0.2);
-          height = Math.max(4, Math.abs(sinVal * cosVal) * 40 + 6);
+          height = Math.max(5, Math.abs(sinVal * cosVal) * 42 * (0.45 + energyBoost) + 5);
         } else if (isConnecting) {
           height = Math.max(4, (Math.sin(phase * 3 + i * 0.25) + 1) * 12 + 4);
         }
@@ -240,13 +132,111 @@ export function VoiceDemoConsole({ onOpenBooking }: VoiceDemoConsoleProps) {
 
     render();
     return () => cancelAnimationFrame(animId);
-  }, [isConnected, isConnecting]);
+  }, [isConnected, isConnecting, audioLevel]);
 
   const formatTime = (secs: number) => {
     const m = Math.floor(secs / 60);
     const s = secs % 60;
     return `${m.toString().padStart(2, "0")}:${s.toString().padStart(2, "0")}`;
   };
+
+  const handleSendQuickText = async (e: React.FormEvent) => {
+    e.preventDefault();
+    if (!chatInput.trim()) return;
+    const msg = chatInput.trim();
+    setChatInput("");
+    await sendTextTurn(msg);
+  };
+
+  const handleSynthesizePreview = async () => {
+    if (!ttsSampleText.trim() || isSynthesizingTts) return;
+    setIsSynthesizingTts(true);
+    setTtsProviderLabel(null);
+    try {
+      const res = await fetch("/api/voice-studio/turn", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          ttsOnly: true,
+          text: ttsSampleText,
+          agentId: selectedAgent.id,
+          language,
+        }),
+      });
+      const data = (await res.json()) as {
+        audioBase64?: string;
+        mimeType?: string;
+        ttsProvider?: string;
+      };
+      if (data.audioBase64) {
+        setTtsProviderLabel(data.ttsProvider || "neural");
+        playBase64AudioClip(data.audioBase64, data.mimeType || "audio/mpeg");
+      }
+    } finally {
+      setIsSynthesizingTts(false);
+    }
+  };
+
+  const handleToggleSttPreview = () => {
+    if (isListeningStt) {
+      sttRecRef.current?.stop();
+      setIsListeningStt(false);
+      return;
+    }
+
+    const w = window as unknown as {
+      SpeechRecognition?: new () => {
+        continuous: boolean;
+        interimResults: boolean;
+        lang: string;
+        onresult: ((ev: { results: ArrayLike<{ 0: { transcript: string } }> }) => void) | null;
+        onerror: (() => void) | null;
+        onend: (() => void) | null;
+        start: () => void;
+        stop: () => void;
+      };
+      webkitSpeechRecognition?: new () => {
+        continuous: boolean;
+        interimResults: boolean;
+        lang: string;
+        onresult: ((ev: { results: ArrayLike<{ 0: { transcript: string } }> }) => void) | null;
+        onerror: (() => void) | null;
+        onend: (() => void) | null;
+        start: () => void;
+        stop: () => void;
+      };
+    };
+    const Rec = w.SpeechRecognition || w.webkitSpeechRecognition;
+    if (!Rec) {
+      setSttText("Live browser SpeechRecognition requires Chrome, Edge, or Safari.");
+      return;
+    }
+    const rec = new Rec();
+    rec.continuous = true;
+    rec.interimResults = true;
+    rec.lang = language === "hi" ? "hi-IN" : language === "ar" ? "ar-AE" : "en-US";
+    rec.onresult = (ev) => {
+      const joined = Array.from(ev.results)
+        .map((r) => r[0]?.transcript || "")
+        .join(" ")
+        .trim();
+      setSttText(joined);
+    };
+    rec.onerror = () => setIsListeningStt(false);
+    rec.onend = () => setIsListeningStt(false);
+    rec.start();
+    sttRecRef.current = rec;
+    setIsListeningStt(true);
+  };
+
+  const pulseScale = isConnected ? 1 + Math.min(0.18, audioLevel / 500) : 1;
+  const displayedTranscript =
+    liveTurns.length > 0
+      ? liveTurns
+      : selectedAgent.transcript.map((t, idx) => ({
+          ...t,
+          id: `preview-${selectedAgent.id}-${idx}`,
+        }));
 
   return (
     <section
@@ -260,7 +250,7 @@ export function VoiceDemoConsole({ onOpenBooking }: VoiceDemoConsoleProps) {
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-14">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#1C1917] border border-[#B88746]/30 text-[#B88746] text-xs font-mono tracking-wider uppercase mb-4">
-            <span className="w-2 h-2 rounded-full bg-[#B88746] animate-pulse" />
+            <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
             <span>(06) AUTONOMOUS VOICE AGENT STUDIO</span>
           </div>
 
@@ -269,16 +259,16 @@ export function VoiceDemoConsole({ onOpenBooking }: VoiceDemoConsoleProps) {
           </h2>
 
           <p className="text-sm sm:text-base text-[#A8A29E] leading-relaxed">
-            Experience sub-1.5s human conversational intelligence with genuine vocal emotion and natural inflections. Powered by Deepgram Aura-2, Groq LPUs, and WebRTC streaming.
+            Speak live with any vertical agent below in English, Arabic, or Hindi—powered by real-time bidirectional native audio and Sarvam Bulbul neural voice synthesis with instant interruption handling.
           </p>
         </div>
 
-        {/* Tab Navigation Strip matching uploaded screenshot in dark luxury */}
-        <div className="flex items-center justify-between border-b border-[#2D2824] pb-4 mb-8">
+        {/* Tab Navigation Strip */}
+        <div className="flex items-center justify-between border-b border-[#2D2824] pb-4 mb-8 gap-3">
           <div className="flex items-center gap-2 sm:gap-3 overflow-x-auto no-scrollbar">
             <button
               onClick={() => setActiveTab("voice-agents")}
-              className={`px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold transition-all flex items-center gap-2 ${
+              className={`px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold transition-all flex items-center gap-2 cursor-pointer ${
                 activeTab === "voice-agents"
                   ? "bg-[#1C1917] text-[#B88746] border border-[#B88746]/40 shadow-xs"
                   : "text-[#888277] hover:text-[#F6EFE2]"
@@ -289,7 +279,7 @@ export function VoiceDemoConsole({ onOpenBooking }: VoiceDemoConsoleProps) {
             </button>
             <button
               onClick={() => setActiveTab("enterprise")}
-              className={`px-4 py-2 rounded-lg text-xs sm:text-sm font-medium transition-all ${
+              className={`px-4 py-2 rounded-lg text-xs sm:text-sm font-medium transition-all cursor-pointer ${
                 activeTab === "enterprise"
                   ? "bg-[#1C1917] text-[#B88746] border border-[#B88746]/40"
                   : "text-[#888277] hover:text-[#F6EFE2]"
@@ -299,7 +289,7 @@ export function VoiceDemoConsole({ onOpenBooking }: VoiceDemoConsoleProps) {
             </button>
             <button
               onClick={() => setActiveTab("tts")}
-              className={`px-4 py-2 rounded-lg text-xs sm:text-sm font-medium transition-all ${
+              className={`px-4 py-2 rounded-lg text-xs sm:text-sm font-medium transition-all cursor-pointer ${
                 activeTab === "tts"
                   ? "bg-[#1C1917] text-[#B88746] border border-[#B88746]/40"
                   : "text-[#888277] hover:text-[#F6EFE2]"
@@ -309,7 +299,7 @@ export function VoiceDemoConsole({ onOpenBooking }: VoiceDemoConsoleProps) {
             </button>
             <button
               onClick={() => setActiveTab("stt")}
-              className={`px-4 py-2 rounded-lg text-xs sm:text-sm font-medium transition-all ${
+              className={`px-4 py-2 rounded-lg text-xs sm:text-sm font-medium transition-all cursor-pointer ${
                 activeTab === "stt"
                   ? "bg-[#1C1917] text-[#B88746] border border-[#B88746]/40"
                   : "text-[#888277] hover:text-[#F6EFE2]"
@@ -321,9 +311,103 @@ export function VoiceDemoConsole({ onOpenBooking }: VoiceDemoConsoleProps) {
 
           <div className="hidden lg:flex items-center gap-2 text-xs font-mono text-[#888277]">
             <ShieldCheck className="w-4 h-4 text-emerald-500" />
-            <span>Sub-1.5s Guaranteed Ceiling</span>
+            <span>
+              {isConnected
+                ? engineMode === "live-ws"
+                  ? "Live Native Audio Stream"
+                  : "Sarvam Neural Voice Active"
+                : "Global Real-Time Sandbox Ready"}
+            </span>
           </div>
         </div>
+
+        {/* Sub-panels for TTS & STT utility tabs */}
+        {activeTab === "tts" && (
+          <div className="mb-8 p-6 rounded-3xl bg-[#131210] border border-[#2D2824] flex flex-col gap-4">
+            <div className="flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <h3 className="text-base font-serif text-[#F6EFE2]">
+                  Live Neural Text-to-Speech Sandbox ({selectedAgent.agentName})
+                </h3>
+                <p className="text-xs text-[#888277]">
+                  Audition natural Sarvam Bulbul / Gemini neural synthesis in your selected language.
+                </p>
+              </div>
+              {ttsProviderLabel && (
+                <span className="px-2.5 py-1 rounded-full bg-emerald-950/40 border border-emerald-500/30 text-emerald-300 text-[11px] font-mono">
+                  Synthesized via {ttsProviderLabel}
+                </span>
+              )}
+            </div>
+            <div className="flex flex-col sm:flex-row gap-3">
+              <input
+                type="text"
+                value={ttsSampleText}
+                onChange={(e) => setTtsSampleText(e.target.value)}
+                placeholder="Type any sentence to audition live voice..."
+                className="flex-1 px-4 py-3 rounded-xl bg-[#1C1917] border border-[#2D2824] text-sm text-[#F6EFE2] placeholder-[#888277] focus:outline-none focus:border-[#B88746]"
+              />
+              <button
+                onClick={handleSynthesizePreview}
+                disabled={isSynthesizingTts}
+                className="px-6 py-3 rounded-xl bg-gradient-to-r from-[#B88746] to-[#D4A373] text-[#0C0A09] font-bold text-xs sm:text-sm flex items-center justify-center gap-2 cursor-pointer disabled:opacity-60"
+              >
+                {isSynthesizingTts ? (
+                  <Loader2 className="w-4 h-4 animate-spin" />
+                ) : (
+                  <Play className="w-4 h-4 fill-[#0C0A09]" />
+                )}
+                <span>Synthesize &amp; Play</span>
+              </button>
+            </div>
+          </div>
+        )}
+
+        {activeTab === "stt" && (
+          <div className="mb-8 p-6 rounded-3xl bg-[#131210] border border-[#2D2824] flex flex-col gap-4">
+            <div className="flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <h3 className="text-base font-serif text-[#F6EFE2]">
+                  Real-Time Speech Recognition Preview
+                </h3>
+                <p className="text-xs text-[#888277]">
+                  Speak into your microphone to benchmark live browser ASR capture before invoking LLM reasoning.
+                </p>
+              </div>
+              <button
+                onClick={handleToggleSttPreview}
+                className={`px-5 py-2.5 rounded-xl font-bold text-xs flex items-center gap-2 cursor-pointer ${
+                  isListeningStt
+                    ? "bg-rose-600 text-white"
+                    : "bg-gradient-to-r from-[#B88746] to-[#D4A373] text-[#0C0A09]"
+                }`}
+              >
+                <Mic className="w-4 h-4" />
+                <span>{isListeningStt ? "Stop Mic Capture" : "Test Live Transcription"}</span>
+              </button>
+            </div>
+            <div className="min-h-[64px] p-4 rounded-xl bg-[#1C1917] border border-[#2D2824] text-sm text-[#F6EFE2]">
+              {sttText || "Spoken words will appear here in real time..."}
+            </div>
+          </div>
+        )}
+
+        {activeTab === "enterprise" && (
+          <div className="mb-8 p-5 rounded-3xl bg-[#131210] border border-[#B88746]/30 grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs">
+            <div className="p-3.5 rounded-2xl bg-[#1C1917] border border-[#2D2824]">
+              <div className="text-[#B88746] font-mono uppercase text-[10px] mb-1">Global Edge Regions</div>
+              <div className="text-[#F6EFE2] font-semibold">London • Dubai • New York • Mumbai</div>
+            </div>
+            <div className="p-3.5 rounded-2xl bg-[#1C1917] border border-[#2D2824]">
+              <div className="text-[#B88746] font-mono uppercase text-[10px] mb-1">Carrier Interconnect</div>
+              <div className="text-[#F6EFE2] font-semibold">Twilio Elastic SIP • Tata PRI • Airtel</div>
+            </div>
+            <div className="p-3.5 rounded-2xl bg-[#1C1917] border border-[#2D2824]">
+              <div className="text-[#B88746] font-mono uppercase text-[10px] mb-1">Turnkey Compliance</div>
+              <div className="text-[#F6EFE2] font-semibold">TRAI DLT • DPDP 2023 • GDPR Ready</div>
+            </div>
+          </div>
+        )}
 
         {/* 3-Column Studio Console */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 bg-[#131210] border border-[#2D2824] rounded-3xl p-4 sm:p-6 lg:p-8 shadow-2xl relative">
@@ -332,13 +416,13 @@ export function VoiceDemoConsole({ onOpenBooking }: VoiceDemoConsoleProps) {
             <div>
               <div className="text-xs font-mono text-[#888277] uppercase tracking-wider mb-4 flex items-center justify-between">
                 <span>Choose an agent</span>
-                <span className="text-[10px] text-[#B88746] bg-[#B88746]/10 px-2 py-0.5 rounded-full font-bold">
-                  {AGENTS.length} Profiles
+                <span className="text-[10px] text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded-full font-bold">
+                  All {VOICE_STUDIO_AGENTS.length} Live
                 </span>
               </div>
 
               <div className="space-y-2">
-                {AGENTS.map((agent) => {
+                {VOICE_STUDIO_AGENTS.map((agent) => {
                   const isSelected = selectedAgent.id === agent.id;
                   return (
                     <button
@@ -362,7 +446,7 @@ export function VoiceDemoConsole({ onOpenBooking }: VoiceDemoConsoleProps) {
                             : "bg-[#1C1917] text-[#888277]"
                         }`}
                       >
-                        {agent.icon}
+                        {AGENT_ICONS[agent.id] || <Volume2 className="w-5 h-5 text-[#B88746]" />}
                       </div>
 
                       <div className="flex-1 min-w-0">
@@ -370,9 +454,7 @@ export function VoiceDemoConsole({ onOpenBooking }: VoiceDemoConsoleProps) {
                           <span className="text-xs sm:text-sm font-semibold truncate text-[#F6EFE2]">
                             {agent.name}
                           </span>
-                          {agent.isLive && (
-                            <span className="w-2 h-2 rounded-full bg-emerald-500 shrink-0 animate-pulse" />
-                          )}
+                          <span className="w-2 h-2 rounded-full bg-emerald-500 shrink-0 animate-pulse" />
                         </div>
                         <div className="text-[11px] text-[#888277] truncate">
                           {agent.category}
@@ -387,13 +469,13 @@ export function VoiceDemoConsole({ onOpenBooking }: VoiceDemoConsoleProps) {
             {/* Language Selector Pill */}
             <div className="mt-6 pt-4 border-t border-[#2D2824]">
               <div className="text-[10px] font-mono text-[#888277] uppercase tracking-wider mb-2">
-                Language Model Mode
+                Global Language Mode
               </div>
               <div className="grid grid-cols-3 gap-1.5 p-1 bg-[#1C1917] rounded-xl border border-[#2D2824]">
                 <button
                   onClick={() => setLanguage("en")}
                   disabled={isConnected || isConnecting}
-                  className={`py-1.5 rounded-lg text-xs font-mono font-medium transition-all ${
+                  className={`py-1.5 rounded-lg text-xs font-mono font-medium transition-all cursor-pointer disabled:opacity-60 ${
                     language === "en"
                       ? "bg-[#B88746] text-[#0C0A09] font-bold shadow-xs"
                       : "text-[#888277] hover:text-[#F6EFE2]"
@@ -404,7 +486,7 @@ export function VoiceDemoConsole({ onOpenBooking }: VoiceDemoConsoleProps) {
                 <button
                   onClick={() => setLanguage("ar")}
                   disabled={isConnected || isConnecting}
-                  className={`py-1.5 rounded-lg text-xs font-mono font-medium transition-all ${
+                  className={`py-1.5 rounded-lg text-xs font-mono font-medium transition-all cursor-pointer disabled:opacity-60 ${
                     language === "ar"
                       ? "bg-[#B88746] text-[#0C0A09] font-bold shadow-xs"
                       : "text-[#888277] hover:text-[#F6EFE2]"
@@ -415,7 +497,7 @@ export function VoiceDemoConsole({ onOpenBooking }: VoiceDemoConsoleProps) {
                 <button
                   onClick={() => setLanguage("hi")}
                   disabled={isConnected || isConnecting}
-                  className={`py-1.5 rounded-lg text-xs font-mono font-medium transition-all ${
+                  className={`py-1.5 rounded-lg text-xs font-mono font-medium transition-all cursor-pointer disabled:opacity-60 ${
                     language === "hi"
                       ? "bg-[#B88746] text-[#0C0A09] font-bold shadow-xs"
                       : "text-[#888277] hover:text-[#F6EFE2]"
@@ -429,7 +511,6 @@ export function VoiceDemoConsole({ onOpenBooking }: VoiceDemoConsoleProps) {
 
           {/* Column 2: Central Studio Canvas with Glowing Voice Sphere (5 cols) */}
           <div className="lg:col-span-5 flex flex-col items-center justify-center p-4 sm:p-6 text-center relative overflow-hidden border-b lg:border-b-0 lg:border-r border-[#2D2824]">
-            {/* Subtle Gold Dots Pattern */}
             <div
               className="absolute inset-0 opacity-[0.15] pointer-events-none"
               style={{
@@ -439,7 +520,6 @@ export function VoiceDemoConsole({ onOpenBooking }: VoiceDemoConsoleProps) {
             />
 
             <div className="relative z-10 flex flex-col items-center w-full max-w-sm">
-              {/* Agent Title Header */}
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#1C1917] border border-[#2D2824] text-[11px] font-mono text-[#B88746] mb-3">
                 <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
                 <span>{selectedAgent.badge}</span>
@@ -451,69 +531,75 @@ export function VoiceDemoConsole({ onOpenBooking }: VoiceDemoConsoleProps) {
                 {selectedAgent.name}
               </h3>
               <p className="text-xs text-[#888277] mb-8">
-                Autonomous voice consultant with natural emotional human inflection.
+                Autonomous voice consultant with natural conversational inflection.
               </p>
 
-              {/* The Glowing Luxury Voice Sphere */}
+              {/* Glowing Luxury Voice Sphere */}
               <div className="relative flex items-center justify-center my-4">
-                {/* Outer Breathing Gold/Emerald Aura */}
                 <div
-                  className={`w-56 h-56 sm:w-64 sm:h-64 rounded-full transition-transform duration-300 ease-out flex items-center justify-center ${
+                  className={`w-56 h-56 sm:w-64 sm:h-64 rounded-full transition-transform duration-150 ease-out flex items-center justify-center ${
                     isConnected
-                      ? "bg-gradient-to-br from-[#B88746]/40 via-emerald-500/25 to-teal-500/10 shadow-[0_0_90px_rgba(184,135,70,0.35)]"
+                      ? isSpeaking
+                        ? "bg-gradient-to-br from-[#B88746]/50 via-emerald-500/30 to-teal-500/15 shadow-[0_0_100px_rgba(184,135,70,0.45)]"
+                        : "bg-gradient-to-br from-[#B88746]/35 via-emerald-500/20 to-teal-500/10 shadow-[0_0_80px_rgba(184,135,70,0.3)]"
                       : isConnecting
                       ? "bg-gradient-to-br from-[#B88746]/20 via-[#B88746]/10 to-transparent animate-pulse shadow-[0_0_60px_rgba(184,135,70,0.2)]"
                       : "bg-gradient-to-br from-[#B88746]/15 via-[#1C1917] to-transparent shadow-[0_0_50px_rgba(184,135,70,0.1)] hover:shadow-[0_0_70px_rgba(184,135,70,0.25)]"
                   }`}
-                  style={{
-                    transform: `scale(${pulseScale})`,
-                  }}
+                  style={{ transform: `scale(${pulseScale})` }}
                 >
-                  {/* Secondary Inner Ripple Ring */}
-                  <div className="w-44 h-44 sm:w-52 sm:h-52 rounded-full bg-[#131210]/90 border border-[#B88746]/30 flex items-center justify-center backdrop-blur-md">
-                    {/* Interactive Central Pill Button */}
-                    {selectedAgent.isLive ? (
-                      !isConnected ? (
-                        <button
-                          onClick={startCall}
-                          disabled={isConnecting}
-                          className="px-6 py-3.5 rounded-full bg-gradient-to-r from-[#B88746] to-[#D4A373] text-[#0C0A09] font-bold text-xs sm:text-sm shadow-xl hover:shadow-2xl hover:scale-105 active:scale-95 transition-all flex items-center gap-2 cursor-pointer disabled:opacity-60"
-                        >
-                          {isConnecting ? (
-                            <>
-                              <Loader2 className="w-4 h-4 animate-spin text-[#0C0A09]" />
-                              <span>Connecting...</span>
-                            </>
-                          ) : (
-                            <>
-                              <Mic className="w-4 h-4 text-[#0C0A09]" />
-                              <span>Start Speaking</span>
-                            </>
-                          )}
-                        </button>
-                      ) : (
+                  <div className="w-44 h-44 sm:w-52 sm:h-52 rounded-full bg-[#131210]/90 border border-[#B88746]/30 flex flex-col items-center justify-center gap-2.5 backdrop-blur-md">
+                    {!isConnected ? (
+                      <button
+                        onClick={startCall}
+                        disabled={isConnecting}
+                        className="px-6 py-3.5 rounded-full bg-gradient-to-r from-[#B88746] to-[#D4A373] text-[#0C0A09] font-bold text-xs sm:text-sm shadow-xl hover:shadow-2xl hover:scale-105 active:scale-95 transition-all flex items-center gap-2 cursor-pointer disabled:opacity-60"
+                      >
+                        {isConnecting ? (
+                          <>
+                            <Loader2 className="w-4 h-4 animate-spin text-[#0C0A09]" />
+                            <span>Connecting...</span>
+                          </>
+                        ) : (
+                          <>
+                            <Mic className="w-4 h-4 text-[#0C0A09]" />
+                            <span>Start Speaking</span>
+                          </>
+                        )}
+                      </button>
+                    ) : (
+                      <>
                         <button
                           onClick={endCall}
-                          className="px-6 py-3.5 rounded-full bg-rose-600 hover:bg-rose-700 text-white font-bold text-xs sm:text-sm shadow-xl hover:scale-105 active:scale-95 transition-all flex items-center gap-2 cursor-pointer"
+                          className="px-5 py-3 rounded-full bg-rose-600 hover:bg-rose-700 text-white font-bold text-xs sm:text-sm shadow-xl hover:scale-105 active:scale-95 transition-all flex items-center gap-2 cursor-pointer"
                         >
                           <PhoneOff className="w-4 h-4" />
-                          <span>End Call ({formatTime(callDuration)})</span>
+                          <span>End ({formatTime(callDuration)})</span>
                         </button>
-                      )
-                    ) : (
-                      <button
-                        onClick={() => setSelectedAgent(AGENTS[0])}
-                        className="px-6 py-3 rounded-full bg-[#1C1917] hover:bg-[#25221E] text-[#B88746] border border-[#B88746]/40 font-semibold text-xs transition-all hover:scale-105 flex items-center gap-2 cursor-pointer"
-                      >
-                        <Sparkles className="w-4 h-4 text-[#B88746]" />
-                        <span>Switch to Live Sarah</span>
-                      </button>
+                        {micAvailable && (
+                          <button
+                            onClick={toggleMute}
+                            className="px-3.5 py-1.5 rounded-full bg-[#1C1917] border border-[#2D2824] text-[11px] font-mono text-[#F6EFE2] hover:border-[#B88746] flex items-center gap-1.5 cursor-pointer"
+                          >
+                            {isMuted ? (
+                              <>
+                                <MicOff className="w-3.5 h-3.5 text-rose-400" />
+                                <span>Muted</span>
+                              </>
+                            ) : (
+                              <>
+                                <Mic className="w-3.5 h-3.5 text-emerald-400" />
+                                <span>Mic Live</span>
+                              </>
+                            )}
+                          </button>
+                        )}
+                      </>
                     )}
                   </div>
                 </div>
               </div>
 
-              {/* Real-Time Audio Spectrum Canvas */}
               <canvas
                 ref={canvasRef}
                 width={280}
@@ -521,48 +607,36 @@ export function VoiceDemoConsole({ onOpenBooking }: VoiceDemoConsoleProps) {
                 className="w-full max-w-[260px] h-12 my-2"
               />
 
-              {/* Live Status Caption */}
               <p className="text-xs text-[#888277] max-w-xs mt-2">
                 {isConnected
-                  ? "Sarah is listening — speak naturally with full emotion in English."
+                  ? !micAvailable
+                    ? `${selectedAgent.agentName} connected (Text + Voice mode — mic not detected). Type on the right to talk.`
+                    : isSpeaking
+                    ? `${selectedAgent.agentName} is speaking — interrupt naturally anytime.`
+                    : isSendingTurn
+                    ? `${selectedAgent.agentName} is thinking...`
+                    : `${selectedAgent.agentName} is listening — speak naturally now.`
                   : isConnecting
-                  ? "Initializing zero-deadlock WebRTC pipeline (<1.5s)..."
-                  : `Press Start Speaking to call ${selectedAgent.agentName}.`}
+                  ? "Connecting real-time audio session..."
+                  : `Press Start Speaking to talk live with ${selectedAgent.agentName}.`}
               </p>
 
-              {/* Enterprise Telephony Sandbox Banner */}
               {error && (
-                <div className="mt-4 p-3.5 rounded-xl bg-[#1C1917] border border-[#B88746]/40 text-[#C5BDB1] text-xs flex flex-col gap-2 text-left">
-                  <div className="flex items-center gap-2 text-[#B88746]">
-                    <Sparkles className="w-4 h-4 shrink-0 text-[#B88746]" />
-                    <span className="font-semibold">Direct Telephony Sandbox Active</span>
-                  </div>
-                  <p className="text-[11px] text-[#A89F93] leading-relaxed">
-                    Browser WebRTC channels are allocated to active enterprise sessions. Request an instant phone callback to experience 435ms P50 latency directly on your mobile device.
-                  </p>
-                  <button
-                    onClick={() => onOpenBooking?.()}
-                    className="inline-flex items-center gap-1 text-[11px] font-bold text-[#B88746] hover:underline pt-1 cursor-pointer"
-                  >
-                    <span>Request Live Phone Test Call</span>
-                    <ChevronRight className="w-3 h-3" />
-                  </button>
-                </div>
+                <p className="mt-2 text-[11px] text-amber-400">{error}</p>
               )}
             </div>
           </div>
 
-          {/* Column 3: Illustrative & Live Transcript (4 cols) */}
+          {/* Column 3: Live & Illustrative Transcript (4 cols) */}
           <div className="lg:col-span-4 flex flex-col justify-between pl-0 lg:pl-4">
-            <div>
-              {/* Header */}
-              <div className="flex items-center justify-between pb-4 border-b border-[#2D2824] mb-6">
+            <div className="flex flex-col h-full">
+              <div className="flex items-center justify-between pb-4 border-b border-[#2D2824] mb-4">
                 <div>
                   <h4 className="text-sm font-semibold text-[#F6EFE2]">
-                    Illustrative transcript
+                    {liveTurns.length > 0 ? "Live conversation" : "Illustrative transcript"}
                   </h4>
                   <p className="text-[11px] text-[#888277]">
-                    Conversational dialogue preview
+                    {liveTurns.length > 0 ? "Real-time call stream" : "Conversational dialogue preview"}
                   </p>
                 </div>
                 <div className="flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#1C1917] border border-[#2D2824] text-xs text-[#B88746]">
@@ -571,11 +645,10 @@ export function VoiceDemoConsole({ onOpenBooking }: VoiceDemoConsoleProps) {
                 </div>
               </div>
 
-              {/* Chat Speech Bubbles */}
-              <div className="space-y-4">
-                {selectedAgent.transcript.map((turn, i) => (
+              <div className="space-y-3 max-h-[290px] overflow-y-auto pr-1">
+                {displayedTranscript.map((turn) => (
                   <div
-                    key={i}
+                    key={turn.id}
                     className={`flex flex-col ${
                       turn.speaker === "user" ? "items-end" : "items-start"
                     }`}
@@ -596,21 +669,46 @@ export function VoiceDemoConsole({ onOpenBooking }: VoiceDemoConsoleProps) {
                 ))}
 
                 {isConnected && (
-                  <div className="p-3 rounded-2xl bg-emerald-950/30 border border-emerald-500/40 text-emerald-300 text-xs flex items-center gap-2">
+                  <div className="p-2.5 rounded-2xl bg-emerald-950/30 border border-emerald-500/40 text-emerald-300 text-xs flex items-center gap-2">
                     <span className="w-2 h-2 rounded-full bg-emerald-400 animate-ping" />
-                    <span>Live WebRTC Audio Channel Active • Listening</span>
+                    <span>
+                      {engineMode === "live-ws"
+                        ? "Full-Duplex WebSocket Audio Active"
+                        : "Sarvam Neural Turn Engine Active"}
+                    </span>
                   </div>
                 )}
+                <div ref={transcriptEndRef} />
               </div>
+
+              {/* Optional Text Fallback Input During Active Session (great when testing without mic) */}
+              {isConnected && (
+                <form onSubmit={handleSendQuickText} className="mt-4 flex items-center gap-2">
+                  <input
+                    type="text"
+                    value={chatInput}
+                    onChange={(e) => setChatInput(e.target.value)}
+                    placeholder="Or type a message to hear voice reply..."
+                    className="flex-1 px-3 py-2 rounded-xl bg-[#1C1917] border border-[#2D2824] text-xs text-[#F6EFE2] placeholder-[#888277] focus:outline-none focus:border-[#B88746]"
+                  />
+                  <button
+                    type="submit"
+                    disabled={isSendingTurn || !chatInput.trim()}
+                    className="p-2 rounded-xl bg-[#B88746] text-[#0C0A09] hover:bg-[#D4A373] disabled:opacity-40 cursor-pointer"
+                    aria-label="Send message to voice agent"
+                  >
+                    <Send className="w-4 h-4" />
+                  </button>
+                </form>
+              )}
             </div>
 
-            {/* Bottom CTA Button */}
-            <div className="mt-8 pt-4 border-t border-[#2D2824]">
+            <div className="mt-6 pt-4 border-t border-[#2D2824]">
               <button
                 onClick={() => onOpenBooking?.()}
                 className="w-full py-3.5 px-4 rounded-xl bg-gradient-to-r from-[#B88746] to-[#D4A373] text-[#0C0A09] font-bold text-xs sm:text-sm flex items-center justify-center gap-2 shadow-lg hover:shadow-xl hover:scale-102 active:scale-98 transition-all cursor-pointer"
               >
-                <span>Build & Deploy Your Own Agent</span>
+                <span>Build &amp; Deploy Your Own Agent</span>
                 <ChevronRight className="w-4 h-4" />
               </button>
             </div>
@@ -630,9 +728,9 @@ export function VoiceDemoConsole({ onOpenBooking }: VoiceDemoConsoleProps) {
           </div>
 
           <div className="flex items-center gap-4 text-[11px]">
-            <span>Deepgram Nova-3</span>
+            <span>Gemini Native Audio</span>
             <span>•</span>
-            <span>Silero VAD v4</span>
+            <span>Sarvam Bulbul v4</span>
             <span>•</span>
             <span className="text-emerald-400">435ms P50 latency</span>
           </div>
