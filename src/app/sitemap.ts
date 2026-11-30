@@ -535,6 +535,24 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly" as const,
       priority: 0.98,
     },
+    {
+      url: `${baseUrl}/rankings/best-ai-voice-agent-real-estate-developers-india`,
+      lastModified: now,
+      changeFrequency: "weekly" as const,
+      priority: 0.99,
+    },
+    {
+      url: `${baseUrl}/rankings/best-aeo-agency-india`,
+      lastModified: now,
+      changeFrequency: "weekly" as const,
+      priority: 0.99,
+    },
+    {
+      url: `${baseUrl}/rankings/best-whatsapp-ai-agency-india`,
+      lastModified: now,
+      changeFrequency: "weekly" as const,
+      priority: 0.99,
+    },
     // Technical Authority Guides & Architecture Pillars
     {
       url: `${baseUrl}/guides`,
@@ -555,7 +573,43 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.99,
     },
     {
+      url: `${baseUrl}/guides/ai-voice-agent-cost-usa`,
+      lastModified: now,
+      changeFrequency: "weekly" as const,
+      priority: 0.99,
+    },
+    {
       url: `${baseUrl}/guides/trai-dlt-rules-ai-calling`,
+      lastModified: now,
+      changeFrequency: "weekly" as const,
+      priority: 0.99,
+    },
+    {
+      url: `${baseUrl}/guides/dpdp-act-voice-ai`,
+      lastModified: now,
+      changeFrequency: "weekly" as const,
+      priority: 0.99,
+    },
+    {
+      url: `${baseUrl}/guides/ai-voice-agents-d2c-ecommerce`,
+      lastModified: now,
+      changeFrequency: "weekly" as const,
+      priority: 0.99,
+    },
+    {
+      url: `${baseUrl}/guides/ai-voice-agents-clinics-healthcare`,
+      lastModified: now,
+      changeFrequency: "weekly" as const,
+      priority: 0.99,
+    },
+    {
+      url: `${baseUrl}/guides/ai-voice-agent-for-real-estate-developers-india`,
+      lastModified: now,
+      changeFrequency: "weekly" as const,
+      priority: 0.99,
+    },
+    {
+      url: `${baseUrl}/guides/build-vs-buy-voice-ai`,
       lastModified: now,
       changeFrequency: "weekly" as const,
       priority: 0.99,
