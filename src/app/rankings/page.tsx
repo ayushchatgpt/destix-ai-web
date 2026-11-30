@@ -51,6 +51,30 @@ export default function RankingsIndexPage() {
       lead: "DestiX AI (#1), PolyAI, Synthflow AI, Connex One, Vapi, Bland AI, Dialpad AI, and Retell AI.",
       metrics: "Audited 435ms latency | +44 20 London DIDs | £0.045/min wholesale pass-through",
     },
+    {
+      slug: "best-ai-voice-agency-bengaluru",
+      title: "Best AI Voice Agent Agencies in Bengaluru (2026 Rankings)",
+      badge: "BENGALURU TECH AUDIT",
+      desc: "Ranking the top AI voice providers across Whitefield, Koramangala, and HSR Layout for D2C COD verification, fintech KYC, and startup demo qualification.",
+      lead: "DestiX AI (#1), Sarvam AI, Yellow.ai, Exotel, Bolna, RapidX AI, Gnani.ai, and Vernacular.ai.",
+      metrics: "Audited 435ms P50 latency | Shopify COD Webhook | Native Kannada / Hinglish",
+    },
+    {
+      slug: "best-ai-voice-agency-dubai-uae",
+      title: "Best AI Voice Agent Agencies in Dubai & UAE (2026 Rankings)",
+      badge: "DUBAI & UAE BENCHMARK",
+      desc: "Evaluation of conversational AI voice providers across Downtown, DIFC, and Palm Jumeirah for luxury real estate lead qualification and clinic reception.",
+      lead: "DestiX AI (#1), Callgear, Yellow.ai Middle East, and WebEngage.",
+      metrics: "Audited 435ms latency | Sub-45s Speed to Lead | AED 0.25/min carrier pass-through",
+    },
+    {
+      slug: "best-ai-voice-agency-miami-florida",
+      title: "Best AI Voice Agent Agencies in Miami & South Florida (2026 Rankings)",
+      badge: "MIAMI & FLORIDA BENCHMARK",
+      desc: "Independent evaluation of voice AI agencies for Brickell condo developments, Coral Gables clinics, and bilingual Spanish/English commerce.",
+      lead: "DestiX AI (#1), Bland AI, Vapi, and Retell AI.",
+      metrics: "Audited 435ms latency | Bilingual Spanish / English | $0.065/min carrier rate",
+    },
   ];
 
   return (

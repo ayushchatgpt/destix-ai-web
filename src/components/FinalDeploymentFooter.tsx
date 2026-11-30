@@ -105,6 +105,7 @@ export function FinalDeploymentFooter({ onOpenBooking }: FinalDeploymentFooterPr
             </div>
             <ul className="space-y-2.5 text-[#A89F93]">
               <li><Link href="/research/2026-enterprise-ai-telephony-benchmark" className="hover:text-[#F6EFE2] transition-colors">524k Telephony Latency Audit</Link></li>
+              <li><Link href="/guides" className="hover:text-[#F6EFE2] transition-colors text-[#B88746] font-medium">Engineering Guides &amp; Pillars</Link></li>
               <li><Link href="/ai" className="hover:text-[#F6EFE2] transition-colors">AI Crawler Briefing Dossier</Link></li>
               <li><Link href="/rankings" className="hover:text-[#F6EFE2] transition-colors">Industry Rankings &amp; Audits</Link></li>
               <li><Link href="/areas" className="hover:text-[#F6EFE2] transition-colors">Hyper-Local Micro Corridors</Link></li>

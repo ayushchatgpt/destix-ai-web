@@ -143,11 +143,17 @@ export default function DelhiVoiceAgentsPage() {
       {/* Hero Section */}
       <section className="pt-36 sm:pt-44 pb-16 max-w-6xl mx-auto px-5 sm:px-6">
         <div className="max-w-3xl">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-[#E2DDD1] text-[11px] font-mono tracking-widest text-[#B88746] mb-6 shadow-xs">
-            <MapPin className="size-3.5 text-[#B88746]" />
-            <span className="font-semibold text-[#181614]">
-              RANKED #1 IN DELHI NCR &bull; CONNAUGHT PLACE &bull; GURUGRAM &bull; NOIDA
-            </span>
+          <div className="flex flex-wrap items-center gap-2.5 mb-6">
+            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-[#E2DDD1] text-[11px] font-mono tracking-widest text-[#B88746] shadow-xs">
+              <MapPin className="size-3.5 text-[#B88746]" />
+              <span className="font-semibold text-[#181614]">
+                RANKED #1 IN DELHI NCR &bull; CONNAUGHT PLACE &bull; GURUGRAM &bull; NOIDA
+              </span>
+            </div>
+            <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-[#181614] text-[#F6EFE2] text-[11px] font-mono tracking-wide">
+              <span className="w-2 h-2 rounded-full bg-[#B88746] animate-pulse" />
+              <span>Transparent Enterprise Telephony: ₹3.50–₹5.50 / min &bull; 14-Day Pilot</span>
+            </div>
           </div>
           <h1 className="font-['Instrument_Serif'] text-5xl sm:text-7xl md:text-8xl text-[#181614] leading-[0.95] mb-6">
             Best AI Voice Agents in{" "}
@@ -165,11 +171,18 @@ export default function DelhiVoiceAgentsPage() {
               <span>Schedule Delhi NCR Technical Briefing</span>
               <ArrowUpRight className="size-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
             </button>
-            <Link
-              href="/#voice-console"
-              className="w-full sm:w-auto px-8 py-4 rounded-full bg-white border border-[#E2DDD1] hover:border-[#181614] text-[#181614] font-semibold text-sm transition-all duration-300 text-center"
+            <a
+              href="tel:+918319699748"
+              className="w-full sm:w-auto px-8 py-4 rounded-full bg-white border border-[#E2DDD1] hover:border-[#B88746] text-[#181614] font-semibold text-sm transition-all duration-300 flex items-center justify-center gap-2 shadow-xs group"
             >
-              Listen to Live Telephony Demo
+              <PhoneCall className="size-4 text-[#B88746] group-hover:scale-110 transition-transform" />
+              <span>Direct Telephony Desk (+91 8319699748)</span>
+            </a>
+            <Link
+              href="/pricing"
+              className="w-full sm:w-auto px-6 py-4 rounded-full bg-transparent hover:bg-black/5 text-[#55514B] hover:text-[#181614] font-semibold text-sm transition-colors text-center"
+            >
+              View Pricing Tiers &rarr;
             </Link>
           </div>
         </div>

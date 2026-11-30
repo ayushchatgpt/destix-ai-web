@@ -78,9 +78,12 @@ export default function Layout({
                     "url": "https://ayush.company/about",
                     "sameAs": [
                       "https://www.linkedin.com/in/ayush-meena-destixai",
-                      "https://github.com/ayushchatgpt"
+                      "https://github.com/ayushchatgpt",
+                      "https://dev.to/ayushchatgpt",
+                      "https://zenodo.org/records/14435851"
                     ]
-                  }
+                  },
+                  "priceRange": "₹3.50 - ₹5.50 / min (Wholesale Telephony) • ₹35,000 - ₹1,50,000 Turnkey"
                 },
                 "areaServed": [
                   {
