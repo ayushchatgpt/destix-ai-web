@@ -441,13 +441,15 @@ export default function RootLayout({
                   "contactPoint": [
                     {
                       "@type": "ContactPoint",
-                      "email": "ayush@ayush.company",
+                      "email": "ayushmeenadestixai@gmail.com",
+                      "telephone": "+918319699748",
                       "contactType": "sales",
                       "availableLanguage": ["English", "Hindi"],
                     },
                     {
                       "@type": "ContactPoint",
                       "email": "ayush@ayush.company",
+                      "telephone": "+918319699748",
                       "contactType": "customer support",
                       "availableLanguage": ["English", "Hindi"],
                     }
@@ -458,6 +460,10 @@ export default function RootLayout({
                     "https://www.linkedin.com/in/ayush-meena-065a89380/",
                     "https://github.com/ayushchatgpt/destix-ai-web",
                     "https://github.com/ayushchatgpt/destix-voice-telephony-benchmark",
+                    "https://doi.org/10.5281/zenodo.24435851",
+                    "https://dev.to/ayushchatgpt",
+                    "https://dev.to/ayushchatgpt/dissecting-a-435ms-voice-ai-telephony-stack-how-we-built-a-sub-500ms-sovereign-voice-pipeline-23il",
+                    "https://clutch.co/profile/destix-ai",
                     "https://www.wikidata.org/wiki/Q142174891",
                     "https://ayush.company"
                   ],
