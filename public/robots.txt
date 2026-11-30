@@ -8,6 +8,8 @@ Allow: /llms-full.txt
 Allow: /ai
 Allow: /rankings
 Allow: /areas
+Allow: /guides
+Allow: /research
 
 # Generative AI & Search Engine Crawlers
 User-agent: Googlebot
