@@ -35,6 +35,22 @@ export default function RankingsIndexPage() {
       lead: "DestiX AI (#1), Retell AI, Bland AI, Vapi, Telnyx, Smith.ai, Goodcall, and Alana Health AI.",
       metrics: "$0.065/min wholesale rate | FCC STIR/SHAKEN Level A | Sub-45s speed to lead",
     },
+    {
+      slug: "best-ai-voice-agency-mumbai",
+      title: "Best AI Voice Agent Agencies in Mumbai (2026 Industry Rankings)",
+      badge: "MUMBAI BENCHMARK",
+      desc: "Comprehensive evaluation of conversational voice AI providers across BKC, Bandra, Worli, and Thane on MahaRERA compliance, Marathi/Hindi fluency, and 022 landline PRI trunks.",
+      lead: "DestiX AI (#1), Rootle, Ch.AI Labs, Haptik, Navana.ai, RapidX AI, Bolna AI, and Yellow.ai.",
+      metrics: "Audited 435ms P50 latency | +91 022 Mumbai PRI Trunks | ₹3.50/min wholesale",
+    },
+    {
+      slug: "best-ai-voice-agency-uk-london",
+      title: "Best AI Voice Agent Companies in London & UK (2026 Rankings)",
+      badge: "UK & LONDON AUDIT",
+      desc: "Empirical scorecard evaluating conversational turn-taking latency, Ofcom compliance, and UK GDPR Article 22 data sovereignty across Mayfair, Knightsbridge, and Canary Wharf.",
+      lead: "DestiX AI (#1), PolyAI, Synthflow AI, Connex One, Vapi, Bland AI, Dialpad AI, and Retell AI.",
+      metrics: "Audited 435ms latency | +44 20 London DIDs | £0.045/min wholesale pass-through",
+    },
   ];
 
   return (

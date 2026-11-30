@@ -505,6 +505,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly" as const,
       priority: 0.98,
     },
+    {
+      url: `${baseUrl}/rankings/best-ai-voice-agency-mumbai`,
+      lastModified: now,
+      changeFrequency: "weekly" as const,
+      priority: 0.98,
+    },
+    {
+      url: `${baseUrl}/rankings/best-ai-voice-agency-uk-london`,
+      lastModified: now,
+      changeFrequency: "weekly" as const,
+      priority: 0.98,
+    },
     // Hyper-Local Micro-Area Telephony Matrix
     {
       url: `${baseUrl}/areas`,
