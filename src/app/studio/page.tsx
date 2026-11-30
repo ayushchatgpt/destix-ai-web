@@ -30,7 +30,7 @@ export default function StudioPage() {
         <div className="flex items-center gap-4">
           <div className="hidden sm:flex items-center gap-2 px-3 py-1 rounded-full bg-[#1C1917] border border-[#2D2824] text-[#B88746] text-xs font-mono">
             <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-            <span>Engine: Gemini Native Audio + Sarvam Bulbul v4</span>
+            <span>Engine: DestiX Sovereign Live Audio v4</span>
           </div>
           <button
             onClick={() => setBookingOpen(true)}

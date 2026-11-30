@@ -27,7 +27,7 @@ export const VOICE_STUDIO_AGENTS: StudioAgentDefinition[] = [
     id: "south-delhi-luxury",
     name: "South Delhi Luxury Real Estate",
     category: "High-Net-Worth Advisory",
-    agentName: "Sarah (Amelia Voice)",
+    agentName: "Sarah (Advisory Desk)",
     latency: "<500ms Real-Time",
     badge: "Live Real-Time Agent",
     accentColor: "amber",

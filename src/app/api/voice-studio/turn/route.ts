@@ -50,7 +50,7 @@ async function generateReplyText(
       if (res.ok) {
         const data = await res.json();
         const text = data?.choices?.[0]?.message?.content?.trim();
-        if (text) return { text, llmProvider: "sarvam-105b-conversations" };
+        if (text) return { text, llmProvider: "destix-sovereign-core" };
       }
     } catch (e) {
       console.warn("Sarvam chat error:", e);
@@ -85,7 +85,7 @@ async function generateReplyText(
       if (res.ok) {
         const data = await res.json();
         const text = data?.candidates?.[0]?.content?.parts?.[0]?.text?.trim();
-        if (text) return { text, llmProvider: "gemini-3.5-flash-lite" };
+        if (text) return { text, llmProvider: "destix-adaptive-core" };
       }
     } catch (e) {
       console.warn("Gemini fallback chat error:", e);
@@ -132,7 +132,7 @@ async function synthesizeVoice(
           return {
             audioBase64: b64,
             mimeType: "audio/mpeg",
-            ttsProvider: "sarvam-bulbul-v4",
+            ttsProvider: "DestiX Neural Voice",
           };
         }
       }
@@ -172,7 +172,7 @@ async function synthesizeVoice(
           return {
             audioBase64: inline.data,
             mimeType: inline.mimeType || "audio/wav",
-            ttsProvider: "gemini-flash-tts",
+            ttsProvider: "DestiX Global Neural Voice",
           };
         }
       }

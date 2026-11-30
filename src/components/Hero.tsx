@@ -19,19 +19,19 @@ export function Hero({ onOpenBooking, onScrollToDemo }: HeroProps) {
   const transcripts = [
     {
       speaker: "DestiX Agent",
-      voiceLabel: "Sarvam Neural · Amelia",
+      voiceLabel: "DestiX Neural · Private Advisor",
       audioUrl: "/audio/hero-turn-0.mp3",
       text: "Good afternoon. I noticed your private inquiry regarding the Palm Jebel Ali seafront residences with Premier UAE Luxury Real Estate Advisory. Are you exploring this for portfolio capital allocation or a family residence?",
     },
     {
       speaker: "Prospect (Investor)",
-      voiceLabel: "Sarvam Neural · Varun",
+      voiceLabel: "Caller · Executive Investor",
       audioUrl: "/audio/hero-turn-1.mp3",
       text: "Looking for an oceanfront family estate within the next 90 days. Budget is around AED 25 million.",
     },
     {
       speaker: "DestiX Agent",
-      voiceLabel: "Sarvam Neural · Amelia",
+      voiceLabel: "DestiX Neural · Private Advisor",
       audioUrl: "/audio/hero-turn-2.mp3",
       text: "Understood. I have dispatched the confidential Palm Jebel Ali briefing dossier directly to your WhatsApp and scheduled a private briefing with our Senior Managing Advisor for tomorrow at 11 AM.",
     },

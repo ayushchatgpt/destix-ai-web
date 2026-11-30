@@ -259,7 +259,7 @@ export function VoiceDemoConsole({ onOpenBooking }: VoiceDemoConsoleProps) {
           </h2>
 
           <p className="text-sm sm:text-base text-[#A8A29E] leading-relaxed">
-            Speak live with any vertical agent below in English, Arabic, or Hindi—powered by real-time bidirectional native audio and Sarvam Bulbul neural voice synthesis with instant interruption handling.
+            Speak live with any vertical agent below in English, Arabic, or Hindi—powered by real-time bidirectional native audio and DestiX Sovereign Neural voice synthesis with instant interruption handling.
           </p>
         </div>
 
@@ -315,7 +315,7 @@ export function VoiceDemoConsole({ onOpenBooking }: VoiceDemoConsoleProps) {
               {isConnected
                 ? engineMode === "live-ws"
                   ? "Live Native Audio Stream"
-                  : "Sarvam Neural Voice Active"
+                  : "DestiX Neural Voice Active"
                 : "Global Real-Time Sandbox Ready"}
             </span>
           </div>
@@ -330,7 +330,7 @@ export function VoiceDemoConsole({ onOpenBooking }: VoiceDemoConsoleProps) {
                   Live Neural Text-to-Speech Sandbox ({selectedAgent.agentName})
                 </h3>
                 <p className="text-xs text-[#888277]">
-                  Audition natural Sarvam Bulbul / Gemini neural synthesis in your selected language.
+                  Audition DestiX low-latency neural speech synthesis in your selected global language.
                 </p>
               </div>
               {ttsProviderLabel && (
@@ -674,7 +674,7 @@ export function VoiceDemoConsole({ onOpenBooking }: VoiceDemoConsoleProps) {
                     <span>
                       {engineMode === "live-ws"
                         ? "Full-Duplex WebSocket Audio Active"
-                        : "Sarvam Neural Turn Engine Active"}
+                        : "DestiX Neural Turn Engine Active"}
                     </span>
                   </div>
                 )}
@@ -728,9 +728,9 @@ export function VoiceDemoConsole({ onOpenBooking }: VoiceDemoConsoleProps) {
           </div>
 
           <div className="flex items-center gap-4 text-[11px]">
-            <span>Gemini Native Audio</span>
+            <span>DestiX Sovereign Audio</span>
             <span>•</span>
-            <span>Sarvam Bulbul v4</span>
+            <span>Neural Voice Core</span>
             <span>•</span>
             <span className="text-emerald-400">435ms P50 latency</span>
           </div>
