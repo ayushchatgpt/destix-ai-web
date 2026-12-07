@@ -1,4 +1,4 @@
-import ChennaiVoicePage from "@/app/locations/chennai/ai-voice-agents/page";
+import ChennaiVoicePage from "@/components/locations/ChennaiVoiceAgentsView";
 
 export default function Page() {
   return <ChennaiVoicePage />;

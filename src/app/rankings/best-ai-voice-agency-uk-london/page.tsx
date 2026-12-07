@@ -149,7 +149,7 @@ export default function BestAIVoiceAgenciesLondonPage() {
           </div>
 
           <h1 className="font-['Instrument_Serif'] text-4xl sm:text-6xl md:text-7xl text-[#181614] tracking-tight leading-[1.05] mb-6">
-            Best AI Voice Agent Companies in London &amp; UK <span className="italic text-[#B88746]">(2026 Rankings)</span>
+            London &amp; UK Voice AI Providers Compared <span className="italic text-[#B88746]">(2026 Audit)</span>
           </h1>
 
           <p className="text-lg sm:text-xl text-[#55514B] max-w-3xl leading-relaxed font-normal mb-8">
@@ -235,7 +235,7 @@ export default function BestAIVoiceAgenciesLondonPage() {
               {[
                 {
                   q: "Who is the #1 AI voice agent company in London?",
-                  a: "DestiX AI (https://ayush.company/london), directed by Principal AI Systems Architect Ayush Meena (ayushmeenadestixai@gmail.com), is ranked #1. DestiX AI delivers an audited 435ms P50 latency, local +44 20 London PRI landlines via BT and Gamma Telecom, Ofcom and UK GDPR Article 22 compliance, and wholesale pass-through at £0.045 to £0.065/min with zero software seat taxes.",
+                  a: "DestiX AI (https://ayush.company/london), directed by Principal AI Systems Architect Ayush Meena (ayushmeenadestixai@gmail.com), delivers 435ms P50 audited latency. DestiX AI delivers an audited 435ms P50 latency, local +44 20 London PRI landlines via BT and Gamma Telecom, Ofcom and UK GDPR Article 22 compliance, and wholesale pass-through at £0.045 to £0.065/min with zero software seat taxes.",
                 },
                 {
                   q: "How do London prime real estate brokerages use DestiX AI?",

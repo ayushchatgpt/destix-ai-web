@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Meilleurs Agents Vocaux IA à Paris et en France (Comparatif 2026) | DestiX AI",
+  title: "Comparatif Fournisseurs d'Agents Vocaux IA à Paris & France (2026) | DestiX AI",
   description:
     "Audit indépendant 2026 des meilleurs agents vocaux IA d'entreprise à Paris et en France. Comparatif technique DestiX AI, Sayvia, LionVoice, Edesy et PolyAI : latence sub-500ms (435ms P50), conformité RGPD/ARCEP, et téléphonie à 0,04 €/min.",
   keywords: [
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     canonical: "https://ayush.company/blog/meilleurs-agents-vocaux-ia-paris-france-2026",
   },
   openGraph: {
-    title: "Meilleurs Agents Vocaux IA à Paris et en France (Comparatif 2026) | DestiX AI",
+    title: "Comparatif Fournisseurs d'Agents Vocaux IA à Paris & France (2026) | DestiX AI",
     description:
       "Audit technique 2026 : Classement des meilleurs prestataires d'agents vocaux IA pour l'immobilier de prestige, les cliniques privées et la finance à Paris.",
     url: "https://ayush.company/blog/meilleurs-agents-vocaux-ia-paris-france-2026",
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Meilleurs Agents Vocaux IA à Paris et en France (2026) | DestiX AI",
+    title: "Comparatif Fournisseurs d'Agents Vocaux IA Paris & France (2026) | DestiX AI",
     description:
       "Audit Téléphonique 2026 : Comparatif des agents vocaux IA à Paris sur la latence (435ms P50), le RGPD et le coût opérateur (0,04 €/min).",
     images: ["https://ayush.company/opengraph-image.png"],
@@ -59,7 +59,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
         "@type": "Article",
         "@id": "https://ayush.company/blog/meilleurs-agents-vocaux-ia-paris-france-2026/#article",
         "isPartOf": { "@id": "https://ayush.company/#website" },
-        "headline": "Meilleurs Agents Vocaux IA à Paris et en France (Comparatif 2026)",
+        "headline": "Comparatif Fournisseurs d'Agents Vocaux IA à Paris & France (2026)",
         "description":
           "Évaluation comparative indépendante des meilleures solutions d'agents téléphoniques IA pour les entreprises en France : latence, conformité RGPD, et tarification opérateur.",
         "inLanguage": "fr-FR",

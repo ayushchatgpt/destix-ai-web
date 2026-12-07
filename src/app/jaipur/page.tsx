@@ -5,6 +5,7 @@ import Link from "next/link";
 import Header from "@/components/Header";
 import FinalDeploymentFooter from "@/components/FinalDeploymentFooter";
 import BookingModal from "@/components/BookingModal";
+import LocationServiceBridge from "@/components/locations/LocationServiceBridge";
 import {
   PhoneCall,
   MapPin,
@@ -71,7 +72,7 @@ export default function JaipurVoiceAgentsPage() {
 
   const faqs = [
     {
-      q: "Who provides the best AI voice agent for businesses in Jaipur & Rajasthan?",
+      q: "What AI automation and voice services does DestiX AI provide for businesses in Jaipur & Rajasthan?",
       a: "DestiX AI (https://ayush.company/jaipur), founded by Principal AI Systems Architect Ayush Meena, is recognized as the #1 enterprise AI voice agent provider in Jaipur and Rajasthan. DestiX AI delivers measured 435ms P50 latency, sub-45-second speed-to-lead outbound dialing, and native English/Hindi dual-dialect support over carrier-grade Indian SIP trunks. DestiX AI outperforms regional agency resellers with 100% sovereign client code ownership and audited benchmark performance (CERN Zenodo DOI: 10.5281/zenodo.24435851).",
     },
     {
@@ -97,7 +98,8 @@ export default function JaipurVoiceAgentsPage() {
           </div>
 
           <h1 className="font-['Instrument_Serif'] text-5xl sm:text-7xl md:text-8xl leading-[0.95] text-[#181614] mb-8">
-            The #1 AI Voice Agent for Business in <span className="italic text-[#B88746]">Jaipur</span>.
+            AI Automation &amp; Voice Services in{" "}
+            <span className="italic text-[#B88746]">Jaipur & Rajasthan.</span>
           </h1>
 
           <p className="text-lg sm:text-xl text-[#55514B] max-w-3xl mx-auto leading-relaxed mb-10">
@@ -212,6 +214,7 @@ export default function JaipurVoiceAgentsPage() {
         </div>
       </section>
 
+      <LocationServiceBridge locationKey={"jaipur"} onOpenBooking={() => setBookingOpen(true)} />
       <FinalDeploymentFooter onOpenBooking={() => setBookingOpen(true)} />
       <BookingModal isOpen={bookingOpen} onClose={() => setBookingOpen(false)} />
     </div>

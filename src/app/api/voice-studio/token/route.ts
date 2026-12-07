@@ -2,6 +2,8 @@ import { NextResponse } from "next/server";
 import { getLanguageDirective, getStudioAgent } from "@/lib/voiceStudioAgents";
 import { VoiceLanguage } from "@/types/dograh";
 
+export const runtime = "edge";
+
 // Lightweight per-IP rate limiting to protect free-tier quota from abuse
 const tokenHits = new Map<string, number[]>();
 const WINDOW_MS = 10 * 60 * 1000;
@@ -57,6 +59,10 @@ export async function POST(request: Request) {
     }
 
     // Mint a single-use short-lived ephemeral token so the API key never leaves the server
+    const nowMs = Date.now();
+    const newSessionExpireTime = new Date(nowMs + 5 * 60 * 1000).toISOString();
+    const expireTime = new Date(nowMs + 15 * 60 * 1000).toISOString();
+
     const tokenRes = await fetch(
       "https://generativelanguage.googleapis.com/v1alpha/auth_tokens",
       {
@@ -65,8 +71,13 @@ export async function POST(request: Request) {
           "Content-Type": "application/json",
           "x-goog-api-key": geminiKey,
         },
-        body: JSON.stringify({ uses: 1 }),
+        body: JSON.stringify({
+          uses: 1,
+          newSessionExpireTime,
+          expireTime,
+        }),
         cache: "no-store",
+        signal: AbortSignal.timeout(4500),
       }
     );
 
@@ -105,8 +116,8 @@ export async function POST(request: Request) {
     return NextResponse.json({
       mode: "live",
       wsUrl,
-      model: "models/gemini-2.5-flash-native-audio-latest",
-      fallbackModel: "models/gemini-3.1-flash-live-preview",
+      model: "models/gemini-3.1-flash-live-preview",
+      fallbackModel: "models/gemini-2.5-flash-native-audio-latest",
       agentId: agent.id,
       agentName: agent.agentName,
       voiceName: agent.geminiVoice,

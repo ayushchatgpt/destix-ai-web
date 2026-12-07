@@ -246,7 +246,7 @@ export default function RealEstateLandingPage() {
                 <div className="flex justify-between text-xs font-mono font-semibold mb-2">
                   <span className="text-[#55514B]">MONTHLY META / GOOGLE AD SPEND</span>
                   <span className="text-[#B88746] font-bold text-sm">
-                    ${monthlySpend.toLocaleString()} / AED {(monthlySpend * 3.67).toLocaleString()}
+                    ${monthlySpend.toLocaleString("en-US")} / AED {(monthlySpend * 3.67).toLocaleString("en-US")}
                   </span>
                 </div>
                 <input
@@ -269,7 +269,7 @@ export default function RealEstateLandingPage() {
                 <div className="flex justify-between text-xs font-mono font-semibold mb-2">
                   <span className="text-[#55514B]">AVERAGE PROPERTY TRANSACTION VALUE</span>
                   <span className="text-[#181614] font-bold text-sm">
-                    ${avgDealValue.toLocaleString()} / AED {(avgDealValue * 3.67).toLocaleString()}
+                    ${avgDealValue.toLocaleString("en-US")} / AED {(avgDealValue * 3.67).toLocaleString("en-US")}
                   </span>
                 </div>
                 <input
@@ -321,10 +321,10 @@ export default function RealEstateLandingPage() {
               <div>
                 <div className="text-[11px] font-mono text-[#888277]">ANNUALIZED RECOVERED PIPELINE</div>
                 <div className="text-3xl sm:text-4xl font-serif font-bold text-[#F6F4EE]">
-                  ${(addedPipeline * 12).toLocaleString()}
+                  ${(addedPipeline * 12).toLocaleString("en-US")}
                 </div>
                 <div className="text-xs font-mono text-[#B88746] mt-0.5">
-                  &asymp; AED {((addedPipeline * 12) * 3.67).toLocaleString()} Gross GDV
+                  &asymp; AED {((addedPipeline * 12) * 3.67).toLocaleString("en-US")} Gross GDV
                 </div>
               </div>
 

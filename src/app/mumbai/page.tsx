@@ -1,4 +1,4 @@
-import MumbaiVoicePage from "@/app/locations/mumbai/ai-voice-receptionist/page";
+import MumbaiVoicePage from "@/components/locations/MumbaiVoiceAgentsView";
 
 export default function Page() {
   return <MumbaiVoicePage />;

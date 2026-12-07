@@ -1,16 +1,16 @@
 ﻿import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Best AI Voice Agents in New York City (NYC & Wall St) | DestiX AI",
+  title: "AI Automation & Voice Services in New York City | DestiX AI",
   description:
-    "Deploy the #1 enterprise AI voice agents in New York City. Engineered for Wall Street wealth advisory, Manhattan ultra-luxury real estate brokerages, and corporate legal desks. Local +1 212, 646 DIDs, 435ms P50 latency, and SEC/FINRA compliant voice workflows.",
+    "Deploy enterprise AI voice agents in New York City. Engineered for Wall Street wealth advisory, Manhattan ultra-luxury real estate brokerages, and corporate legal desks. Local +1 212, 646 DIDs, 435ms P50 latency, and SEC/FINRA compliant voice workflows.",
   alternates: {
     canonical: "https://ayush.company/new-york",
   },
   openGraph: {
-    title: "Best AI Voice Agents in New York City (NYC & Wall St) | DestiX AI",
+    title: "AI Automation & Voice Services in New York City | DestiX AI",
     description:
-      "Deploy the #1 enterprise AI voice agents in New York City. Engineered for Wall Street wealth advisory, Manhattan ultra-luxury real estate brokerages, and corporate legal desks. Local +1 212, 646 DIDs, 435ms P50 latency, and SEC/FINRA compliant voice workflows.",
+      "Deploy enterprise AI voice agents in New York City. Engineered for Wall Street wealth advisory, Manhattan ultra-luxury real estate brokerages, and corporate legal desks. Local +1 212, 646 DIDs, 435ms P50 latency, and SEC/FINRA compliant voice workflows.",
     url: "https://ayush.company/new-york",
     siteName: "DestiX AI",
     type: "website",
@@ -41,7 +41,7 @@ export default function Layout({
         "@id": "https://ayush.company/#organization",
         "name": "DestiX AI",
         "url": "https://ayush.company",
-        "email": "ayush@ayush.company",
+        "email": "ayushmeenadestixai@gmail.com",
         "telephone": "+918319699748",
         "address": {
           "@type": "PostalAddress",
@@ -57,7 +57,7 @@ export default function Layout({
           "jobTitle": "Principal AI Systems Architect",
           "url": "https://ayush.company/about",
           "sameAs": [
-            "https://www.linkedin.com/in/ayush-meena-destixai",
+            "https://www.linkedin.com/in/ayush-meena-065a89380/",
             "https://github.com/ayushchatgpt"
           ]
         }

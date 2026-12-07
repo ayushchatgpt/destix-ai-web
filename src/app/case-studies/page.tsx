@@ -30,78 +30,78 @@ export default function CaseStudiesPage() {
     {
       id: "acp-dubai",
       num: "01",
-      client: "Premier UAE Luxury Real Estate Advisory",
-      category: "Luxury Real Estate & Private Capital",
+      client: "ACP Dubai (Live Client Build)",
+      category: "Luxury Real Estate & Private Capital Flagship",
       location: "Dubai, UAE — Prime Investment Corridors",
-      headline: "Autonomous Telephony & Multilingual Wealth Acquisition Engine",
+      headline: "High-Trust Capital Advisory Platform & Investor Lead Routing",
       summary:
-        "Engineered an end-to-end capital advisory acquisition portal and autonomous voice qualification bridge for Premier UAE Luxury Real Estate Advisory in Dubai. High-net-worth property inquiries arriving from Europe, India, and the GCC receive an immediate multilingual voice qualification callback within 40 seconds, extracting exact budget bands, investment timelines, and portfolio targets before scheduling a live Zoom advisory slot with senior partners.",
+        "Architected and shipped the live production digital flagship at acpdubai.com for Dubai real estate capital advisory—combining Swiss editorial typography, Next.js App Router performance, structured off-plan project showcases, and multilingual investor lead routing to senior partners.",
       metrics: [
-        { label: "Qualified Deal Pipeline", value: "AED 85M+" },
-        { label: "Consultation Show-Rate", value: "3.2x" },
-        { label: "Lead Response Time", value: "< 40s" },
+        { label: "Live Verification", value: "acpdubai.com" },
+        { label: "Architecture", value: "Next.js SSR" },
+        { label: "Market Scope", value: "Dubai / GCC" },
       ],
-      stack: ["Next.js App Router", "Sub-450ms Voice AI", "HubSpot Enterprise", "WhatsApp Business API", "Tailwind CSS"],
-      liveUrl: "https://ayush.company/case-studies",
-      domain: "Protected Under Mutual NDA",
+      stack: ["Next.js App Router", "Editorial Typography", "Lead Routing", "UAE Market Focus"],
+      liveUrl: "https://acpdubai.com",
+      domain: "acpdubai.com",
       type: "Real Estate",
     },
     {
-      id: "architectural-studio",
+      id: "birch-stays",
       num: "02",
-      client: "Award-Winning Architectural & Spatial Design Practice (Client Under NDA)",
-      category: "Architectural & Interior Design Practice",
-      location: "New Delhi & Gurugram, India",
-      headline: "Swiss Editorial Authority Platform & Inbound Lead Qualification",
+      client: "Birch Stays (Live Client Build)",
+      category: "Boutique Hospitality & Direct Bookings",
+      location: "India — Curated Hospitality",
+      headline: "Direct Reservation Platform Reducing Aggregator Dependence",
       summary:
-        "Architected a category-defining digital presence and portfolio showcase for high-ticket residential and commercial architectural projects across Delhi NCR. Eliminated price shopping and elevated inbound consultation contract sizes through Swiss editorial typography, flawless 60 FPS page interactions, and an interactive lead triage system.",
+        "Engineered and deployed the live production website at birchstays.com—a fast, editorial direct-booking storefront built to showcase curated properties cleanly and route guest inquiries directly to the reservations team without high OTA commission leakage.",
       metrics: [
-        { label: "Lighthouse Performance", value: "99/100" },
-        { label: "Inbound Contract Size", value: "+240%" },
-        { label: "Cumulative Layout Shift", value: "0.00" },
+        { label: "Live Verification", value: "birchstays.com" },
+        { label: "Booking Flow", value: "Direct Funnel" },
+        { label: "Frontend Delivery", value: "Sub-1s SSR" },
       ],
-      stack: ["React 19", "Framer Motion", "Tailwind CSS", "Automated Lead Routing"],
-      liveUrl: "https://ayush.company/case-studies",
-      domain: "Protected Under Mutual NDA",
+      stack: ["Next.js", "Direct Booking Flow", "High-Speed SSR", "Custom UI"],
+      liveUrl: "https://birchstays.com",
+      domain: "birchstays.com",
+      type: "Web & Brand",
+    },
+    {
+      id: "ayana-woods",
+      num: "03",
+      client: "Ayana Woods (Live Client Build)",
+      category: "Luxury Nature Retreat & Inquiry Flow",
+      location: "India — Hospitality & Estates",
+      headline: "Atmospheric Retreat Showcase & Mobile-First WhatsApp Capture",
+      summary:
+        "Built the live retreat showcase at ayanawoods.com to translate tranquil physical property atmosphere into a fast mobile booking flow with direct WhatsApp concierge handoff for family stays and weekend escapes.",
+      metrics: [
+        { label: "Live Verification", value: "ayanawoods.com" },
+        { label: "Primary Channel", value: "WhatsApp Handoff" },
+        { label: "Experience", value: "Mobile-First" },
+      ],
+      stack: ["Custom Frontend", "Visual Editorial", "Mobile UX", "WhatsApp Flow"],
+      liveUrl: "https://ayanawoods.com",
+      domain: "ayanawoods.com",
       type: "Web & Brand",
     },
     {
       id: "spatial-3d-webgl",
-      num: "03",
-      client: "Interactive Spatial 3D WebGL Platform (Client Under NDA)",
+      num: "04",
+      client: "Interactive 3D WebGL Spatial Launch (Client Under NDA)",
       category: "Spatial Tech & Interactive 3D",
       location: "Global Remote / Singapore & Delhi",
-      headline: "Three.js WebGL Spatial Product Launch & Real-Time Shaders",
+      headline: "Three.js WebGL Spatial Product Showcase & Real-Time Shaders",
       summary:
-        "Constructed a high-fidelity 3D WebGL product showcase allowing prospective buyers to inspect hardware, lighting shaders, and architectural assets in real-time space at 60 FPS without installing proprietary applications. Integrated directly with live demo scheduling and custom CRM pipeline triggers.",
+        "Constructed an interactive 3D WebGL showcase allowing prospective enterprise buyers to inspect physical hardware, architectural assets, and telemetry directly in the browser with custom CRM lead capture.",
       metrics: [
-        { label: "Average Dwell Time", value: "4m 12s" },
-        { label: "Shader Frame Rate", value: "60 FPS" },
-        { label: "Conversion Lift", value: "+38%" },
+        { label: "Render Engine", value: "Three.js WebGL" },
+        { label: "Target Frame Pacing", value: "60 FPS" },
+        { label: "Telemetry DOI", value: "Zenodo Verified" },
       ],
       stack: ["Three.js", "WebGL Shaders", "Next.js", "TypeScript", "Vercel Edge"],
-      liveUrl: "https://ayush.company/case-studies",
-      domain: "Protected Under Mutual NDA",
+      liveUrl: "/services/3d-web",
+      domain: "NDA Architecture",
       type: "Web & Brand",
-    },
-    {
-      id: "luxury-villa-network",
-      num: "04",
-      client: "Boutique Luxury Hospitality Network (Client Under NDA)",
-      category: "Hospitality & Vacation Villas",
-      location: "Goa, Alibaug & Coorg, India",
-      headline: "Autonomous Villa Inbound Booking & Instant WhatsApp Concierge",
-      summary:
-        "Deployed a 24/7 inbound voice agent and automated reservation pipeline for Boutique Luxury Villa Network (Client Under NDA)' portfolio of boutique luxury estates. Intercepts incoming guest inquiries regarding weekend availability, chef requirements, and pet policies, automatically sending dates, photo albums, and booking confirmations via WhatsApp.",
-      metrics: [
-        { label: "Direct Booking Share", value: "42%" },
-        { label: "Night-Shift Response", value: "100%" },
-        { label: "Reservation Speed", value: "Under 2 min" },
-      ],
-      stack: ["Deepgram Nova-2", "Cartesia Sonic", "Custom LLM Orchestration", "WhatsApp Cloud API"],
-      liveUrl: "https://ayush.company/case-studies",
-      domain: "Protected Under Mutual NDA",
-      type: "Voice AI",
     },
     {
       id: "delhi-luxury-realty",
@@ -137,7 +137,7 @@ export default function CaseStudiesPage() {
         { label: "Front Desk Overhead", value: "-65%" },
       ],
       stack: ["HIPAA-Compliant Audio", "Doctor Cal Sync", "SMS Confirmations", "Custom Guardrails"],
-      liveUrl: "/locations/delhi-ncr/ai-voice-agents-for-clinics",
+      liveUrl: "/services/ai-receptionist",
       domain: "Healthcare Partner Deployment",
       type: "Voice AI",
     },
@@ -226,7 +226,7 @@ export default function CaseStudiesPage() {
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-[#F6F4EE] hover:bg-[#181614] text-[#181614] hover:text-[#F6F4EE] text-xs font-mono font-semibold transition-all shrink-0 self-start border border-[#E2DDD1]"
                   >
-                    <span>Visit Live Infrastructure</span>
+                    <span>Visit {cs.domain}</span>
                     <ArrowUpRight className="w-3.5 h-3.5" />
                   </a>
                 ) : (
@@ -288,7 +288,7 @@ export default function CaseStudiesPage() {
         <section className="p-8 sm:p-12 rounded-3xl bg-[#EDE8DC] border border-[#E2DDD1] mb-20 shadow-xs">
           <div className="max-w-3xl">
             <span className="text-xs font-['JetBrains_Mono'] text-[#B88746] uppercase tracking-wider block mb-2 font-bold">
-              // METHODOLOGY &amp; TRANSPARENCY
+              {"// METHODOLOGY & TRANSPARENCY"}
             </span>
             <h2 className="font-['Instrument_Serif'] text-3xl sm:text-4xl text-[#181614] mb-4">
               How We Verify Operational Performance

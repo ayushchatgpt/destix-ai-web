@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Dubai AI Studio & AI Voice Agents for Real Estate | DestiX AI",
+  title: "AI Automation & Voice Services in Dubai & UAE | DestiX AI",
   description:
     "DestiX AI Dubai: Autonomous AI voice agents for prime UAE real estate, bilingual Arabic/English telephony, sub-45-second speed to lead, and bespoke 3D WebGL storefronts for Dubai Hills, Palm Jebel Ali, and DIFC family offices.",
   keywords: [
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     canonical: "https://ayush.company/dubai",
   },
   openGraph: {
-    title: "Dubai AI Studio & AI Voice Agents for Real Estate | DestiX AI",
+    title: "AI Automation & Voice Services in Dubai & UAE | DestiX AI",
     description:
       "Enterprise autonomous voice agents and bespoke 3D WebGL platforms for prime Dubai brokerages, luxury developers, and UAE family offices. Sub-45s speed to lead.",
     url: "https://ayush.company/dubai",
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Dubai AI Studio & AI Voice Agents for Real Estate | DestiX AI",
+    title: "AI Automation & Voice Services in Dubai & UAE | DestiX AI",
     description:
       "Autonomous voice infrastructure and 3D WebGL digital storefronts for Dubai real estate developers and HNW wealth desks.",
       images: ["https://ayush.company/og-dubai.png"],

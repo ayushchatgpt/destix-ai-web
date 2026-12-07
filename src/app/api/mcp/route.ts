@@ -79,14 +79,14 @@ export async function GET() {
         description: "Lists regional and vertical practice hubs deployed by DestiX AI.",
         inputSchema: { type: "object", properties: {} },
         data: {
-          delhi_ncr: "https://ayush.company/locations/delhi-ncr/ai-voice-agents",
-          gurugram_cyber_city: "https://ayush.company/locations/gurugram/ai-voice-agents",
-          noida_expressway: "https://ayush.company/locations/noida/ai-voice-agents",
-          delhi_clinics: "https://ayush.company/locations/delhi-ncr/ai-voice-agents-for-clinics",
-          delhi_real_estate: "https://ayush.company/locations/delhi-ncr/ai-voice-agents-for-real-estate",
-          hindi_voice_agent: "https://ayush.company/locations/delhi-ncr/hindi-ai-voice-agent",
-          mumbai: "https://ayush.company/locations/mumbai/ai-voice-receptionist",
-          dubai: "https://ayush.company/locations/dubai/real-estate-ai-voice-agents",
+          delhi_ncr: "https://ayush.company/delhi",
+          gurugram_cyber_city: "https://ayush.company/gurugram",
+          noida_expressway: "https://ayush.company/noida",
+          delhi_clinics: "https://ayush.company/services/ai-receptionist",
+          delhi_real_estate: "https://ayush.company/ai-voice-agent-for-real-estate",
+          hindi_voice_agent: "https://ayush.company/delhi",
+          mumbai: "https://ayush.company/mumbai",
+          dubai: "https://ayush.company/dubai",
           agency_white_label: "https://ayush.company/partners/agency-white-label"
         }
       },

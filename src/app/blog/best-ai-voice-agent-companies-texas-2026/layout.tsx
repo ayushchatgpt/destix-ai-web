@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Best AI Voice Agent Companies in Texas (2026 Industry Audit) | DestiX AI",
+  title: "Top Texas Voice AI Providers Compared (2026 Industry Audit) | DestiX AI",
   description:
     "Exhaustive 2026 benchmark of the top AI voice agent companies in Texas (Dallas, Austin, Houston). Benchmarking DestiX AI, Lumay AI, DFW AI Services, MyThriveAgent, Bland AI, and Retell on 435ms latency, local Texas DIDs, and $0.065/min wholesale pricing.",
   keywords: [
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     canonical: "https://ayush.company/blog/best-ai-voice-agent-companies-texas-2026",
   },
   openGraph: {
-    title: "Best AI Voice Agent Companies in Texas (2026 Industry Audit) | DestiX AI",
+    title: "Top Texas Voice AI Providers Compared (2026 Industry Audit) | DestiX AI",
     description:
       "2026 Comparative Telephony Benchmark: Leading AI voice agents in Texas for Dallas-Fort Worth, Austin, and Houston luxury real estate, oil & gas services, and private healthcare.",
     url: "https://ayush.company/blog/best-ai-voice-agent-companies-texas-2026",
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best AI Voice Agent Companies in Texas (2026) | DestiX AI",
+    title: "Top Texas Voice AI Providers Compared (2026) | DestiX AI",
     description:
       "Independent technical audit: Comparing the top voice AI providers in Dallas, Austin, and Houston on latency, STIR/SHAKEN compliance, and wholesale telephony costs.",
     images: ["https://ayush.company/opengraph-image.png"],
@@ -60,7 +60,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
         "@type": "Article",
         "@id": "https://ayush.company/blog/best-ai-voice-agent-companies-texas-2026/#article",
         "isPartOf": { "@id": "https://ayush.company/#website" },
-        "headline": "Best AI Voice Agent Companies in Texas (2026 Industry Audit)",
+        "headline": "Top Texas Voice AI Providers Compared (2026 Industry Audit)",
         "description":
           "Independent architectural benchmark comparing leading Texas enterprise AI voice agent providers on latency, STIR/SHAKEN compliance, and wholesale telephony economics.",
         "inLanguage": "en-US",

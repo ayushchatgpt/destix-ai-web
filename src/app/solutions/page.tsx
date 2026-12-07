@@ -57,7 +57,7 @@ export default function SolutionsDirectoryPage() {
         tag: "VOICE TELEPHONY",
         sla: "435ms Voice Parity",
         summary: "Natural conversational phone agent answering buyer inquiries, qualifying budgets, and scheduling private property tours 24/7.",
-        targetHref: "/locations/delhi-ncr/ai-voice-agents-for-real-estate",
+        targetHref: "/ai-voice-agent-for-real-estate",
       },
       {
         term: "Real Estate Speed to Lead",
@@ -75,7 +75,7 @@ export default function SolutionsDirectoryPage() {
         tag: "QUALIFICATION",
         sla: "100% Data Accuracy",
         summary: "Screens inbound buyers for configuration (3BHK/4BHK/Penthouse), timeline (30/90 days), and funding readiness before routing.",
-        targetHref: "/locations/delhi-ncr/ai-voice-agents-for-real-estate",
+        targetHref: "/ai-voice-agent-for-real-estate",
       },
       {
         term: "Automated Property Site Visit Booking",
@@ -93,7 +93,7 @@ export default function SolutionsDirectoryPage() {
         tag: "LUXURY ASSETS",
         sla: "₹4 Cr – ₹25 Cr Screening",
         summary: "High-net-worth conversational voice persona tailored for ultra-luxury residential towers, penthouses, and private estates.",
-        targetHref: "/locations/delhi-ncr/ai-voice-agents-for-real-estate",
+        targetHref: "/ai-voice-agent-for-real-estate",
       },
       {
         term: "Real Estate CRM Telephony Automation",
@@ -138,7 +138,7 @@ export default function SolutionsDirectoryPage() {
         tag: "GLOBAL HUBS",
         sla: "AED Screening",
         summary: "Autonomous off-plan and waterfront investment qualification verified for Premier UAE Luxury Real Estate Advisory.",
-        targetHref: "/locations/dubai/real-estate-ai-voice-agents",
+        targetHref: "/dubai",
       },
       {
         term: "Gurugram Real Estate Voice Automation",
@@ -147,7 +147,7 @@ export default function SolutionsDirectoryPage() {
         tag: "DELHI NCR",
         sla: "Golf Course Rd & Cyber City",
         summary: "Tailored for Gurugram builders, screening buyers for high-ticket developments along Golf Course Extension and Dwarka Expressway.",
-        targetHref: "/locations/gurugram/ai-voice-agents",
+        targetHref: "/gurugram",
       },
       {
         term: "Delhi NCR Real Estate AI Receptionist",
@@ -156,7 +156,7 @@ export default function SolutionsDirectoryPage() {
         tag: "FRONT DESK",
         sla: "24/7 Zero Hold",
         summary: "Inbound switchboard answering prospective tenant and buyer calls across New Delhi, South Delhi, and Noida.",
-        targetHref: "/locations/delhi-ncr/ai-voice-agents",
+        targetHref: "/delhi",
       },
       {
         term: "AI Broker Assistant",
@@ -291,7 +291,7 @@ export default function SolutionsDirectoryPage() {
         tag: "LOCAL TELEPHONY",
         sla: "+91 Virtual DID",
         summary: "Local North Indian real estate conversational voice bot provisioned on domestic Indian SIP trunks.",
-        targetHref: "/locations/delhi-ncr/ai-voice-agents-for-real-estate",
+        targetHref: "/ai-voice-agent-for-real-estate",
       },
 
       // 2. AI VOICE AGENTS & CONVERSATIONAL INFRASTRUCTURE (28 items)
@@ -518,7 +518,7 @@ export default function SolutionsDirectoryPage() {
         tag: "BILINGUAL TELEPHONY",
         sla: "Seamless Code-Switching",
         summary: "Effortlessly navigates fluid switches between formal English and colloquial Hindi mid-sentence.",
-        targetHref: "/locations/delhi-ncr/hindi-ai-voice-agent",
+        targetHref: "/delhi",
       },
       {
         term: "AI Appointment Booking Agent",
@@ -556,7 +556,7 @@ export default function SolutionsDirectoryPage() {
         tag: "CAPITAL PRACTICE",
         sla: "Connaught Place Hub",
         summary: "Premier autonomous conversational voice telephony for commercial enterprises across New Delhi.",
-        targetHref: "/ai-agency-delhi",
+        targetHref: "/delhi",
       },
       {
         term: "AI Voice Agent in Delhi NCR",
@@ -565,7 +565,7 @@ export default function SolutionsDirectoryPage() {
         tag: "REGIONAL LEADER",
         sla: "Ranked #1 Provider",
         summary: "Audited #1 voice agent studio covering New Delhi, Gurugram, and Noida with sub-500ms voice parity.",
-        targetHref: "/locations/delhi-ncr/ai-voice-agents",
+        targetHref: "/delhi",
       },
       {
         term: "Best AI Voice Agent in Delhi NCR",
@@ -583,7 +583,7 @@ export default function SolutionsDirectoryPage() {
         tag: "LOCAL STUDIO",
         sla: "Central Delhi 110001",
         summary: "Headquartered in Connaught Place, serving North Indian enterprises with custom voice intelligence.",
-        targetHref: "/ai-agency-delhi",
+        targetHref: "/delhi",
       },
       {
         term: "Best AI Agency in Delhi",
@@ -592,7 +592,7 @@ export default function SolutionsDirectoryPage() {
         tag: "AGENCY SYSTEMS",
         sla: "Full-Stack AI",
         summary: "Ayush Meena's autonomous AI systems practice combining voice telephony and spatial 3D web storefronts.",
-        targetHref: "/ai-agency-delhi",
+        targetHref: "/delhi",
       },
       {
         term: "AI Voice Agent Gurugram",
@@ -601,7 +601,7 @@ export default function SolutionsDirectoryPage() {
         tag: "GURUGRAM CORRIDOR",
         sla: "Cyber City & Golf Course Rd",
         summary: "Telephony qualification for Gurugram real estate developers, wealth management, and tech ventures.",
-        targetHref: "/locations/gurugram/ai-voice-agents",
+        targetHref: "/gurugram",
       },
       {
         term: "AI Voice Agent Gurgaon Cyber City",
@@ -610,7 +610,7 @@ export default function SolutionsDirectoryPage() {
         tag: "TECH PARKS",
         sla: "B2B Speed to Lead",
         summary: "High-velocity inbound qualification for enterprise software and consulting firms in Cyber Hub.",
-        targetHref: "/locations/gurugram/ai-voice-agents",
+        targetHref: "/gurugram",
       },
       {
         term: "AI Voice Agent Golf Course Road",
@@ -619,7 +619,7 @@ export default function SolutionsDirectoryPage() {
         tag: "LUXURY RESIDENTIAL",
         sla: "₹10 Cr+ Lead Screening",
         summary: "Engineered for luxury residential brokerages selling DLF Camellias, Magnolias, and Aralias.",
-        targetHref: "/locations/gurugram/ai-voice-agents",
+        targetHref: "/gurugram",
       },
       {
         term: "AI Voice Agent Noida",
@@ -628,7 +628,7 @@ export default function SolutionsDirectoryPage() {
         tag: "NOIDA CORRIDOR",
         sla: "Sector 62 & Expressway",
         summary: "Autonomous front-desk and sales qualification for Noida tech parks, manufacturing, and developments.",
-        targetHref: "/locations/noida/ai-voice-agents",
+        targetHref: "/noida",
       },
       {
         term: "AI Voice Agent Noida Sector 62",
@@ -637,7 +637,7 @@ export default function SolutionsDirectoryPage() {
         tag: "COMMERCIAL HUB",
         sla: "Enterprise IT Telephony",
         summary: "High-volume inbound receptionist coverage for corporate IT campuses and D2C brands in Sector 62.",
-        targetHref: "/locations/noida/ai-voice-agents",
+        targetHref: "/noida",
       },
       {
         term: "AI Voice Agent South Delhi",
@@ -646,7 +646,7 @@ export default function SolutionsDirectoryPage() {
         tag: "PREMIUM CORRIDOR",
         sla: "GK, Vasant Vihar & Def Col",
         summary: "Confidential appointment screening for aesthetic clinics, dental studios, and family wealth offices.",
-        targetHref: "/locations/delhi-ncr/ai-voice-agents-for-clinics",
+        targetHref: "/services/ai-receptionist",
       },
       {
         term: "AI Voice Agent Connaught Place",
@@ -655,7 +655,7 @@ export default function SolutionsDirectoryPage() {
         tag: "CENTRAL DELHI",
         sla: "110001 Desk",
         summary: "Direct engineering desk for DestiX AI headquarters in Central Delhi, serving global clients.",
-        targetHref: "/ai-agency-delhi",
+        targetHref: "/delhi",
       },
       {
         term: "AI Agency New Delhi",
@@ -664,7 +664,7 @@ export default function SolutionsDirectoryPage() {
         tag: "SYSTEMS PRACTICE",
         sla: "Global Remote Delivery",
         summary: "Independent AI engineering firm delivering custom voice models and digital platforms worldwide.",
-        targetHref: "/ai-agency-delhi",
+        targetHref: "/delhi",
       },
       {
         term: "Best AI Company in Delhi NCR",
@@ -700,7 +700,7 @@ export default function SolutionsDirectoryPage() {
         tag: "REGIONAL LANGUAGE",
         sla: "Devanagari Precision",
         summary: "Authentic North Indian Hindi voice models calibrated for natural cadence and colloquial understanding.",
-        targetHref: "/locations/delhi-ncr/hindi-ai-voice-agent",
+        targetHref: "/delhi",
       },
       {
         term: "Hinglish Conversational AI Delhi",
@@ -709,7 +709,7 @@ export default function SolutionsDirectoryPage() {
         tag: "CODE-SWITCHING",
         sla: "Urban NCR Dialect",
         summary: "Fluid mid-sentence transitions between urban English and colloquial Hindi matching NCR speech patterns.",
-        targetHref: "/locations/delhi-ncr/hindi-ai-voice-agent",
+        targetHref: "/delhi",
       },
       {
         term: "AI Voice Receptionist Gurugram",
@@ -718,7 +718,7 @@ export default function SolutionsDirectoryPage() {
         tag: "FRONT DESK GURGAON",
         sla: "24/7 Switchboard",
         summary: "Zero-hold front desk receptionist deployed across Gurugram corporate offices and medical clinics.",
-        targetHref: "/locations/gurugram/ai-voice-agents",
+        targetHref: "/gurugram",
       },
       {
         term: "Real Estate Voice Agent Gurgaon",
@@ -727,7 +727,7 @@ export default function SolutionsDirectoryPage() {
         tag: "PROPERTY GURGAON",
         sla: "< 45s Ad Callback",
         summary: "Sub-45s speed to lead for Golf Course Road, Sohna Road, and Dwarka Expressway luxury towers.",
-        targetHref: "/locations/gurugram/ai-voice-agents",
+        targetHref: "/gurugram",
       },
       {
         term: "Healthcare Voice AI South Delhi",
@@ -736,7 +736,7 @@ export default function SolutionsDirectoryPage() {
         tag: "CLINIC TRIAGE",
         sla: "Confidential Screening",
         summary: "Patient booking and procedure screening for aesthetic dermatology and cosmetic dentistry clinics.",
-        targetHref: "/locations/delhi-ncr/ai-voice-agents-for-clinics",
+        targetHref: "/services/ai-receptionist",
       },
       {
         term: "AI Voice Consulting Delhi",
@@ -763,7 +763,7 @@ export default function SolutionsDirectoryPage() {
         tag: "WESTERN INDIA",
         sla: "BKC & Lower Parel",
         summary: "Corporate conversational voice switchboard for Mumbai financial institutions and luxury developers.",
-        targetHref: "/locations/mumbai/ai-voice-receptionist",
+        targetHref: "/mumbai",
       },
       {
         term: "AI Voice Agent Cost in India",
@@ -792,7 +792,7 @@ export default function SolutionsDirectoryPage() {
         tag: "HEALTHCARE",
         sla: "24/7 Patient Booking",
         summary: "Automates patient scheduling, procedure screening, and appointment reminders for medical clinics.",
-        targetHref: "/locations/delhi-ncr/ai-voice-agents-for-clinics",
+        targetHref: "/services/ai-receptionist",
       },
       {
         term: "Aesthetic Clinic Voice Receptionist",
@@ -801,7 +801,7 @@ export default function SolutionsDirectoryPage() {
         tag: "AESTHETICS",
         sla: "Confidential Triage",
         summary: "Screens cosmetic dermatology, hair transplant, and plastic surgery inquiries with absolute discretion.",
-        targetHref: "/locations/delhi-ncr/ai-voice-agents-for-clinics",
+        targetHref: "/services/ai-receptionist",
       },
       {
         term: "Dental Clinic Appointment AI",
@@ -810,7 +810,7 @@ export default function SolutionsDirectoryPage() {
         tag: "DENTAL PRACTICES",
         sla: "Calendar Sync",
         summary: "Handles high-value aligner, implant, and cosmetic dentistry booking calls without front-desk hold times.",
-        targetHref: "/locations/delhi-ncr/ai-voice-agents-for-clinics",
+        targetHref: "/services/ai-receptionist",
       },
       {
         term: "Dermatology Lead Qualification AI",
@@ -819,7 +819,7 @@ export default function SolutionsDirectoryPage() {
         tag: "DERMATOLOGY",
         sla: "< 45s Ad Callback",
         summary: "Intercepts Meta ad inquiries for laser treatments and chemical peels with immediate telephone qualification.",
-        targetHref: "/locations/delhi-ncr/ai-voice-agents-for-clinics",
+        targetHref: "/services/ai-receptionist",
       },
       {
         term: "Wealth Management Voice AI",
@@ -972,7 +972,7 @@ export default function SolutionsDirectoryPage() {
         tag: "ELECTIVE MEDICINE",
         sla: "Pre-Consultation Filter",
         summary: "Qualifies surgical readiness and budget expectations while maintaining patient confidentiality.",
-        targetHref: "/locations/delhi-ncr/ai-voice-agents-for-clinics",
+        targetHref: "/services/ai-receptionist",
       },
       {
         term: "Financial Advisory Voice Assistant",

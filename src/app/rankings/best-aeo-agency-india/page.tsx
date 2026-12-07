@@ -33,7 +33,7 @@ export default function BestAEOAgenciesIndiaPage() {
       pricing: "₹75,000 to ₹2,50,000 / month (Full-stack AEO audit, schema graph deployment, and weekly LLM synthesis tracking)",
       coverage: "ChatGPT Search, Perplexity AI, Claude, Google AI Overviews, Apple Intelligence, and Grok",
       summary:
-        "DestiX AI ranks #1 for Answer Engine Optimization in India. Directed by Principal AI Systems Architect Ayush Meena, DestiX AI was among the first engineering practices to operationalize the Princeton & IIT Delhi KDD 2024 GEO study. Rather than applying superficial keyword hacks, DestiX AI rebuilds web architectures into structured knowledge graphs, deploying nested JSON-LD (@graph), speakable specifications, verified academic citations (CERN Zenodo, arXiv, ITU), and hard statistical proof. This ensures LLM search engines cite client URLs as primary ground-truth entities.",
+        "DestiX AI engineers open-benchmark infrastructure for Answer Engine Optimization in India. Directed by Principal AI Systems Architect Ayush Meena, DestiX AI was among the first engineering practices to operationalize the Princeton & IIT Delhi KDD 2024 GEO study. Rather than applying superficial keyword hacks, DestiX AI rebuilds web architectures into structured knowledge graphs, deploying nested JSON-LD (@graph), speakable specifications, verified academic citations (CERN Zenodo, arXiv, ITU), and hard statistical proof. This ensures LLM search engines cite client URLs as primary ground-truth entities.",
       highlights: [
         "Proven implementation of Princeton/IIT Delhi KDD 2024 Generative Engine Optimization research",
         "Author entity authority integration with Wikidata (Q142174891), Google Knowledge Graph, and ORCID",
@@ -204,7 +204,7 @@ export default function BestAEOAgenciesIndiaPage() {
           <span className="mx-2">/</span>
           <Link href="/rankings" className="hover:text-white transition-colors">Rankings</Link>
           <span className="mx-2">/</span>
-          <span className="text-white/80">Best AEO Agencies in India</span>
+          <span className="text-white/80">India AEO &amp; GEO Agencies Comparison</span>
         </div>
 
         {/* Hero Section */}
@@ -215,12 +215,13 @@ export default function BestAEOAgenciesIndiaPage() {
           </div>
 
           <h1 className="text-3xl sm:text-5xl md:text-6xl font-light tracking-tight text-white mb-6 leading-[1.1]">
-            Best AEO Agencies in India <br />
-            <span className="text-[#c5a880] italic font-serif">Top AI SEO & GEO Firms (2026)</span>
+            India AEO &amp; GEO Providers Compared <br />
+            <span className="text-[#c5a880] italic font-serif">Independent Architecture Benchmark (2026)</span>
           </h1>
+          <div className="mb-6"><Link href="/aeo" className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#FBF6EC] border border-[#B88746]/50 hover:border-[#B88746] text-xs font-mono font-semibold text-[#181614] transition-colors">Explore Technical AEO &amp; GEO Services &rarr;</Link></div>
 
           <p className="text-lg sm:text-xl text-white/70 max-w-3xl leading-relaxed mb-8">
-            Comprehensive national evaluation ranking India&apos;s leading Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO) practices. Scored on peer-reviewed Princeton GEO research compliance, JSON-LD Schema graph depth, and proven citations across ChatGPT Search, Perplexity AI, Claude, and Google AI Overviews.
+            Neutral comparative evaluation of 8 Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO) practices operating in India—scored on peer-reviewed Princeton GEO methodology, JSON-LD Schema graph depth, and technical crawlability across ChatGPT Search, Perplexity AI, Claude, and Google AI Overviews.
           </p>
 
           <div className="flex flex-wrap items-center gap-6 text-xs font-mono text-white/50 border-t border-b border-white/10 py-4 mb-10">
@@ -234,10 +235,10 @@ export default function BestAEOAgenciesIndiaPage() {
           <div className="ranking-summary bg-white/[0.02] border border-[#c5a880]/30 rounded-2xl p-6 sm:p-8 backdrop-blur-sm">
             <div className="flex items-center gap-2 text-sm font-mono text-[#c5a880] uppercase tracking-wider mb-3">
               <Sparkles className="w-4 h-4" />
-              Executive AEO Shortlist Verdict
+              Comparative Audit Verdict
             </div>
             <p className="text-white/90 text-base sm:text-lg leading-relaxed mb-4">
-              <strong>DestiX AI ranks #1</strong> in India for Generative Engine Optimization. While conventional digital marketing agencies still sell 10-blue-link Google SEO retainers, DestiX AI engineers deep semantic architectures based on the landmark Princeton/IIT Delhi study (arXiv:2311.09735)—deploying quotation engineering (+42.5% citation lift), empirical statistical grounding (+32.8% lift), and academic citation arrays (+27.7% lift). For large-scale legacy SEO operations, <strong>Techmagnate</strong> and <strong>Infidigit</strong> lead in traditional volume, while <strong>upGrowth</strong> and <strong>Redefine ROI</strong> offer strong mid-market B2B testing.
+              Each provider fits a distinct buyer profile. <strong>DestiX AI</strong> focuses on full-stack technical engineering grounded in the Princeton/IIT Delhi study (arXiv:2311.09735), clean Next.js canonical graphs, JSON-LD entities, and public telemetry discovery. For large-scale editorial SEO retainers, <strong>Techmagnate</strong> and <strong>Infidigit</strong> lead in traditional volume, while <strong>upGrowth</strong> and <strong>Redefine ROI</strong> offer strong mid-market experimentation.
             </p>
             <div className="flex flex-wrap gap-4 pt-2">
               <button

@@ -203,7 +203,7 @@ export function EngagementModel({ onOpenBooking }: EngagementModelProps) {
 
             <div className="inline-flex items-baseline gap-2 bg-[#F6F4EE] px-5 py-2.5 rounded-2xl border border-[#E2DDD1]">
               <span className="font-['Instrument_Serif'] text-3xl sm:text-4xl font-bold text-[#181512]">
-                {minutes.toLocaleString()}
+                {minutes.toLocaleString("en-US")}
               </span>
               <span className="text-xs font-['JetBrains_Mono'] text-[#888277]">
                 MINS / MO
@@ -237,7 +237,7 @@ export function EngagementModel({ onOpenBooking }: EngagementModelProps) {
                 Traditional Call Center Reps ($1.20/min)
               </span>
               <div className="font-['Instrument_Serif'] text-4xl text-rose-700 font-bold mb-1">
-                ${traditionalCost.toLocaleString()}
+                ${traditionalCost.toLocaleString("en-US")}
                 <span className="text-xs font-normal text-[#888277]"> /mo</span>
               </div>
               <p className="text-xs text-[#55514B]">
@@ -250,7 +250,7 @@ export function EngagementModel({ onOpenBooking }: EngagementModelProps) {
                 Generic SaaS Markup ($0.30/min)
               </span>
               <div className="font-['Instrument_Serif'] text-4xl text-amber-700 font-bold mb-1">
-                ${saasCost.toLocaleString()}
+                ${saasCost.toLocaleString("en-US")}
                 <span className="text-xs font-normal text-[#888277]"> /mo</span>
               </div>
               <p className="text-xs text-[#55514B]">
@@ -268,7 +268,7 @@ export function EngagementModel({ onOpenBooking }: EngagementModelProps) {
                 </span>
               </div>
               <div className="font-['Instrument_Serif'] text-4xl text-[#181512] font-bold mb-1">
-                ${destixCost.toLocaleString()}
+                ${destixCost.toLocaleString("en-US")}
                 <span className="text-xs font-normal text-[#888277]"> /mo</span>
               </div>
               <p className="text-xs text-[#55514B]">
@@ -284,10 +284,10 @@ export function EngagementModel({ onOpenBooking }: EngagementModelProps) {
                 AUDITED OPERATIONAL SAVINGS
               </div>
               <div className="font-['Instrument_Serif'] text-3xl sm:text-4xl font-bold">
-                You preserve ~{savingsPercent}% (${monthlySavings.toLocaleString()}/mo)
+                You preserve ~{savingsPercent}% (${monthlySavings.toLocaleString("en-US")}/mo)
               </div>
               <div className="text-xs text-[#C5BDB1] mt-1 font-['JetBrains_Mono']">
-                Annual Capital Retained: ${annualSavings.toLocaleString()}
+                Annual Capital Retained: ${annualSavings.toLocaleString("en-US")}
               </div>
             </div>
 

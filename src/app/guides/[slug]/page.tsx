@@ -25,15 +25,16 @@ export async function generateMetadata({
   }
 
   const canonical = `https://ayush.company/guides/${data.slug}`;
+  const pageTitle = data.title.includes("DestiX AI") ? data.title : `${data.title} | DestiX AI`;
 
   return {
-    title: data.title,
+    title: pageTitle,
     description: data.metaDescription,
     alternates: {
       canonical,
     },
     openGraph: {
-      title: data.title,
+      title: pageTitle,
       description: data.metaDescription,
       url: canonical,
       siteName: "DestiX AI",

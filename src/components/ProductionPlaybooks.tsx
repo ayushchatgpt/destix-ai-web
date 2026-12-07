@@ -70,10 +70,10 @@ export function ProductionPlaybooks() {
   ];
 
   return (
-    <section id="playbooks" className="py-24 sm:py-32 bg-[#F6F4EE] relative border-b border-[#E2DDD1]">
+    <section id="playbooks" className="py-16 sm:py-20 bg-[#F6F4EE] relative border-b border-[#E2DDD1]">
       <div className="max-w-6xl mx-auto px-5 sm:px-6">
         {/* Section Header */}
-        <div className="max-w-3xl mb-16 sm:mb-20">
+        <div className="max-w-3xl mb-10 sm:mb-12">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#EDE8DC] border border-[#E2DDD1] text-[11px] font-['JetBrains_Mono'] tracking-[0.2em] text-[#55514B] mb-4">
             <span className="w-1.5 h-1.5 rounded-full bg-[#B88746]" />
             (04) DEPLOYED PRODUCTION PLAYBOOKS

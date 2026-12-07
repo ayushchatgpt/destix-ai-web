@@ -1,4 +1,4 @@
-import EuropeVoiceAgentsPage from "@/app/locations/europe/ai-voice-agents/page";
+import EuropeVoiceAgentsPage from "@/components/locations/EuropeVoiceAgentsView";
 
 export default function Page() {
   return <EuropeVoiceAgentsPage />;

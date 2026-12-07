@@ -1,4 +1,4 @@
-import LosAngelesVoicePage from "@/app/locations/usa/los-angeles/ai-voice-agents/page";
+import LosAngelesVoicePage from "@/components/locations/LosAngelesVoiceAgentsView";
 
 export default function Page() {
   return <LosAngelesVoicePage />;

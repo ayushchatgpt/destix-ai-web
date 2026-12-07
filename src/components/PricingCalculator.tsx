@@ -30,7 +30,7 @@ export const PricingCalculator: React.FC<PricingCalculatorProps> = ({ onOpenBook
         {/* Header */}
         <div className="max-w-2xl">
           <span className="font-mono text-xs uppercase tracking-[0.2em] text-[#B88746] font-semibold">
-            // Transparent Unit Economics
+            {"// Transparent Unit Economics"}
           </span>
           <h2 className="mt-3 font-['Instrument_Serif'] text-4xl md:text-5xl font-bold tracking-tight text-white">
             Only pay for{" "}
@@ -231,7 +231,7 @@ export const PricingCalculator: React.FC<PricingCalculatorProps> = ({ onOpenBook
                 <span className="text-sm font-mono text-slate-400">/ min all-in</span>
               </div>
               <div className="mt-1 inline-flex items-center gap-1 rounded-full bg-emerald-950/60 border border-emerald-500/30 px-3 py-1 text-xs font-mono font-semibold text-emerald-400">
-                <span>You save ~{savingsPct}% (${savings.toLocaleString()}/mo)</span>
+                <span>You save ~{savingsPct}% (${savings.toLocaleString("en-US")}/mo)</span>
               </div>
             </div>
           </div>
@@ -241,7 +241,7 @@ export const PricingCalculator: React.FC<PricingCalculatorProps> = ({ onOpenBook
             <div className="flex items-center justify-between text-xs font-mono text-slate-400 mb-2">
               <span>Selected Monthly Call Volume</span>
               <span className="text-base font-bold text-[#B88746]">
-                {minutes.toLocaleString()} minutes / month
+                {minutes.toLocaleString("en-US")} minutes / month
               </span>
             </div>
 
@@ -271,7 +271,7 @@ export const PricingCalculator: React.FC<PricingCalculatorProps> = ({ onOpenBook
                 Minutes / Month
               </span>
               <div className="mt-2 font-['Instrument_Serif'] text-2xl font-bold text-white">
-                {minutes.toLocaleString()}
+                {minutes.toLocaleString("en-US")}
               </div>
             </div>
 
@@ -280,7 +280,7 @@ export const PricingCalculator: React.FC<PricingCalculatorProps> = ({ onOpenBook
                 DestiX Effective Cost
               </span>
               <div className="mt-2 font-['Instrument_Serif'] text-2xl font-bold text-[#B88746]">
-                ${yourCost.toLocaleString()}
+                ${yourCost.toLocaleString("en-US")}
               </div>
             </div>
 
@@ -289,7 +289,7 @@ export const PricingCalculator: React.FC<PricingCalculatorProps> = ({ onOpenBook
                 Traditional SaaS Cost
               </span>
               <div className="mt-2 font-['Instrument_Serif'] text-2xl font-bold text-[#888277] line-through">
-                ${platformCost.toLocaleString()}
+                ${platformCost.toLocaleString("en-US")}
               </div>
             </div>
 
@@ -298,7 +298,7 @@ export const PricingCalculator: React.FC<PricingCalculatorProps> = ({ onOpenBook
                 Net Margin You Keep
               </span>
               <div className="mt-2 font-['Instrument_Serif'] text-2xl font-bold text-emerald-400">
-                ${savings.toLocaleString()}
+                ${savings.toLocaleString("en-US")}
               </div>
             </div>
           </div>

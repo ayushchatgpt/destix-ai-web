@@ -2,7 +2,11 @@
 
 import { useState, useRef, useCallback, useEffect } from "react";
 import { DograhVoiceStatus, VoiceLanguage } from "@/types/dograh";
-import { StudioTranscriptTurn } from "@/lib/voiceStudioAgents";
+import {
+  getLanguageDirective,
+  getStudioAgent,
+  StudioTranscriptTurn,
+} from "@/lib/voiceStudioAgents";
 import {
   arrayBufferToBase64,
   base64ToFloat32Pcm,
@@ -17,6 +21,14 @@ export interface LiveStudioTurn extends StudioTranscriptTurn {
 }
 
 export type ActiveEngineMode = "live-ws" | "sarvam-turn";
+
+export interface VoiceLatencyMetrics {
+  connectMs: number | null;
+  lastTurnTtfaMs: number | null;
+  avgTurnTtfaMs: number | null;
+  turnCount: number;
+  clientBufferMs: number;
+}
 
 interface TokenApiResponse {
   mode: "live" | "fallback";
@@ -85,6 +97,13 @@ export function useRealtimeVoiceStudio(agentId: string, defaultLanguage: VoiceLa
   const [micAvailable, setMicAvailable] = useState(true);
   const [liveTurns, setLiveTurns] = useState<LiveStudioTurn[]>([]);
   const [isSendingTurn, setIsSendingTurn] = useState(false);
+  const [latencyMetrics, setLatencyMetrics] = useState<VoiceLatencyMetrics>({
+    connectMs: null,
+    lastTurnTtfaMs: null,
+    avgTurnTtfaMs: null,
+    turnCount: 0,
+    clientBufferMs: 25,
+  });
 
   const statusRef = useRef<DograhVoiceStatus>(status);
   const isMutedRef = useRef(isMuted);
@@ -120,6 +139,75 @@ export function useRealtimeVoiceStudio(agentId: string, defaultLanguage: VoiceLa
   const durationTimerRef = useRef<NodeJS.Timeout | null>(null);
   const callStartedAtRef = useRef<number | null>(null);
   const turnsRef = useRef<LiveStudioTurn[]>([]);
+  const callClickAtRef = useRef<number | null>(null);
+  const turnPromptSentAtRef = useRef<number | null>(null);
+  const lastSpeechActiveAtRef = useRef<number | null>(null);
+  const turnAudioMeasuredRef = useRef(false);
+  const turnTtfasRef = useRef<number[]>([]);
+  const greetingDeliveredRef = useRef(false);
+  const micGateUntilRef = useRef(0);
+  const greetingWatchdogRef = useRef<NodeJS.Timeout | null>(null);
+  const prefetchedTokenRef = useRef<{
+    wsUrl: string;
+    model: string;
+    fetchedAt: number;
+  } | null>(null);
+  const prefetchPromiseRef = useRef<Promise<{
+    wsUrl: string;
+    model: string;
+    fetchedAt: number;
+  } | null> | null>(null);
+
+  const prefetchSessionToken = useCallback(async () => {
+    const cached = prefetchedTokenRef.current;
+    if (cached && Date.now() - cached.fetchedAt < 180_000) {
+      return cached;
+    }
+    if (prefetchPromiseRef.current) {
+      return prefetchPromiseRef.current;
+    }
+    const p = fetch("/api/voice-studio/token", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        agentId: agentIdRef.current,
+        language: languageRef.current,
+      }),
+    })
+      .then((r) => r.json() as Promise<TokenApiResponse>)
+      .then((data) => {
+        if (data.mode === "live" && data.wsUrl) {
+          const entry = {
+            wsUrl: data.wsUrl,
+            model: data.model || "models/gemini-3.1-flash-live-preview",
+            fetchedAt: Date.now(),
+          };
+          prefetchedTokenRef.current = entry;
+          return entry;
+        }
+        return null;
+      })
+      .catch(() => null)
+      .finally(() => {
+        prefetchPromiseRef.current = null;
+      });
+
+    prefetchPromiseRef.current = p;
+    return p;
+  }, []);
+
+  const recordTurnLatency = useCallback((ttfaMs: number) => {
+    const safeMs = Math.max(1, Math.round(ttfaMs));
+    turnTtfasRef.current.push(safeMs);
+    const total = turnTtfasRef.current.reduce((acc, v) => acc + v, 0);
+    const avg = Math.round(total / turnTtfasRef.current.length);
+    setLatencyMetrics((prev) => ({
+      ...prev,
+      lastTurnTtfaMs: safeMs,
+      avgTurnTtfaMs: avg,
+      turnCount: turnTtfasRef.current.length,
+    }));
+  }, []);
 
   const updateTurns = useCallback(
     (updater: (prev: LiveStudioTurn[]) => LiveStudioTurn[]) => {
@@ -185,6 +273,10 @@ export function useRealtimeVoiceStudio(agentId: string, defaultLanguage: VoiceLa
 
   const cleanupResources = useCallback(() => {
     gracefulCloseRef.current = true;
+    if (greetingWatchdogRef.current) {
+      clearTimeout(greetingWatchdogRef.current);
+      greetingWatchdogRef.current = null;
+    }
     if (durationTimerRef.current) {
       clearInterval(durationTimerRef.current);
       durationTimerRef.current = null;
@@ -253,7 +345,10 @@ export function useRealtimeVoiceStudio(agentId: string, defaultLanguage: VoiceLa
         window.AudioContext ||
         (window as unknown as { webkitAudioContext: typeof AudioContext })
           .webkitAudioContext;
-      playbackCtxRef.current = new Ctx({ sampleRate: 24000 });
+      playbackCtxRef.current = new Ctx({
+        sampleRate: 24000,
+        latencyHint: "interactive",
+      });
     }
     const ctx = playbackCtxRef.current;
     if (ctx.state === "suspended") {
@@ -271,7 +366,7 @@ export function useRealtimeVoiceStudio(agentId: string, defaultLanguage: VoiceLa
     source.connect(ctx.destination);
 
     const now = ctx.currentTime;
-    const startAt = Math.max(now + 0.02, nextPlayTimeRef.current);
+    const startAt = Math.max(now + 0.005, nextPlayTimeRef.current);
     nextPlayTimeRef.current = startAt + buffer.duration;
 
     activeSourcesRef.current.add(source);
@@ -289,12 +384,51 @@ export function useRealtimeVoiceStudio(agentId: string, defaultLanguage: VoiceLa
   }, []);
 
   const playBase64AudioClip = useCallback(
-    (base64: string, mimeType = "audio/mpeg") => {
+    async (base64: string, mimeType = "audio/mpeg") => {
       clearAudioPlaybackQueue();
-      const audio = new Audio(`data:${mimeType};base64,${base64}`);
-      fallbackAudioRef.current = audio;
       setIsSpeaking(true);
       setAudioLevel(55);
+
+      try {
+        if (!playbackCtxRef.current || playbackCtxRef.current.state === "closed") {
+          const Ctx =
+            window.AudioContext ||
+            (window as unknown as { webkitAudioContext: typeof AudioContext })
+              .webkitAudioContext;
+          playbackCtxRef.current = new Ctx({
+            sampleRate: 24000,
+            latencyHint: "interactive",
+          });
+        }
+        const ctx = playbackCtxRef.current;
+        if (ctx.state === "suspended") {
+          await ctx.resume();
+        }
+        const binary = atob(base64);
+        const bytes = new Uint8Array(binary.length);
+        for (let i = 0; i < binary.length; i++) {
+          bytes[i] = binary.charCodeAt(i);
+        }
+        const audioBuffer = await ctx.decodeAudioData(bytes.buffer.slice(0));
+        const source = ctx.createBufferSource();
+        source.buffer = audioBuffer;
+        source.connect(ctx.destination);
+        activeSourcesRef.current.add(source);
+        source.onended = () => {
+          activeSourcesRef.current.delete(source);
+          if (activeSourcesRef.current.size === 0) {
+            setIsSpeaking(false);
+            setAudioLevel(0);
+          }
+        };
+        source.start(0);
+        return;
+      } catch {
+        // Fallback to HTMLAudioElement if Web Audio decoding fails
+      }
+
+      const audio = new Audio(`data:${mimeType};base64,${base64}`);
+      fallbackAudioRef.current = audio;
       audio.onended = () => {
         setIsSpeaking(false);
         setAudioLevel(0);
@@ -306,6 +440,7 @@ export function useRealtimeVoiceStudio(agentId: string, defaultLanguage: VoiceLa
       };
       audio.play().catch(() => {
         setIsSpeaking(false);
+        setAudioLevel(0);
       });
     },
     [clearAudioPlaybackQueue]
@@ -321,6 +456,7 @@ export function useRealtimeVoiceStudio(agentId: string, defaultLanguage: VoiceLa
       }
 
       setIsSendingTurn(true);
+      const tTurnStart = performance.now();
       try {
         const historyPayload = turnsRef.current.slice(-6).map((t) => ({
           role: (t.speaker === "user" ? "user" : "assistant") as "user" | "assistant",
@@ -340,6 +476,7 @@ export function useRealtimeVoiceStudio(agentId: string, defaultLanguage: VoiceLa
 
         const data = (await res.json()) as TurnApiResponse;
         if (data.replyText) {
+          recordTurnLatency(performance.now() - tTurnStart);
           updateTurns((prev) => [
             ...prev,
             {
@@ -358,7 +495,7 @@ export function useRealtimeVoiceStudio(agentId: string, defaultLanguage: VoiceLa
         setIsSendingTurn(false);
       }
     },
-    [playBase64AudioClip, updateTurns]
+    [playBase64AudioClip, recordTurnLatency, updateTurns]
   );
 
   const startDurationTimer = useCallback(() => {
@@ -376,6 +513,15 @@ export function useRealtimeVoiceStudio(agentId: string, defaultLanguage: VoiceLa
     async (hasMic: boolean) => {
       setEngineMode("sarvam-turn");
       setStatus("connected");
+      const connectMs =
+        callClickAtRef.current !== null
+          ? Math.round(performance.now() - callClickAtRef.current)
+          : null;
+      setLatencyMetrics((prev) => ({
+        ...prev,
+        connectMs,
+        clientBufferMs: 0,
+      }));
       startDurationTimer();
 
       await runSarvamTurn(
@@ -436,23 +582,27 @@ export function useRealtimeVoiceStudio(agentId: string, defaultLanguage: VoiceLa
       window.AudioContext ||
       (window as unknown as { webkitAudioContext: typeof AudioContext })
         .webkitAudioContext;
-    const ctx = new AudioCtx();
+    const ctx = new AudioCtx({ latencyHint: "interactive" });
     inputCtxRef.current = ctx;
     if (ctx.state === "suspended") await ctx.resume();
 
     const source = ctx.createMediaStreamSource(stream);
     const handleSamples = (float32: Float32Array) => {
       if (isMutedRef.current || ws.readyState !== WebSocket.OPEN) return;
+      if (performance.now() < micGateUntilRef.current) return;
       const level = computeRmsLevel(float32);
       if (activeSourcesRef.current.size === 0) {
         setAudioLevel(level);
+        if (level >= 8) {
+          lastSpeechActiveAtRef.current = performance.now();
+        }
       }
       const int16 = downsampleToInt16(float32, ctx.sampleRate, 16000);
       const b64 = arrayBufferToBase64(int16.buffer as ArrayBuffer);
       ws.send(
         JSON.stringify({
           realtimeInput: {
-            mediaChunks: [{ mimeType: "audio/pcm;rate=16000", data: b64 }],
+            audio: { mimeType: "audio/pcm;rate=16000", data: b64 },
           },
         })
       );
@@ -477,7 +627,7 @@ export function useRealtimeVoiceStudio(agentId: string, defaultLanguage: VoiceLa
       console.warn("AudioWorklet unavailable, falling back to ScriptProcessor:", err);
     }
 
-    const processor = ctx.createScriptProcessor(4096, 1, 1);
+    const processor = ctx.createScriptProcessor(1024, 1, 1);
     processor.onaudioprocess = (ev) => {
       handleSamples(ev.inputBuffer.getChannelData(0));
     };
@@ -492,6 +642,19 @@ export function useRealtimeVoiceStudio(agentId: string, defaultLanguage: VoiceLa
     }
 
     gracefulCloseRef.current = false;
+    callClickAtRef.current = performance.now();
+    turnPromptSentAtRef.current = null;
+    lastSpeechActiveAtRef.current = null;
+    turnAudioMeasuredRef.current = false;
+    greetingDeliveredRef.current = false;
+    turnTtfasRef.current = [];
+    setLatencyMetrics({
+      connectMs: null,
+      lastTurnTtfaMs: null,
+      avgTurnTtfaMs: null,
+      turnCount: 0,
+      clientBufferMs: 25,
+    });
     setError(null);
     setStatus("connecting");
     updateTurns(() => []);
@@ -502,13 +665,16 @@ export function useRealtimeVoiceStudio(agentId: string, defaultLanguage: VoiceLa
         window.AudioContext ||
         (window as unknown as { webkitAudioContext: typeof AudioContext })
           .webkitAudioContext;
-      playbackCtxRef.current = new Ctx({ sampleRate: 24000 });
+      playbackCtxRef.current = new Ctx({
+        sampleRate: 24000,
+        latencyHint: "interactive",
+      });
       if (playbackCtxRef.current.state === "suspended") {
         await playbackCtxRef.current.resume();
       }
     } catch {}
 
-    // Acquire mic in parallel with ephemeral session token minting
+    // Acquire mic in parallel with ephemeral session token minting (or instant cache hit)
     const micPromise = (async (): Promise<MediaStream | null> => {
       if (typeof navigator === "undefined" || !navigator.mediaDevices?.getUserMedia) {
         return null;
@@ -530,16 +696,54 @@ export function useRealtimeVoiceStudio(agentId: string, defaultLanguage: VoiceLa
       }
     })();
 
-    const tokenPromise = fetch("/api/voice-studio/token", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        agentId: agentIdRef.current,
-        language: languageRef.current,
-      }),
-    })
-      .then((r) => r.json() as Promise<TokenApiResponse>)
-      .catch((): TokenApiResponse => ({ mode: "fallback" }));
+    const cached = prefetchedTokenRef.current;
+    let tokenPromise: Promise<TokenApiResponse>;
+    if (cached && Date.now() - cached.fetchedAt < 180_000) {
+      prefetchedTokenRef.current = null;
+      const agent = getStudioAgent(agentIdRef.current);
+      tokenPromise = Promise.resolve({
+        mode: "live",
+        wsUrl: cached.wsUrl,
+        model: cached.model,
+        agentName: agent.agentName,
+        voiceName: agent.geminiVoice,
+        systemInstruction: `${agent.systemPrompt} ${getLanguageDirective(languageRef.current)}`,
+      });
+    } else if (prefetchPromiseRef.current) {
+      tokenPromise = prefetchPromiseRef.current.then((entry): Promise<TokenApiResponse> | TokenApiResponse => {
+        if (entry) {
+          prefetchedTokenRef.current = null;
+          const agent = getStudioAgent(agentIdRef.current);
+          return {
+            mode: "live" as const,
+            wsUrl: entry.wsUrl,
+            model: entry.model,
+            agentName: agent.agentName,
+            voiceName: agent.geminiVoice,
+            systemInstruction: `${agent.systemPrompt} ${getLanguageDirective(languageRef.current)}`,
+          };
+        }
+        return fetch("/api/voice-studio/token", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            agentId: agentIdRef.current,
+            language: languageRef.current,
+          }),
+        }).then((r) => r.json() as Promise<TokenApiResponse>);
+      }).catch((): TokenApiResponse => ({ mode: "fallback" }));
+    } else {
+      tokenPromise = fetch("/api/voice-studio/token", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          agentId: agentIdRef.current,
+          language: languageRef.current,
+        }),
+      })
+        .then((r) => r.json() as Promise<TokenApiResponse>)
+        .catch((): TokenApiResponse => ({ mode: "fallback" }));
+    }
 
     const [stream, tokenData] = await Promise.all([micPromise, tokenPromise]);
     micStreamRef.current = stream;
@@ -564,13 +768,19 @@ export function useRealtimeVoiceStudio(agentId: string, defaultLanguage: VoiceLa
         } catch {}
         activateSarvamTurnSession(true);
       }
-    }, 6500);
+    }, 4000);
 
     ws.onopen = () => {
+      const activeModel =
+        tokenData.model || "models/gemini-3.1-flash-live-preview";
+      const thinkingConfig = activeModel.includes("gemini-3")
+        ? { thinkingLevel: "minimal" }
+        : { thinkingBudget: 0 };
+
       ws.send(
         JSON.stringify({
           setup: {
-            model: tokenData.model || "models/gemini-2.5-flash-native-audio-latest",
+            model: activeModel,
             generationConfig: {
               responseModalities: ["AUDIO"],
               speechConfig: {
@@ -580,9 +790,19 @@ export function useRealtimeVoiceStudio(agentId: string, defaultLanguage: VoiceLa
                   },
                 },
               },
+              thinkingConfig,
             },
             systemInstruction: {
               parts: [{ text: tokenData.systemInstruction || "" }],
+            },
+            realtimeInputConfig: {
+              automaticActivityDetection: {
+                disabled: false,
+                startOfSpeechSensitivity: "START_SENSITIVITY_LOW",
+                endOfSpeechSensitivity: "END_SENSITIVITY_HIGH",
+                prefixPaddingMs: 40,
+                silenceDurationMs: 280,
+              },
             },
             inputAudioTranscription: {},
             outputAudioTranscription: {},
@@ -598,11 +818,24 @@ export function useRealtimeVoiceStudio(agentId: string, defaultLanguage: VoiceLa
       if ("setupComplete" in msg) {
         setupConfirmed = true;
         clearTimeout(connectTimeout);
+        const connectMs =
+          callClickAtRef.current !== null
+            ? Math.round(performance.now() - callClickAtRef.current)
+            : null;
+        setLatencyMetrics((prev) => ({
+          ...prev,
+          connectMs,
+          clientBufferMs: 25,
+        }));
         setStatus("connected");
         startDurationTimer();
-        await startMicPcmStreaming(stream, ws);
 
-        // Prompt immediate natural welcome greeting when the caller connects
+        // Gate mic transmission briefly (~450ms) during AEC warmup so click/room noise never cancels the welcome greeting
+        micGateUntilRef.current = performance.now() + 450;
+
+        // Prompt immediate natural welcome greeting BEFORE waiting on AudioWorklet setup
+        turnPromptSentAtRef.current = performance.now();
+        turnAudioMeasuredRef.current = false;
         ws.send(
           JSON.stringify({
             clientContent: {
@@ -620,6 +853,20 @@ export function useRealtimeVoiceStudio(agentId: string, defaultLanguage: VoiceLa
             },
           })
         );
+
+        // If greeting still hasn't delivered audio within 4.5s, fall back seamlessly instead of leaving caller in silence
+        if (greetingWatchdogRef.current) clearTimeout(greetingWatchdogRef.current);
+        greetingWatchdogRef.current = setTimeout(() => {
+          if (!greetingDeliveredRef.current && !gracefulCloseRef.current && statusRef.current === "connected") {
+            try {
+              ws.onclose = null;
+              ws.close(1000, "greeting fallback");
+            } catch {}
+            activateSarvamTurnSession(true);
+          }
+        }, 4500);
+
+        await startMicPcmStreaming(stream, ws);
         return;
       }
 
@@ -642,8 +889,10 @@ export function useRealtimeVoiceStudio(agentId: string, defaultLanguage: VoiceLa
       if (sc.interrupted) {
         clearAudioPlaybackQueue();
         finalizeOpenTurns();
+        turnAudioMeasuredRef.current = false;
       }
       if (sc.inputTranscription?.text) {
+        lastSpeechActiveAtRef.current = performance.now();
         appendDeltaTurn("user", sc.inputTranscription.text);
       }
       if (sc.outputTranscription?.text) {
@@ -655,25 +904,49 @@ export function useRealtimeVoiceStudio(agentId: string, defaultLanguage: VoiceLa
             part.inlineData?.mimeType?.startsWith("audio/pcm") &&
             part.inlineData.data
           ) {
+            greetingDeliveredRef.current = true;
+            if (greetingWatchdogRef.current) {
+              clearTimeout(greetingWatchdogRef.current);
+              greetingWatchdogRef.current = null;
+            }
+            if (!turnAudioMeasuredRef.current) {
+              turnAudioMeasuredRef.current = true;
+              const origin =
+                turnPromptSentAtRef.current ?? lastSpeechActiveAtRef.current;
+              if (origin !== null) {
+                recordTurnLatency(performance.now() - origin);
+              }
+              turnPromptSentAtRef.current = null;
+              lastSpeechActiveAtRef.current = null;
+            }
             schedulePcmPlayback(part.inlineData.data);
           }
         }
       }
       if (sc.turnComplete) {
         finalizeOpenTurns();
+        turnAudioMeasuredRef.current = false;
       }
     };
 
     ws.onerror = () => {
       clearTimeout(connectTimeout);
-      if (!setupConfirmed && !gracefulCloseRef.current) {
+      if (greetingWatchdogRef.current) {
+        clearTimeout(greetingWatchdogRef.current);
+        greetingWatchdogRef.current = null;
+      }
+      if ((!setupConfirmed || !greetingDeliveredRef.current) && !gracefulCloseRef.current) {
         activateSarvamTurnSession(true);
       }
     };
 
     ws.onclose = () => {
       clearTimeout(connectTimeout);
-      if (!gracefulCloseRef.current && !setupConfirmed) {
+      if (greetingWatchdogRef.current) {
+        clearTimeout(greetingWatchdogRef.current);
+        greetingWatchdogRef.current = null;
+      }
+      if (!gracefulCloseRef.current && (!setupConfirmed || !greetingDeliveredRef.current)) {
         activateSarvamTurnSession(true);
       } else if (!gracefulCloseRef.current && statusRef.current === "connected") {
         cleanupResources();
@@ -686,6 +959,7 @@ export function useRealtimeVoiceStudio(agentId: string, defaultLanguage: VoiceLa
     cleanupResources,
     clearAudioPlaybackQueue,
     finalizeOpenTurns,
+    recordTurnLatency,
     schedulePcmPlayback,
     startDurationTimer,
     startMicPcmStreaming,
@@ -706,6 +980,8 @@ export function useRealtimeVoiceStudio(agentId: string, defaultLanguage: VoiceLa
           ...prev,
           { id: `user-${Date.now()}`, speaker: "user", text: trimmed },
         ]);
+        turnPromptSentAtRef.current = performance.now();
+        turnAudioMeasuredRef.current = false;
         wsRef.current.send(
           JSON.stringify({
             clientContent: {
@@ -726,6 +1002,21 @@ export function useRealtimeVoiceStudio(agentId: string, defaultLanguage: VoiceLa
     cleanupResources();
     setStatus("ended");
   }, [cleanupResources]);
+
+  const resetSession = useCallback(() => {
+    cleanupResources();
+    updateTurns(() => []);
+    turnTtfasRef.current = [];
+    setLatencyMetrics({
+      connectMs: null,
+      lastTurnTtfaMs: null,
+      avgTurnTtfaMs: null,
+      turnCount: 0,
+      clientBufferMs: 25,
+    });
+    setError(null);
+    setStatus("idle");
+  }, [cleanupResources, updateTurns]);
 
   const toggleMute = useCallback(() => {
     setIsMuted((prev) => {
@@ -760,8 +1051,11 @@ export function useRealtimeVoiceStudio(agentId: string, defaultLanguage: VoiceLa
     micAvailable,
     liveTurns,
     isSendingTurn,
+    latencyMetrics,
+    prefetchSessionToken,
     startCall,
     endCall,
+    resetSession,
     toggleMute,
     sendTextTurn,
     playBase64AudioClip,

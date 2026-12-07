@@ -88,11 +88,11 @@ export default function AboutPage() {
               </button>
 
               <a
-                href="mailto:ayush@ayush.company"
+                href="mailto:ayushmeenadestixai@gmail.com"
                 className="inline-flex items-center gap-2 px-7 py-4 rounded-full border border-[#E2DDD1] bg-[#FFFFFF] hover:bg-[#EDE8DC] text-[#181614] font-semibold text-sm transition-all"
               >
                 <Mail className="w-4 h-4 text-[#B88746]" />
-                <span>ayush@ayush.company</span>
+                <span>ayushmeenadestixai@gmail.com</span>
               </a>
             </div>
           </div>
@@ -134,10 +134,10 @@ export default function AboutPage() {
               <div className="text-xs font-['JetBrains_Mono'] text-[#55514B]">
                 Direct Desk:{" "}
                 <a
-                  href="mailto:ayush@ayush.company"
+                  href="mailto:ayushmeenadestixai@gmail.com"
                   className="font-bold text-[#181614] hover:text-[#B88746] underline decoration-[#B88746]"
                 >
-                  ayush@ayush.company
+                  ayushmeenadestixai@gmail.com
                 </a>
               </div>
               <div className="text-xs font-['JetBrains_Mono'] text-[#55514B] flex items-center justify-center gap-1.5 pt-1.5 border-t border-[#E2DDD1]">

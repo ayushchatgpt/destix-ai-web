@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Best AI Voice Agents in Miami & Florida (2026 Benchmark) | DestiX AI",
+  title: "Miami & Florida Voice AI Providers Compared (2026 Benchmark) | DestiX AI",
   description:
     "2026 comparative audit of the top AI voice agent companies in Miami & South Florida (Brickell, Coral Gables, Sunny Isles). Benchmarking DestiX AI, Assistance Ready, Miami Web Lab, and AgentForgeAI on 435ms latency, bilingual Spanish/English, and $0.065/min wholesale rates.",
   keywords: [
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     canonical: "https://ayush.company/blog/best-ai-voice-agents-miami-florida-2026",
   },
   openGraph: {
-    title: "Best AI Voice Agents in Miami & Florida (2026 Benchmark) | DestiX AI",
+    title: "Miami & Florida Voice AI Providers Compared (2026 Benchmark) | DestiX AI",
     description:
       "2026 Industry Scorecard: Top enterprise AI voice agents for Miami luxury waterfront real estate, private aesthetic practices, and wealth advisory.",
     url: "https://ayush.company/blog/best-ai-voice-agents-miami-florida-2026",
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best AI Voice Agents in Miami & Florida (2026) | DestiX AI",
+    title: "Miami & Florida Voice AI Providers Compared (2026) | DestiX AI",
     description:
       "2026 Benchmark Audit: Best bilingual AI voice agents for Brickell, Coral Gables, and Sunny Isles luxury developments.",
     images: ["https://ayush.company/opengraph-image.png"],
@@ -58,7 +58,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
         "@type": "Article",
         "@id": "https://ayush.company/blog/best-ai-voice-agents-miami-florida-2026/#article",
         "isPartOf": { "@id": "https://ayush.company/#website" },
-        "headline": "Best AI Voice Agents in Miami & Florida (2026 Benchmark)",
+        "headline": "Miami & Florida Voice AI Providers Compared (2026 Benchmark)",
         "description":
           "Independent comparative benchmark of Miami's leading enterprise AI voice agent providers across conversational latency, bilingual English/Spanish fluency, and wholesale telephony economics.",
         "inLanguage": "en-US",

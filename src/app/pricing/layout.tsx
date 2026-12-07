@@ -1,24 +1,24 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Transparent Scoping & Unit Economics | DestiX AI",
+  title: "Transparent Scoping & Published Packages | DestiX AI",
   description:
-    "Transparent AI voice agent and 3D web pricing: One-time custom sprint engineering (₹35,000–₹1,50,000) and pass-through carrier SIP telephony (₹3.80–₹5.50/min at scale vs Decibel Labs ₹6/min & RapidX AI). Zero monthly software lock-in.",
+    "Published sprint & retainer packages across India, US, and Europe: Pilot Sprint (₹25,000 / $1,500), Workflow & WhatsApp Retainer (₹15k–₹40k/mo), Sovereign Voice + CRM + 3D Stack (₹35k–₹1.5L / $3,000–$8,500), and Technical AEO Sprint (₹50k / $2,500). Zero seat taxes.",
   keywords: [
     "DestiX AI pricing",
-    "AI voice agent cost India",
-    "AI voice receptionist pricing Delhi",
-    "Decibel Labs vs DestiX AI pricing",
-    "RapidX AI vs DestiX AI pricing",
-    "conversational AI telephony cost",
+    "AI automation agency pricing India",
+    "n8n automation sprint cost",
+    "AI voice agent cost India US Europe",
+    "AEO GEO technical SEO sprint cost",
+    "conversational AI telephony wholesale cost",
   ],
   alternates: {
     canonical: "https://ayush.company/pricing",
   },
   openGraph: {
-    title: "Transparent Scoping & Unit Economics | DestiX AI",
+    title: "Transparent Scoping & Published Packages | DestiX AI",
     description:
-      "Audited 120,000-minute annual TCO comparison: DestiX AI vs Decibel Labs vs RapidX AI. Wholesale telephony pass-through and 100% client IP ownership.",
+      "Published pricing across INR, USD, and EUR plus 120,000-minute annual wholesale TCO matrix and 100% client IP ownership.",
     url: "https://ayush.company/pricing",
     siteName: "DestiX AI",
     type: "website",
@@ -66,9 +66,9 @@ export default function PricingLayout({
               },
               {
                 "@type": "PriceSpecification",
-                "price": "35000",
+                "price": "25000",
                 "priceCurrency": "INR",
-                "description": "One-time custom sprint engineering with pass-through carrier telephony from ₹3.80 to ₹5.50 per minute at volume.",
+                "description": "Published pilot sprints starting at ₹25,000 INR ($1,500 USD / €1,500 EUR) with pass-through carrier telephony from ₹3.50 to ₹5.50 per minute.",
               },
             ],
           }),

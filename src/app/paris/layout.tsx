@@ -1,16 +1,16 @@
 ﻿import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Meilleurs Agents Vocaux IA à Paris & France | DestiX AI (Sub-500ms)",
+  title: "AI Automation & Voice Services in Paris | DestiX AI",
   description:
-    "Déployez le #1 agent vocal IA souverain à Paris et en France. Téléphonie autonome pour maisons de luxe, cabinets médicaux et entreprises B2B. Latence acoustique 435ms P50 (sub-500ms), conformité intégrale RGPD & ARCEP, interconnects SIP Orange & Twilio EU.",
+    "Déployez des services d automatisation IA et agents vocaux souverain à Paris et en France. Téléphonie autonome pour maisons de luxe, cabinets médicaux et entreprises B2B. Latence acoustique 435ms P50 (sub-500ms), conformité intégrale RGPD & ARCEP, interconnects SIP Orange & Twilio EU.",
   alternates: {
     canonical: "https://ayush.company/paris",
   },
   openGraph: {
-    title: "Meilleurs Agents Vocaux IA à Paris & France | DestiX AI (Sub-500ms)",
+    title: "AI Automation & Voice Services in Paris | DestiX AI",
     description:
-      "Déployez le #1 agent vocal IA souverain à Paris et en France. Téléphonie autonome pour maisons de luxe, cabinets médicaux et entreprises B2B. Latence acoustique 435ms P50 (sub-500ms), conformité intégrale RGPD & ARCEP, interconnects SIP Orange & Twilio EU.",
+      "Déployez des services d automatisation IA et agents vocaux souverain à Paris et en France. Téléphonie autonome pour maisons de luxe, cabinets médicaux et entreprises B2B. Latence acoustique 435ms P50 (sub-500ms), conformité intégrale RGPD & ARCEP, interconnects SIP Orange & Twilio EU.",
     url: "https://ayush.company/paris",
     siteName: "DestiX AI",
     type: "website",
@@ -41,7 +41,7 @@ export default function Layout({
         "@id": "https://ayush.company/#organization",
         "name": "DestiX AI",
         "url": "https://ayush.company",
-        "email": "ayush@ayush.company",
+        "email": "ayushmeenadestixai@gmail.com",
         "telephone": "+918319699748",
         "address": {
           "@type": "PostalAddress",
@@ -57,7 +57,7 @@ export default function Layout({
           "jobTitle": "Principal AI Systems Architect",
           "url": "https://ayush.company/about",
           "sameAs": [
-            "https://www.linkedin.com/in/ayush-meena-destixai",
+            "https://www.linkedin.com/in/ayush-meena-065a89380/",
             "https://github.com/ayushchatgpt"
           ]
         }

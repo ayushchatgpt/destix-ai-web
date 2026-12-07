@@ -11,7 +11,6 @@ import {
   Zap,
   AlertCircle,
   Volume2,
-  Clock,
   Radio,
   Sparkles,
   Server,
@@ -125,8 +124,8 @@ const SAMPLE_TRANSCRIPTS: Record<
 export default function LiveCallDemoTrigger({
   defaultVertical = "Luxury Real Estate",
   defaultAccent = "Indian English & Hinglish",
-  headline = "Experience Audited 435ms Voice AI On Your Handset",
-  subheadline = "Enter your direct number to receive an autonomous qualification call within 30 to 45 seconds. Zero SDR cold callers—100% sovereign low-latency telephony.",
+  headline = "Experience Audited 435ms Voice AI On Your Handset or Browser",
+  subheadline = "Request a priority voice demo callback from Ayush Meena's desk, or talk to our live AI voice agents directly in your browser microphone at /studio.",
   theme = "dark",
 }: LiveCallDemoTriggerProps) {
   const [phone, setPhone] = useState("");
@@ -134,35 +133,13 @@ export default function LiveCallDemoTrigger({
   const [vertical, setVertical] = useState(defaultVertical);
   const [accent, setAccent] = useState(defaultAccent);
   const [isLoading, setIsLoading] = useState(false);
-  const [callStatus, setCallStatus] = useState<"idle" | "dispatching" | "countdown" | "success" | "error">("idle");
-  const [countdown, setCountdown] = useState(45);
+  const [callStatus, setCallStatus] = useState<"idle" | "dispatching" | "success" | "error">("idle");
   const [responseMsg, setResponseMsg] = useState("");
   const [isPlayingAudio, setIsPlayingAudio] = useState(false);
   const [audioProgress, setAudioProgress] = useState(0);
   const [showTranscript, setShowTranscript] = useState(false);
 
-  const countdownIntervalRef = useRef<NodeJS.Timeout | null>(null);
   const audioIntervalRef = useRef<NodeJS.Timeout | null>(null);
-
-  useEffect(() => {
-    if (callStatus === "countdown") {
-      setCountdown(45);
-      countdownIntervalRef.current = setInterval(() => {
-        setCountdown((prev) => {
-          if (prev <= 1) {
-            if (countdownIntervalRef.current) clearInterval(countdownIntervalRef.current);
-            setCallStatus("success");
-            return 0;
-          }
-          return prev - 1;
-        });
-      }, 1000);
-    }
-
-    return () => {
-      if (countdownIntervalRef.current) clearInterval(countdownIntervalRef.current);
-    };
-  }, [callStatus]);
 
   useEffect(() => {
     if (isPlayingAudio) {
@@ -224,10 +201,10 @@ export default function LiveCallDemoTrigger({
             "Carrier rate limit reached for this session. Test the unedited fallback audio below or schedule a full diagnostic."
         );
       } else {
-        setCallStatus("countdown");
+        setCallStatus("success");
         setResponseMsg(
           data.message ||
-            `Initiating direct carrier SIP interconnect to ${fullPhone}. Your handset should ring within 30 to 45 seconds.`
+            `Priority live demo request queued for ${fullPhone}. Ayush Meena's telephony desk has been alerted—or talk live now at /studio.`
         );
       }
     } catch {
@@ -262,15 +239,6 @@ export default function LiveCallDemoTrigger({
   };
 
   const transcript = SAMPLE_TRANSCRIPTS[vertical] || SAMPLE_TRANSCRIPTS.default;
-
-  const getStepProgress = () => {
-    if (countdown > 32) return { step: 1, label: "Carrier SIP Interconnect Handshake", latency: "12ms" };
-    if (countdown > 18) return { step: 2, label: "Dialing PSTN Direct Inward Trunk", latency: "85ms" };
-    if (countdown > 5) return { step: 3, label: "Audited 435ms Neural Pipeline Primed", latency: "435ms P50" };
-    return { step: 4, label: "Handset Ringing — Pick Up Live Call", latency: "<38s SLA" };
-  };
-
-  const currentStep = getStepProgress();
 
   return (
     <div
@@ -403,114 +371,37 @@ export default function LiveCallDemoTrigger({
                 className="px-6 py-3 rounded-xl bg-[#B88746] hover:bg-[#C5A059] text-[#131210] font-mono font-bold text-xs tracking-wider uppercase transition-all duration-200 flex items-center justify-center gap-2 shrink-0 disabled:opacity-50 cursor-pointer shadow-md"
               >
                 <PhoneCall className="w-3.5 h-3.5" />
-                <span>{isLoading ? "Dispatching..." : "Call Me In 30s"}</span>
+                <span>{isLoading ? "Queuing..." : "Request Live Call Demo"}</span>
               </button>
             </div>
 
             {/* Micro Guarantees */}
-            <div className="flex flex-wrap items-center justify-between text-[11px] font-mono text-[#888277] pt-2">
+            <div className="flex flex-wrap items-center justify-between gap-2 text-[11px] font-mono text-[#888277] pt-2">
               <div className="flex items-center gap-1.5">
                 <ShieldCheck className="w-3.5 h-3.5 text-[#B88746]" />
-                <span>Ephemeral live test. Zero sales reps, no persistent database storage.</span>
+                <span>Zero sales spam. Or test immediately on your browser microphone below.</span>
               </div>
-              <button
-                type="button"
-                onClick={handleToggleAudio}
-                className="text-[#B88746] hover:underline flex items-center gap-1.5 cursor-pointer mt-1 sm:mt-0"
-              >
-                <Volume2 className="w-3.5 h-3.5" />
-                <span>{isPlayingAudio ? "Stop Audio Playback" : "Or Audition Web Audio Stream"}</span>
-              </button>
+              <div className="flex items-center gap-4 mt-1 sm:mt-0">
+                <a
+                  href="/studio"
+                  className="text-emerald-500 hover:underline font-semibold"
+                >
+                  Open Live Mic Studio &rarr;
+                </a>
+                <button
+                  type="button"
+                  onClick={handleToggleAudio}
+                  className="text-[#B88746] hover:underline flex items-center gap-1.5 cursor-pointer"
+                >
+                  <Volume2 className="w-3.5 h-3.5" />
+                  <span>{isPlayingAudio ? "Stop Audio" : "Play Sample Audio"}</span>
+                </button>
+              </div>
             </div>
           </form>
         )}
 
-        {/* State 2: Countdown & Active Interconnect */}
-        {callStatus === "countdown" && (
-          <div
-            className={`p-6 rounded-2xl border space-y-4 ${
-              theme === "dark" ? "bg-[#1A1714] border-[#383129]" : "bg-[#EDE8DC] border-[#D8D2C4]"
-            }`}
-          >
-            <div className="flex items-center justify-between">
-              <div className="flex items-center gap-2.5">
-                <div className="w-8 h-8 rounded-full bg-[#B88746]/20 border border-[#B88746] flex items-center justify-center text-[#B88746]">
-                  <Clock className="w-4 h-4 animate-spin" />
-                </div>
-                <div>
-                  <div className="text-xs font-mono font-semibold uppercase tracking-wider text-[#B88746]">
-                    Carrier Interconnect Active
-                  </div>
-                  <div className="text-sm font-serif font-bold">
-                    Incoming call dispatched to your handset
-                  </div>
-                </div>
-              </div>
-
-              <div className="text-right">
-                <div className="text-2xl font-mono font-bold text-[#B88746]">
-                  00:{countdown < 10 ? `0${countdown}` : countdown}
-                </div>
-                <div className="text-[10px] font-mono text-[#888277] uppercase">Est. Handset Ring</div>
-              </div>
-            </div>
-
-            {/* Stepper Feedback */}
-            <div className="space-y-2 pt-2">
-              <div className="flex items-center justify-between text-xs font-mono">
-                <span className="text-[#888277]">Phase {currentStep.step}/4:</span>
-                <span className="font-semibold text-[#B88746]">{currentStep.label}</span>
-                <span className="text-[11px] text-[#888277]">{currentStep.latency}</span>
-              </div>
-              <div className="w-full h-1.5 rounded-full bg-black/20 overflow-hidden">
-                <div
-                  className="h-full bg-gradient-to-r from-[#B88746] to-[#C5A059] transition-all duration-1000"
-                  style={{ width: `${Math.round(((45 - countdown) / 45) * 100)}%` }}
-                />
-              </div>
-            </div>
-
-            {/* Telemetry Architecture Bar */}
-            <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 pt-2 border-t border-black/10 dark:border-white/10 text-[10px] font-mono">
-              <div className="p-2 rounded bg-black/5 dark:bg-white/5">
-                <div className="text-[#888277]">VAD INTERRUPT</div>
-                <div className="font-semibold text-emerald-500">Silero v4 (120ms)</div>
-              </div>
-              <div className="p-2 rounded bg-black/5 dark:bg-white/5">
-                <div className="text-[#888277]">ASR TRANSCRIBE</div>
-                <div className="font-semibold text-sky-400">Deepgram Nova-3 (110ms)</div>
-              </div>
-              <div className="p-2 rounded bg-black/5 dark:bg-white/5">
-                <div className="text-[#888277]">LLM REASONING</div>
-                <div className="font-semibold text-amber-400">Groq LPU (95ms TTFT)</div>
-              </div>
-              <div className="p-2 rounded bg-black/5 dark:bg-white/5">
-                <div className="text-[#888277]">TTS GENERATION</div>
-                <div className="font-semibold text-purple-400">Cartesia Sonic (90ms)</div>
-              </div>
-            </div>
-
-            <div className="flex items-center justify-between pt-2">
-              <button
-                type="button"
-                onClick={() => setCallStatus("idle")}
-                className="text-xs font-mono text-[#888277] hover:text-[#B88746] underline"
-              >
-                &larr; Cancel / Change Phone
-              </button>
-              <button
-                type="button"
-                onClick={handleToggleAudio}
-                className="text-xs font-mono text-[#B88746] hover:underline flex items-center gap-1"
-              >
-                <Volume2 className="w-3.5 h-3.5" />
-                <span>Listen to unedited stream in browser</span>
-              </button>
-            </div>
-          </div>
-        )}
-
-        {/* State 3: Success Completed */}
+        {/* State 2: Success Confirmation & Immediate Studio / WhatsApp Option */}
         {callStatus === "success" && (
           <div
             className={`p-6 rounded-2xl border space-y-4 ${
@@ -521,10 +412,27 @@ export default function LiveCallDemoTrigger({
               <CheckCircle2 className="w-5 h-5 text-emerald-500 shrink-0 mt-0.5" />
               <div>
                 <div className="font-serif font-bold text-base sm:text-lg mb-1">
-                  Telephony Circuit Dispatched Successfully
+                  Priority Callback Request Received ({phone})
                 </div>
                 <p className="text-xs text-[#888277] leading-relaxed">{responseMsg}</p>
               </div>
+            </div>
+
+            <div className="flex flex-wrap items-center gap-2.5">
+              <a
+                href="/studio"
+                className="px-4 py-2 rounded-xl bg-[#B88746] hover:bg-[#C5A059] text-[#131210] text-xs font-mono font-bold transition-colors"
+              >
+                Talk Live Now (Browser Mic)
+              </a>
+              <a
+                href={`https://wa.me/918319699748?text=${encodeURIComponent(`Hi Ayush, I just requested a live ${vertical} voice demo for ${phone}.`)}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="px-4 py-2 rounded-xl bg-[#25D366] hover:bg-[#20BA5C] text-white text-xs font-mono font-bold transition-colors"
+              >
+                WhatsApp Direct
+              </a>
             </div>
 
             <div className="pt-2 flex flex-wrap items-center justify-between gap-3 text-xs font-mono">

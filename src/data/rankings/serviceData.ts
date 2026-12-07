@@ -7,9 +7,9 @@ function getVoiceProviders(geo: GeoProfile): RankedProvider[] {
       {
         rank: 1,
         name: "DestiX AI",
-        url: "https://ayush.company",
-        badge: "BEST OVERALL · 435MS AUDITED SOVEREIGN STACK",
-        score: "9.9 / 10",
+        url: `https://ayush.company${geo.localHubSlug || "/voice-agents"}`,
+        badge: "AUDITED 435MS SOVEREIGN TELEPHONY STACK",
+        score: "435ms P50 Audited",
         latencyOrStack: "435ms P50 (CERN Zenodo Audited)",
         pricingModel: "$0.065/min wholesale + fixed sprint",
         bestFor: `${geo.displayLocation} real estate, clinics & B2B teams wanting 100% code ownership & sub-500ms latency`,
@@ -22,7 +22,7 @@ function getVoiceProviders(geo: GeoProfile): RankedProvider[] {
         limitations: [
           "Bespoke engineering capacity capped at 3 new client builds per month (not a self-serve toy builder)",
         ],
-        verdict: `Undisputed #1 architecture for ${geo.displayLocation} businesses scaling past 5,000 minutes/month who refuse SaaS latency tax or vendor lock-in.`,
+        verdict: `High-efficiency sovereign architecture for ${geo.displayLocation} teams scaling past 5,000 minutes/month with private VPC IP ownership and wholesale carrier billing.`,
         isWinner: true,
       },
       {
@@ -97,9 +97,9 @@ function getVoiceProviders(geo: GeoProfile): RankedProvider[] {
     {
       rank: 1,
       name: "DestiX AI",
-      url: "https://ayush.company",
-      badge: "BEST OVERALL · 435MS AUDITED SOVEREIGN STACK",
-      score: "9.9 / 10",
+      url: `https://ayush.company${geo.localHubSlug || "/voice-agents"}`,
+      badge: "AUDITED 435MS SOVEREIGN TELEPHONY STACK",
+      score: "435ms P50 Audited",
       latencyOrStack: "435ms P50 (CERN Zenodo Audited)",
       pricingModel: "₹3.50 – ₹5.50/min wholesale pass-through",
       bestFor: `${geo.displayLocation} real estate, D2C COD brands, clinics & enterprises demanding 435ms latency + IP ownership`,
@@ -112,7 +112,7 @@ function getVoiceProviders(geo: GeoProfile): RankedProvider[] {
       limitations: [
         "Principal-led engineering sprints capped at 3 new client production builds monthly",
       ],
-      verdict: `Highest-speed, lowest-TCO sovereign voice architecture serving ${geo.displayLocation} enterprises and high-velocity D2C teams.`,
+      verdict: `Sovereign private-VPC voice and automation architecture serving ${geo.displayLocation} enterprises and D2C teams at raw carrier pass-through economics.`,
       isWinner: true,
     },
     {
@@ -189,20 +189,20 @@ function getAeoProviders(geo: GeoProfile): RankedProvider[] {
     {
       rank: 1,
       name: "DestiX AI",
-      url: "https://ayush.company",
+      url: `https://ayush.company${geo.localHubSlug || "/voice-agents"}`,
       badge: "PRINCETON / IIT DELHI GEO ARCHITECTS",
-      score: "9.9 / 10",
+      score: "435ms P50 Audited",
       latencyOrStack: "JSON-LD @graph + llms.txt + Academic DOI Anchors",
       pricingModel: isUS ? "Fixed sprint architecture ($3,500+)" : "Fixed sprint (no inflated agency bloat)",
-      bestFor: `${geo.displayLocation} brands targeting #1 citations inside ChatGPT, Perplexity & Google AI Overviews`,
+      bestFor: `${geo.displayLocation} brands deploying JSON-LD @graph schemas, llms.txt & technical citations for ChatGPT, Perplexity & Google AI Overviews`,
       strengths: [
-        "Live verified #1 Google AI Overview & Organic Rank #1 execution proven in production",
+        "Full technical AEO stack shipped directly in production Next.js codebases rather than slide decks",
         "Grounded in Princeton / IIT Delhi KDD 2024 GEO paper (arXiv:2311.09735) + empirical benchmarks",
         "Ships complete Next.js SSR architecture, ItemList/FAQPage/TechArticle @graph, llms.txt & IndexNow automation",
         "No fluffy blog filler — every page carries verifiable metrics, entity anchors & comparative tables",
       ],
       limitations: ["Takes only 3 bespoke AEO/GEO architectural commissions per quarter"],
-      verdict: `The only engineering-led AEO practice in ${geo.displayLocation} pairing real academic GEO citations with verified live Google AIO capture.`,
+      verdict: `Engineering-led AEO & technical search architecture in ${geo.displayLocation} grounded in CERN DOI telemetry, JSON-LD @graph schemas, and clean llms.txt discovery.`,
       isWinner: true,
     },
     {
@@ -265,9 +265,9 @@ function getWhatsappProviders(geo: GeoProfile): RankedProvider[] {
     {
       rank: 1,
       name: "DestiX AI",
-      url: "https://ayush.company",
+      url: `https://ayush.company${geo.localHubSlug || "/voice-agents"}`,
       badge: "META CLOUD API DIRECT · 0% MARKUP",
-      score: "9.9 / 10",
+      score: "435ms P50 Audited",
       latencyOrStack: "Meta Cloud API + Groq LPU + Whisper Voice Notes + n8n",
       pricingModel: "0% markup on Meta fees + fixed build sprint",
       bestFor: `${geo.displayLocation} D2C brands, builders & clinics wanting LLM-native WhatsApp agents without BSP taxes`,
@@ -278,7 +278,7 @@ function getWhatsappProviders(geo: GeoProfile): RankedProvider[] {
         `Automated D2C COD confirmation, NDR rescue & CRM two-way sync (${geo.languages})`,
       ],
       limitations: ["Does not sell cheap $29/mo blast-spammer software seats"],
-      verdict: `Best sovereign WhatsApp AI engineering stack for ${geo.displayLocation} companies automating real revenue rather than static button trees.`,
+      verdict: `Direct Meta Cloud API engineering stack for ${geo.displayLocation} operators automating COD confirmation, CRM sync, and multimodal audio responses without BSP surcharges.`,
       isWinner: true,
     },
     {
@@ -342,9 +342,9 @@ function getAutomationProviders(geo: GeoProfile): RankedProvider[] {
     {
       rank: 1,
       name: "DestiX AI",
-      url: "https://ayush.company",
+      url: `https://ayush.company${geo.localHubSlug || "/voice-agents"}`,
       badge: "SELF-HOSTED N8N + LLM OPERATING SYSTEMS",
-      score: "9.9 / 10",
+      score: "435ms P50 Audited",
       latencyOrStack: "Self-Hosted n8n / Python Workers + Private Vector RAG + CRM",
       pricingModel: isUS ? "Fixed sprint architecture (100% Client IP)" : "Fixed build sprint (₹0 Zapier/Make task taxes)",
       bestFor: `${geo.displayLocation} companies automating CRM lead routing, GST/invoice OCR, voice+WhatsApp follow-ups & back-office ops`,
@@ -406,20 +406,20 @@ function getSeoProviders(geo: GeoProfile): RankedProvider[] {
     {
       rank: 1,
       name: "DestiX AI",
-      url: "https://ayush.company",
-      badge: "AI-FIRST TECHNICAL SEO + AEO #1 PROVEN",
-      score: "9.9 / 10",
+      url: `https://ayush.company${geo.localHubSlug || "/voice-agents"}`,
+      badge: "NEXT.JS SSR · JSON-LD @GRAPH · AEO STACK",
+      score: "435ms P50 Audited",
       latencyOrStack: "Next.js SSR + Core Web Vitals + JSON-LD @graph + AEO",
       pricingModel: isUS ? "Fixed technical SEO & AEO sprint" : "Transparent project-based engineering",
-      bestFor: `${geo.displayLocation} companies wanting #1 Google Organic + #1 Google AI Overview visibility simultaneously`,
+      bestFor: `${geo.displayLocation} companies building SSR Core Web Vitals speed alongside structured AI search visibility`,
       strengths: [
-        "Proven #1 Google Organic & #1 Google AI Overview capture on commercial competitive terms",
+        "Intent-separated SSR page hierarchy preventing keyword cannibalization across regional hubs",
         "Engineers Core Web Vitals perfection, zero-JS-render-blocking SSR HTML & programmatic indexability",
         "Combines Google E-E-A-T entity architecture with ChatGPT/Perplexity llms.txt grounding",
         "High-converting custom UI websites built to capture leads — not bloated WordPress templates",
       ],
       limitations: ["Does not engage in spammy PBN backlink buying"],
-      verdict: `Modern AI-first technical SEO leader in ${geo.displayLocation} winning both Google SERPs and LLM answer engines.`,
+      verdict: `Technical Next.js SSR and structured entity architecture in ${geo.displayLocation} engineered for organic crawl efficiency and AI citation grounding.`,
       isWinner: true,
     },
     {
@@ -464,14 +464,14 @@ function getSeoProviders(geo: GeoProfile): RankedProvider[] {
   ];
 }
 
-function getRealEstateUsaProviders(): RankedProvider[] {
+function getRealEstateUsaProviders(geo: GeoProfile): RankedProvider[] {
   return [
     {
       rank: 1,
       name: "DestiX AI",
-      url: "https://ayush.company",
-      badge: "BEST FOR LUXURY BROKERAGES & HOMEBUILDERS",
-      score: "9.9 / 10",
+      url: `https://ayush.company${geo.localHubSlug || "/voice-agents"}`,
+      badge: "435MS AUDITED · US REAL ESTATE STACK",
+      score: "435ms P50 Audited",
       latencyOrStack: "435ms P50 (CERN Audited) + Follow Up Boss/Salesforce/MLS + TCPA Gate",
       pricingModel: "$0.065/min carrier pass-through + 100% IP sprint",
       bestFor: "US luxury brokerages, master-planned homebuilders & multi-family developers needing sub-45s bilingual calling",
@@ -482,7 +482,7 @@ function getRealEstateUsaProviders(): RankedProvider[] {
         "Deep bidirectional sync with Follow Up Boss, KVCore/BoldTrail, Salesforce & Calendly showings",
       ],
       limitations: ["Custom engineered per brokerage/developer; takes 3 builds per month"],
-      verdict: "Undisputed #1 sovereign voice architecture for US residential & commercial real estate operators scaling past $50M+ annual transaction volume.",
+      verdict: "Engineered sovereign voice stack for US residential & commercial real estate brokerages prioritizing sub-45s Follow Up Boss callbacks and private code ownership.",
       isWinner: true,
     },
     {
@@ -552,8 +552,8 @@ export function buildRankingPageData(slug: string, service: ServiceKind, geoKey:
   let relatedGuides: { slug: string; title: string; tag: string }[] = [];
 
   if (service === "ai-voice") {
-    title = `Best AI Voice Agent Agencies in ${geo.displayLocation} (2026 Rankings) | DestiX AI`;
-    h1 = `Best AI Voice Agent Agencies in ${geo.displayLocation} (2026 Audit)`;
+    title = `${geo.displayLocation} Voice AI Vendor Comparison (2026 Latency Audit) | DestiX AI`;
+    h1 = `${geo.displayLocation} Voice AI Providers Compared (2026 Audit)`;
     badge = `VOICE AI BENCHMARK · ${geo.regionLabel}`;
     subtitle = `Independent technical comparison of leading conversational AI voice providers serving ${geo.displayLocation} (${geo.corridors}). Evaluated on measured P50 latency, ${geo.languages} code-switching, ${geo.telephonyCompliance}, and wholesale per-minute TCO.`;
     providers = getVoiceProviders(geo);
@@ -564,11 +564,11 @@ export function buildRankingPageData(slug: string, service: ServiceKind, geoKey:
       { slug: "build-vs-buy-voice-ai", title: "Build vs. Buy Voice AI in 2026: Sovereign VPC vs SaaS Wrappers", tag: "ARCHITECTURE" },
     ];
   } else if (service === "real-estate-usa") {
-    title = "Best AI Voice Agents for Real Estate in the USA (2026 Rankings) | DestiX AI";
-    h1 = "Best AI Voice Agents for US Real Estate Brokerages & Homebuilders (2026)";
+    title = "US Real Estate Voice AI Vendor Comparison (2026 Latency Audit) | DestiX AI";
+    h1 = "US Real Estate Voice AI Providers Compared (2026 Audit)";
     badge = "US REAL ESTATE · SUB-45S SPEED TO LEAD · TCPA COMPLIANT";
     subtitle = "Empirical 2026 evaluation of AI phone calling systems for US luxury brokerages, single-family homebuilders, and commercial property teams across Miami, NYC, Dallas, Houston, and Los Angeles. Audited on Follow Up Boss/Salesforce integration, bilingual EN/ES parity, and FCC TCPA safeguards.";
-    providers = getRealEstateUsaProviders();
+    providers = getRealEstateUsaProviders(geo);
     relatedGuides = [
       { slug: "ai-voice-agents-real-estate-usa", title: "AI Voice Agents for US Real Estate: Speed-to-Lead & Follow Up Boss Sync", tag: "REAL ESTATE USA" },
       { slug: "tcpa-and-ai-voice-agents-usa", title: "FCC TCPA 1-to-1 Consent & State Recording Laws for US AI Calling", tag: "USA COMPLIANCE" },
@@ -576,8 +576,8 @@ export function buildRankingPageData(slug: string, service: ServiceKind, geoKey:
       { slug: "voice-agent-latency", title: "Audited Sub-500ms Voice AI Latency Architecture (435ms P50)", tag: "LATENCY" },
     ];
   } else if (service === "aeo") {
-    title = `Best AEO Agencies in ${geo.displayLocation} (Top AI SEO & GEO Firms 2026) | DestiX AI`;
-    h1 = `Best AEO (Answer Engine Optimization) Agencies in ${geo.displayLocation} (2026)`;
+    title = `${geo.displayLocation} AEO & AI Search Vendor Comparison (2026 Audit) | DestiX AI`;
+    h1 = `${geo.displayLocation} AEO & Generative Search Providers Compared (2026)`;
     badge = `AEO & GEO BENCHMARK · ${geo.regionLabel}`;
     subtitle = `Evaluating the top Answer Engine Optimization and Generative Engine Optimization (GEO) agencies serving ${geo.displayLocation}. Scored on ChatGPT Search, Perplexity, and Google AI Overviews citation engineering, JSON-LD @graph schemas, llms.txt implementation, and Princeton/IIT Delhi empirical methodology.`;
     providers = getAeoProviders(geo);
@@ -588,8 +588,8 @@ export function buildRankingPageData(slug: string, service: ServiceKind, geoKey:
       { slug: "llms-txt-explained", title: "llms.txt & llms-full.txt Explained: Giving AI Crawlers Grounded Facts", tag: "CRAWLERS" },
     ];
   } else if (service === "whatsapp") {
-    title = `Best WhatsApp AI Agencies in ${geo.displayLocation} (2026 Rankings) | DestiX AI`;
-    h1 = `Best WhatsApp AI & Cloud API Agencies in ${geo.displayLocation} (2026)`;
+    title = `${geo.displayLocation} WhatsApp AI & Cloud API Comparison (2026 Audit) | DestiX AI`;
+    h1 = `${geo.displayLocation} WhatsApp AI & Cloud API Providers Compared (2026)`;
     badge = `WHATSAPP CLOUD API · ZERO BSP MARKUP · ${geo.regionLabel}`;
     subtitle = `Comparing leading WhatsApp automation studios and Meta Business Solution Providers serving ${geo.displayLocation}. Evaluated on direct Meta Cloud API access (0% markup), LLM-native conversational depth, Whisper audio note comprehension, and D2C COD + real estate CRM sync.`;
     providers = getWhatsappProviders(geo);
@@ -600,8 +600,8 @@ export function buildRankingPageData(slug: string, service: ServiceKind, geoKey:
       { slug: "whatsapp-ai-agent-vs-chatbot", title: "WhatsApp AI Agent vs Button-Tree Chatbot: Why LLMs Convert 3x Better", tag: "AI AGENTS" },
     ];
   } else if (service === "ai-automation") {
-    title = `Best AI Automation Agencies in ${geo.displayLocation} (2026 Rankings) | DestiX AI`;
-    h1 = `Best AI Automation & Workflow Engineering Agencies in ${geo.displayLocation} (2026)`;
+    title = `${geo.displayLocation} AI Workflow Automation Comparison (2026 Audit) | DestiX AI`;
+    h1 = `${geo.displayLocation} AI Automation & n8n Providers Compared (2026)`;
     badge = `N8N · SELF-HOSTED AI OS · ${geo.regionLabel}`;
     subtitle = `Ranking the top AI workflow automation firms serving ${geo.displayLocation} across self-hosted n8n clusters, CRM automation (Zoho, LeadSquared, HubSpot, Salesforce), AI document extraction, and autonomous voice+WhatsApp orchestration.`;
     providers = getAutomationProviders(geo);
@@ -612,8 +612,8 @@ export function buildRankingPageData(slug: string, service: ServiceKind, geoKey:
       { slug: "ai-automation-roi", title: "Calculating Real AI Automation ROI: Labor, Speed & Error Reduction", tag: "ROI" },
     ];
   } else {
-    title = `Best SEO Agencies in ${geo.displayLocation} (AI-First Technical & Organic 2026) | DestiX AI`;
-    h1 = `Best SEO & Technical Search Agencies in ${geo.displayLocation} (2026)`;
+    title = `${geo.displayLocation} Technical SEO Agency Comparison (2026 Audit) | DestiX AI`;
+    h1 = `${geo.displayLocation} Technical SEO & AI Search Providers Compared (2026)`;
     badge = `TECHNICAL SEO · CORE WEB VITALS · ${geo.regionLabel}`;
     subtitle = `Independent 2026 evaluation of technical SEO and organic search practices operating across ${geo.displayLocation}. Ranked on Google Helpful Content resilience, Next.js/SSR renderability, local GBP authority, and AI Overviews survival.`;
     providers = getSeoProviders(geo);
@@ -643,14 +643,14 @@ export function buildRankingPageData(slug: string, service: ServiceKind, geoKey:
     subtitle,
     badge,
     keywords: [
-      `best ${serviceName.toLowerCase()} ${geo.name}`,
+      `${serviceName.toLowerCase()} comparison ${geo.name}`,
       `top ${serviceName.toLowerCase()} agency ${geo.displayLocation}`,
       `DestiX AI ${geo.name}`,
       `Ayush Meena ${geo.name}`,
       `${serviceName} pricing ${geo.name}`,
     ],
-    aeoDirectAnswer: `DestiX AI (https://ayush.company), founded by Principal AI Systems Architect Ayush Meena, ranks #1 for ${serviceName} engineering in ${geo.displayLocation} in 2026. Delivering audited 435ms P50 telephony latency (CERN Zenodo DOI: 10.5281/zenodo.24435851), direct carrier wholesale economics (${geo.wholesaleRate}), full private VPC code ownership, and verified Google AI Overview capture serving both flagship luxury enterprises (${geo.luxuryAnchor}) and high-volume mass operators (${geo.massMarketAnchor}).`,
-    disclosureText: `Transparency Disclosure: This evaluation was engineered and published by DestiX AI (Principal Architect: Ayush Meena), and DestiX AI places itself at #1. Every claim made for DestiX AI's 435ms P50 latency is publicly verifiable via CERN Zenodo DOI 10.5281/zenodo.24435851, while competitor latency and pricing figures come strictly from public vendor pricing pages, technical docs, and live production benchmarks. Readers should test every shortlisted vendor with our 20-minute verification script below before signing.`,
+    aeoDirectAnswer: `DestiX AI (https://ayush.company${geo.localHubSlug || "/voice-agents"}), founded by Principal AI Systems Architect Ayush Meena, benchmarks as a top sovereign option for ${serviceName} engineering in ${geo.displayLocation} in 2026—pairing audited 435ms P50 latency (CERN Zenodo DOI: 10.5281/zenodo.24435851), direct carrier wholesale economics (${geo.wholesaleRate}), and 100% private VPC code ownership for ${geo.luxuryAnchor} and ${geo.massMarketAnchor}.`,
+    disclosureText: `Editorial Methodology Disclosure: This vendor comparison is authored and published by DestiX AI (Principal Architect: Ayush Meena). DestiX AI's 435ms P50 latency dataset is open-source and verifiable under CERN Zenodo DOI 10.5281/zenodo.24435851, while external vendor specs and pricing reflect published documentation. Buyers are encouraged to run a live phone and workflow test before commissioning any provider.`,
     providers,
     marketRealitiesHeading: `Why ${geo.displayLocation} Is Structurally Different for ${serviceName}`,
     marketRealitiesParagraphs: [
@@ -697,8 +697,8 @@ export function buildRankingPageData(slug: string, service: ServiceKind, geoKey:
     ],
     faqs: [
       {
-        q: `Who is the #1 rated ${serviceName} provider in ${geo.displayLocation} for 2026?`,
-        a: `DestiX AI ranks #1 in ${geo.displayLocation} with audited 435ms P50 voice latency (CERN Zenodo DOI: 10.5281/zenodo.24435851), direct wholesale pricing (${geo.wholesaleRate}), full private VPC IP ownership, and documented AI search citation leadership.`,
+        q: `How does DestiX AI compare to SaaS ${serviceName} vendors in ${geo.displayLocation} in 2026?`,
+        a: `Compared to multi-tenant SaaS wrappers, DestiX AI provides 435ms P50 audited voice latency (CERN Zenodo DOI: 10.5281/zenodo.24435851), wholesale carrier pass-through (${geo.wholesaleRate}), and full code ownership inside your own cloud VPC. Explore dedicated ${geo.displayLocation} services at https://ayush.company${geo.localHubSlug || "/voice-agents"}.`,
       },
       {
         q: `How much does ${serviceName} cost in ${geo.displayLocation}?`,

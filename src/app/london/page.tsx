@@ -1,4 +1,4 @@
-import LondonVoiceAgentsPage from "@/app/locations/uk/london/ai-voice-agents/page";
+import LondonVoiceAgentsPage from "@/components/locations/LondonVoiceAgentsView";
 
 export default function Page() {
   return <LondonVoiceAgentsPage />;

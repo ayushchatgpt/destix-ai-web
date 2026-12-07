@@ -33,7 +33,7 @@ export default function MinutesRoiCalculator({ onOpenBooking }: MinutesRoiCalcul
         <div className="max-w-3xl mb-12 sm:mb-16">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#111216] border border-white/10 text-[11px] font-['JetBrains_Mono'] tracking-[0.2em] text-[#00F5A0] mb-4">
             <span className="w-1.5 h-1.5 rounded-full bg-[#00F5A0] animate-pulse" />
-            // 06 FINANCIAL TELEMETRY
+            {"// 06 FINANCIAL TELEMETRY"}
           </div>
           <h2 className="font-['Syne'] font-extrabold text-3xl sm:text-5xl md:text-6xl text-[#F4F4F6] tracking-tight leading-[1.1] mb-6">
             Interactive Minutes &amp;{" "}
@@ -60,7 +60,7 @@ export default function MinutesRoiCalculator({ onOpenBooking }: MinutesRoiCalcul
 
               <div className="inline-flex items-baseline gap-2 bg-[#08080A] px-5 py-2.5 rounded-2xl border border-white/10">
                 <span className="font-['Syne'] font-extrabold text-3xl sm:text-4xl text-[#00F5A0]">
-                  {minutes.toLocaleString()}
+                  {minutes.toLocaleString("en-US")}
                 </span>
                 <span className="text-xs font-['JetBrains_Mono'] text-[#7A7D87]">
                   MINS / MO
@@ -96,7 +96,7 @@ export default function MinutesRoiCalculator({ onOpenBooking }: MinutesRoiCalcul
                 Traditional Call Center Reps
               </span>
               <div className="font-['Syne'] font-extrabold text-3xl text-rose-400 mb-1">
-                ${traditionalCost.toLocaleString()}
+                ${traditionalCost.toLocaleString("en-US")}
                 <span className="text-xs font-normal text-[#7A7D87]"> /mo</span>
               </div>
               <p className="text-xs text-[#7A7D87] leading-relaxed">
@@ -110,7 +110,7 @@ export default function MinutesRoiCalculator({ onOpenBooking }: MinutesRoiCalcul
                 Generic SaaS / Agency Markups
               </span>
               <div className="font-['Syne'] font-extrabold text-3xl text-amber-300 mb-1">
-                ${saasCost.toLocaleString()}
+                ${saasCost.toLocaleString("en-US")}
                 <span className="text-xs font-normal text-[#7A7D87]"> /mo</span>
               </div>
               <p className="text-xs text-[#7A7D87] leading-relaxed">
@@ -129,7 +129,7 @@ export default function MinutesRoiCalculator({ onOpenBooking }: MinutesRoiCalcul
                 </span>
               </div>
               <div className="font-['Syne'] font-extrabold text-3xl text-[#00F5A0] mb-1">
-                ${destixCost.toLocaleString()}
+                ${destixCost.toLocaleString("en-US")}
                 <span className="text-xs font-normal text-[#7A7D87]"> /mo</span>
               </div>
               <p className="text-xs text-[#7A7D87] leading-relaxed">
@@ -145,7 +145,7 @@ export default function MinutesRoiCalculator({ onOpenBooking }: MinutesRoiCalcul
                 Monthly Net Savings
               </span>
               <div className="font-['Syne'] font-extrabold text-2xl sm:text-3xl text-[#00F5A0]">
-                +${monthlySavingsVsTraditional.toLocaleString()}
+                +${monthlySavingsVsTraditional.toLocaleString("en-US")}
               </div>
             </div>
 
@@ -154,7 +154,7 @@ export default function MinutesRoiCalculator({ onOpenBooking }: MinutesRoiCalcul
                 Annual Capital Preserved
               </span>
               <div className="font-['Syne'] font-extrabold text-2xl sm:text-3xl text-[#F4F4F6]">
-                ${annualSavings.toLocaleString()}
+                ${annualSavings.toLocaleString("en-US")}
               </div>
             </div>
 
@@ -163,7 +163,7 @@ export default function MinutesRoiCalculator({ onOpenBooking }: MinutesRoiCalcul
                 Rep Labor Automated
               </span>
               <div className="font-['Syne'] font-extrabold text-2xl sm:text-3xl text-[#3B82F6]">
-                {repLaborHoursSaved.toLocaleString()} hrs
+                {repLaborHoursSaved.toLocaleString("en-US")} hrs
               </div>
             </div>
 

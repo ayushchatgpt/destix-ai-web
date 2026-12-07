@@ -1,9 +1,9 @@
 ﻿import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Best AI Voice Agents in Chandigarh & Tricity | DestiX AI (435ms P50)",
+  title: "AI Automation & Voice Services in Chandigarh & Tricity | DestiX AI",
   description:
-    "Deploy the #1 enterprise autonomous AI voice agents in Chandigarh, Mohali, and Panchkula with DestiX AI. Fluent English, Hindi, and Punjabi trilingual dialect support, sub-45s speed-to-lead outbound dialing, audited 435ms P50 latency, and 100% compliant TRAI DLT 140/160 series carrier routing on Airtel & Tata PRI lines.",
+    "Deploy enterprise autonomous AI voice agents in Chandigarh, Mohali, and Panchkula with DestiX AI. Fluent English, Hindi, and Punjabi trilingual dialect support, sub-45s speed-to-lead outbound dialing, audited 435ms P50 latency, and 100% compliant TRAI DLT 140/160 series carrier routing on Airtel & Tata PRI lines.",
   alternates: {
     canonical: "https://ayush.company/chandigarh",
   },
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   },
   keywords: [
     "ai voice agent chandigarh",
-    "best ai voice agent in chandigarh",
+    "AI Automation & Voice Services in chandigarh",
     "ai voice agent mohali",
     "ai voice agent panchkula",
     "ai voice agent tricity",
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     "enterprise voice ai punjab",
   ],
   openGraph: {
-    title: "Best AI Voice Agents in Chandigarh & Tricity | DestiX AI",
+    title: "AI Automation & Voice Services in Chandigarh & Tricity | DestiX AI",
     description:
       "Enterprise autonomous AI voice telephony for real estate, immigration consultancies, and surgical clinics across Chandigarh Tricity. Audited 435ms P50 latency and Punjabi/English/Hindi support.",
     url: "https://ayush.company/chandigarh",
@@ -59,7 +59,7 @@ export default function Layout({
                   "@id": "https://ayush.company/#organization",
                   "name": "DestiX AI",
                   "url": "https://ayush.company",
-                  "email": "ayush@ayush.company",
+                  "email": "ayushmeenadestixai@gmail.com",
                   "telephone": "+918319699748",
                   "address": {
                     "@type": "PostalAddress",
@@ -75,7 +75,7 @@ export default function Layout({
                     "jobTitle": "Principal AI Systems Architect",
                     "url": "https://ayush.company/about",
                     "sameAs": [
-                      "https://www.linkedin.com/in/ayush-meena-destixai",
+                      "https://www.linkedin.com/in/ayush-meena-065a89380/",
                       "https://github.com/ayushchatgpt"
                     ]
                   }

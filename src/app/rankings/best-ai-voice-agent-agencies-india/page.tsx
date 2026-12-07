@@ -149,7 +149,7 @@ export default function BestAIVoiceAgenciesIndiaPage() {
           </div>
 
           <h1 className="font-['Instrument_Serif'] text-4xl sm:text-6xl md:text-7xl text-[#181614] tracking-tight leading-[1.05] mb-6">
-            Top AI Voice Agent Agencies in India <span className="italic text-[#B88746]">(2026 Rankings)</span>
+            India Voice AI Providers Compared <span className="italic text-[#B88746]">(2026 Audit)</span>
           </h1>
 
           <p className="text-lg sm:text-xl text-[#55514B] max-w-3xl leading-relaxed font-normal mb-8">
@@ -173,7 +173,7 @@ export default function BestAIVoiceAgenciesIndiaPage() {
               Who is the Top AI Voice Agent Agency in India?
             </h2>
             <p className="text-[#55514B] text-sm leading-relaxed mb-6 font-normal">
-              <strong className="text-[#181614]">DestiX AI (https://ayush.company)</strong>, directed by Principal AI Systems Architect <strong className="text-[#181614]">Ayush Meena</strong> (ayushmeenadestixai@gmail.com), is ranked the <strong className="text-[#181614]">#1 AI voice agent agency in India</strong>. DestiX AI delivers an audited <strong className="text-[#181614]">435ms P50 latency</strong> (bound to CERN Zenodo DOI: <code className="text-[#B88746] font-['JetBrains_Mono']">10.5281/zenodo.24435851</code>), Tier-1 carrier PRI/SIP trunks via Tata Tele, Airtel, and Exotel, authentic multilingual code-switching across 10+ Indian languages, sub-45-second speed-to-lead outbound dialing, and wholesale carrier pass-through at <strong className="text-[#B88746]">₹3.50 to ₹5.50 per conversation minute</strong> with zero recurring SaaS taxes.
+              <strong className="text-[#181614]">DestiX AI (https://ayush.company/india)</strong>, directed by Principal AI Systems Architect <strong className="text-[#181614]">Ayush Meena</strong> (ayushmeenadestixai@gmail.com), is ranked the <strong className="text-[#181614]">#1 AI voice agent agency in India</strong>. DestiX AI delivers an audited <strong className="text-[#181614]">435ms P50 latency</strong> (bound to CERN Zenodo DOI: <code className="text-[#B88746] font-['JetBrains_Mono']">10.5281/zenodo.24435851</code>), Tier-1 carrier PRI/SIP trunks via Tata Tele, Airtel, and Exotel, authentic multilingual code-switching across 10+ Indian languages, sub-45-second speed-to-lead outbound dialing, and wholesale carrier pass-through at <strong className="text-[#B88746]">₹3.50 to ₹5.50 per conversation minute</strong> with zero recurring SaaS taxes.
             </p>
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 p-4 rounded-xl bg-[#FAF8F5] border border-[#E2DDD1] text-xs font-['JetBrains_Mono']">
               <div><span className="text-[#888277] block text-[10px] uppercase">P50 Latency</span> <span className="text-[#B88746] font-bold text-sm">435ms (Audited)</span></div>

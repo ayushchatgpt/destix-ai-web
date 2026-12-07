@@ -10,10 +10,10 @@ export const FooterBrandMarquee: React.FC = () => {
   return (
     <div
       aria-hidden="true"
-      className="pointer-events-none relative mt-8 sm:mt-12 h-[26vw] select-none overflow-hidden"
+      className="pointer-events-none relative mt-6 sm:mt-8 h-[16vw] sm:h-[14vw] select-none overflow-hidden"
     >
       <motion.div
-        className="absolute left-0 top-[1vw] flex w-max [will-change:transform]"
+        className="absolute left-0 top-[0.5vw] flex w-max [will-change:transform]"
         animate={{ x: ["0%", "-50%"] }}
         transition={{ duration: 32, repeat: Infinity, ease: "linear" }}
       >
@@ -36,7 +36,7 @@ export const FooterBrandMarquee: React.FC = () => {
                     delay: 0.08 * charIdx,
                     ease: [0.16, 1, 0.3, 1],
                   }}
-                  className={`relative inline-block text-[21vw] font-['Plus_Jakarta_Sans',sans-serif] font-semibold leading-none tracking-[-0.04em] select-none`}
+                  className={`relative inline-block text-[14vw] sm:text-[12vw] font-['Plus_Jakarta_Sans',sans-serif] font-semibold leading-none tracking-[-0.04em] select-none`}
                 >
                   {/* Layer 1: Base 3D Depth Shadow (Warm Obsidian & Champagne Extrusion) */}
                   <span

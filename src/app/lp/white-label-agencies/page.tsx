@@ -270,7 +270,7 @@ export default function WhiteLabelAgenciesLandingPage() {
                 <div className="flex justify-between text-xs font-mono font-semibold mb-2">
                   <span className="text-[#55514B]">MONTHLY RETAINER CHARGED PER CLIENT</span>
                   <span className="text-[#181614] font-bold text-sm">
-                    ${monthlyRetainer.toLocaleString()}/mo
+                    ${monthlyRetainer.toLocaleString("en-US")}/mo
                   </span>
                 </div>
                 <input
@@ -293,7 +293,7 @@ export default function WhiteLabelAgenciesLandingPage() {
                 <div className="flex justify-between text-xs font-mono font-semibold mb-2">
                   <span className="text-[#55514B]">AVG MONTHLY CALL MINUTES PER CLIENT</span>
                   <span className="text-[#55514B] font-bold text-sm">
-                    {minutesPerClient.toLocaleString()} Minutes (~${monthlyCostPerClient} COGS)
+                    {minutesPerClient.toLocaleString("en-US")} Minutes (~${monthlyCostPerClient} COGS)
                   </span>
                 </div>
                 <input
@@ -322,10 +322,10 @@ export default function WhiteLabelAgenciesLandingPage() {
               <div>
                 <div className="text-[11px] font-mono text-[#888277]">NET RECURRING PROFIT (ARR)</div>
                 <div className="text-3xl sm:text-4xl font-serif font-bold text-[#F6F4EE]">
-                  ${annualARR.toLocaleString()}
+                  ${annualARR.toLocaleString("en-US")}
                 </div>
                 <div className="text-xs font-mono text-[#B88746] mt-0.5">
-                  &asymp; ${netMonthlyProfit.toLocaleString()} Net Cashflow / Month
+                  &asymp; ${netMonthlyProfit.toLocaleString("en-US")} Net Cashflow / Month
                 </div>
               </div>
 

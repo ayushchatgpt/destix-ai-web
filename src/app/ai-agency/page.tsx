@@ -91,12 +91,12 @@ export default function AiAgencyPage() {
   ];
 
   const globalLocations = [
-    { city: "New York City", country: "United States", focus: "Wall Street, Manhattan Luxury Real Estate, B2B SaaS", did: "+1 (212) / (917)", href: "/locations/usa/new-york/ai-voice-agents" },
-    { city: "London", country: "United Kingdom", focus: "Mayfair Family Offices, Canary Wharf Fintech, Prime Central London", did: "+44 (20)", href: "/locations/uk/london/ai-voice-agents" },
-    { city: "Dubai", country: "United Arab Emirates", focus: "DIFC Sovereign Wealth, Palm Jumeirah & Dubai Hills Real Estate", did: "+971 (4)", href: "/locations/dubai/real-estate-ai-voice-agents" },
-    { city: "New Delhi (HQ)", country: "India (Global Headquarters)", focus: "Connaught Place Central Architecture, Telecom Carrier Core", did: "+91 (11)", href: "/ai-agency-delhi" },
-    { city: "Mumbai", country: "India", focus: "Bandra Kurla Complex (BKC) Wealth, Worli Real Estate, Clinics", did: "+91 (22)", href: "/locations/mumbai/ai-voice-receptionist" },
-    { city: "Bengaluru", country: "India", focus: "D2C E-Commerce COD Verification, SaaS Demo Scheduling, Fintech", did: "+91 (80)", href: "/locations/bengaluru/ai-voice-agents" },
+    { city: "New York City", country: "United States", focus: "Wall Street, Manhattan Luxury Real Estate, B2B SaaS", did: "+1 (212) / (917)", href: "/new-york" },
+    { city: "London", country: "United Kingdom", focus: "Mayfair Family Offices, Canary Wharf Fintech, Prime Central London", did: "+44 (20)", href: "/london" },
+    { city: "Dubai", country: "United Arab Emirates", focus: "DIFC Sovereign Wealth, Palm Jumeirah & Dubai Hills Real Estate", did: "+971 (4)", href: "/dubai" },
+    { city: "New Delhi (HQ)", country: "India (Global Headquarters)", focus: "Connaught Place Central Architecture, Telecom Carrier Core", did: "+91 (11)", href: "/delhi" },
+    { city: "Mumbai", country: "India", focus: "Bandra Kurla Complex (BKC) Wealth, Worli Real Estate, Clinics", did: "+91 (22)", href: "/mumbai" },
+    { city: "Bengaluru", country: "India", focus: "D2C E-Commerce COD Verification, SaaS Demo Scheduling, Fintech", did: "+91 (80)", href: "/bengaluru" },
   ];
 
   const scorecard = [
@@ -175,8 +175,8 @@ export default function AiAgencyPage() {
             </div>
 
             <h1 className="font-['Instrument_Serif'] text-5xl sm:text-7xl md:text-8xl text-[#181614] leading-[0.95] mb-6">
-              The World&apos;s Premier{" "}
-              <span className="italic text-[#B88746]">Autonomous AI Agency.</span>
+              Autonomous AI Systems &amp;{" "}
+              <span className="italic text-[#B88746]">Voice Engineering.</span>
             </h1>
 
             <p className="text-lg sm:text-2xl text-[#55514B] leading-relaxed mb-10 font-normal max-w-3xl">

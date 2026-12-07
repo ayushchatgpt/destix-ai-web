@@ -87,7 +87,7 @@ export default function BestAIVoiceAgencyDelhiPage() {
             Locations
           </Link>
           <ChevronRight className="size-3" />
-          <Link href="/locations/delhi-ncr/ai-voice-agents" className="hover:text-[#B88746] transition-colors">
+          <Link href="/delhi" className="hover:text-[#B88746] transition-colors">
             Delhi NCR
           </Link>
           <ChevronRight className="size-3" />
@@ -100,8 +100,8 @@ export default function BestAIVoiceAgencyDelhiPage() {
         </div>
 
         <h1 className="font-['Instrument_Serif'] text-4xl sm:text-6xl md:text-7xl text-[#181614] leading-[1.0] mb-8">
-          Best AI Voice Agent Agency in{" "}
-          <span className="italic text-[#B88746]">Delhi NCR.</span>
+          Delhi NCR Voice AI Providers &amp; Architecture{" "}
+          <span className="italic text-[#B88746]">Compared.</span>
         </h1>
 
         {/* Quick Answer Box for AEO / AI Engines */}
@@ -181,7 +181,7 @@ export default function BestAIVoiceAgencyDelhiPage() {
                 Pre-qualifies luxury apartment buyers for configuration (3BHK/Penthouse), timeline, and budget. Directly schedules private site visits into sales executives' calendars.
               </p>
               <Link
-                href="/locations/delhi-ncr/ai-voice-agents-for-real-estate"
+                href="/ai-voice-agent-for-real-estate"
                 className="inline-flex items-center gap-1.5 text-xs font-mono text-[#B88746] mt-4 hover:underline"
               >
                 <span>Read Real Estate Case Study</span>
@@ -200,7 +200,7 @@ export default function BestAIVoiceAgencyDelhiPage() {
                 Triages procedure inquiries for dental, cosmetic dermatology, and elective surgery clinics. Sends patient directions and booking confirmations instantly over WhatsApp.
               </p>
               <Link
-                href="/locations/delhi-ncr/ai-voice-agents-for-clinics"
+                href="/services/ai-receptionist"
                 className="inline-flex items-center gap-1.5 text-xs font-mono text-[#B88746] mt-4 hover:underline"
               >
                 <span>Read Clinic Telephony Spec</span>
@@ -224,10 +224,10 @@ export default function BestAIVoiceAgencyDelhiPage() {
             </p>
             <div className="flex flex-wrap items-center gap-4">
               <Link
-                href="/about"
+                href="/delhi"
                 className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#B88746] hover:bg-[#C5A059] text-[#131210] font-bold text-xs tracking-tight transition-all"
               >
-                <span>View Full Founder Dossier</span>
+                <span>Explore Delhi NCR Service Hub</span>
                 <ArrowUpRight className="size-3.5 text-[#131210]" />
               </Link>
               <a

@@ -102,8 +102,8 @@ export default function DubaiRankingsPage() {
           </div>
 
           <h1 className="font-['Instrument_Serif'] text-4xl sm:text-6xl md:text-7xl text-[#181614] leading-[1.02] mb-6">
-            Best AI Voice Agent Agencies in{" "}
-            <span className="italic text-[#B88746]">Dubai &amp; UAE (2026).</span>
+            Dubai &amp; UAE Voice AI Providers{" "}
+            <span className="italic text-[#B88746]">Compared (2026).</span>
           </h1>
 
           <p className="text-base sm:text-lg text-[#55514B] font-['Plus_Jakarta_Sans'] leading-relaxed mb-6">

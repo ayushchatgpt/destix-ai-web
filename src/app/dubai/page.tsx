@@ -5,6 +5,7 @@ import Link from "next/link";
 import Header from "@/components/Header";
 import FinalDeploymentFooter from "@/components/FinalDeploymentFooter";
 import BookingModal from "@/components/BookingModal";
+import LocationServiceBridge from "@/components/locations/LocationServiceBridge";
 import {
   Building2,
   MapPin,
@@ -103,8 +104,8 @@ export default function DubaiStudioPage() {
           </div>
 
           <h1 className="font-['Instrument_Serif'] text-5xl sm:text-7xl md:text-8xl text-[#181614] leading-[0.95] mb-6">
-            AI Voice Agents for{" "}
-            <span className="italic text-[#B88746]">Dubai Real Estate.</span>
+            AI Automation &amp; Voice Services in{" "}
+            <span className="italic text-[#B88746]">Dubai & UAE.</span>
           </h1>
 
           <p className="text-base sm:text-lg text-[#55514B] font-['Plus_Jakarta_Sans'] leading-relaxed max-w-2xl mb-8">
@@ -253,6 +254,7 @@ export default function DubaiStudioPage() {
         </div>
       </section>
 
+      <LocationServiceBridge locationKey={"dubai"} onOpenBooking={() => setBookingOpen(true)} />
       <FinalDeploymentFooter onOpenBooking={() => setBookingOpen(true)} />
       <BookingModal isOpen={bookingOpen} onClose={() => setBookingOpen(false)} />
     </div>

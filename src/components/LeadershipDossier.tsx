@@ -29,10 +29,10 @@ export function LeadershipDossier({ onOpenBooking }: LeadershipDossierProps) {
   ];
 
   return (
-    <section id="leadership" className="py-24 sm:py-32 bg-[#F6F4EE] relative border-b border-[#E2DDD1]">
+    <section id="leadership" className="py-16 sm:py-20 bg-[#F6F4EE] relative border-b border-[#E2DDD1]">
       <div className="max-w-6xl mx-auto px-5 sm:px-6">
         {/* Section Header */}
-        <div className="max-w-3xl mb-16 sm:mb-20">
+        <div className="max-w-3xl mb-10 sm:mb-12">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#EDE8DC] border border-[#E2DDD1] text-[11px] font-['JetBrains_Mono'] tracking-[0.2em] text-[#55514B] mb-4">
             <span className="w-1.5 h-1.5 rounded-full bg-[#B88746]" />
             (08) STUDIO LEADERSHIP
@@ -54,8 +54,9 @@ export function LeadershipDossier({ onOpenBooking }: LeadershipDossierProps) {
               <div className="relative w-64 h-80 sm:w-72 sm:h-96 rounded-2xl overflow-hidden border border-[#E2DDD1] shadow-md mb-6 group">
                 <Image
                   src="/images/ayush-meena.jpg"
-                  alt="Ayush Meena - Founder & Principal Systems Architect at DestiX AI (Desti) — AI Voice Agency"
+                  alt="Ayush Meena - Founder & Principal Systems Architect at DestiX AI"
                   fill
+                  sizes="(max-width: 768px) 256px, 288px"
                   className="object-cover object-top transition-transform duration-700 group-hover:scale-105"
                   priority
                 />
@@ -149,12 +150,12 @@ export function LeadershipDossier({ onOpenBooking }: LeadershipDossierProps) {
                 </button>
 
                 <a
-                  href="mailto:ayush@ayush.company"
+                  href="mailto:ayushmeenadestixai@gmail.com"
                   data-cursor-text="EMAIL"
                   className="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-full bg-white hover:bg-[#EDE8DC] border border-[#E2DDD1] text-xs font-['JetBrains_Mono'] text-[#181614] transition-colors"
                 >
                   <Mail className="w-3.5 h-3.5 text-[#B88746]" />
-                  <span>ayush@ayush.company</span>
+                  <span>ayushmeenadestixai@gmail.com</span>
                 </a>
 
                 <a

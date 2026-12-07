@@ -94,7 +94,7 @@ export const GEO_PROFILES: Record<string, GeoProfile> = {
     languageNote: "Delhi buyers alternate rapidly between formal corporate English in CP/Aerocity and fast colloquial Hinglish/Punjabi-accented Hindi across consumer calls.",
     telephonyCompliance: "TRAI 140/160 series, +91-11 Delhi PRI trunks (Tata Tele / Airtel), DPDP Act 2023",
     telecomDetail: "Low-jitter +91-11 geographic landline PRI routing paired with NCR edge POPs keeping P50 latency at 435ms.",
-    buyerFriction: "DestiX AI ranks #1 in Google Organic and Google AI Overviews for 'best AI voice agent Delhi' due to verified architectural proof rather than paid PR lists.",
+    buyerFriction: "Many Delhi NCR enterprises still rely on offshore call centers with 4-hour callback delays or US-hosted voice wrappers adding 800ms+ roundtrip lag without TRAI 140/160 compliance.",
     localPricingRows: [
       { tier: "Wholesale Carrier Voice", scope: "+91-11 PRI + TRAI DLT + CRM sync", destixPrice: "₹3.50 – ₹5.50/min", marketRange: "₹10 – ₹18/min" },
       { tier: "WhatsApp Cloud API Agent", scope: "LLM sales + brochure + booking sync", destixPrice: "₹0 markup on Meta", marketRange: "₹15k – ₹50k/mo BSP" },
@@ -357,6 +357,7 @@ export const GEO_PROFILES: Record<string, GeoProfile> = {
       { tier: "Bengali/Hindi Voice Agent", scope: "+91-33 PRI + TRAI DLT + CRM", destixPrice: "₹3.50 – ₹5.50/min", marketRange: "₹9 – ₹17/min" },
       { tier: "BPO & D2C Automation", scope: "Self-hosted n8n + WhatsApp Cloud API", destixPrice: "100% Client IP", marketRange: "₹25k – ₹1L/mo" },
     ],
+    localHubSlug: "/india",
     localFaqs: [
       {
         q: "Do DestiX AI voice agents support fluent Bengali alongside Hindi and English?",
@@ -388,6 +389,7 @@ export const GEO_PROFILES: Record<string, GeoProfile> = {
       { tier: "Gujarati/Hindi Wholesale AI", scope: "+91-79 PRI + Shopify/Shiprocket COD", destixPrice: "₹3.50 – ₹5.50/min", marketRange: "₹9 – ₹16/min" },
       { tier: "WhatsApp Catalog & COD AI", scope: "Meta Cloud API direct + ERP sync", destixPrice: "0% Meta markup", marketRange: "₹20k – ₹80k/mo" },
     ],
+    localHubSlug: "/india",
     localFaqs: [
       {
         q: "Why does Ahmedabad sit so close to optimal voice latency?",
@@ -419,6 +421,7 @@ export const GEO_PROFILES: Record<string, GeoProfile> = {
       { tier: "Pan-Maharashtra Voice Grid", scope: "Mumbai + Pune PRI + Marathi/Hindi AI", destixPrice: "₹3.50 – ₹5.50/min", marketRange: "₹10 – ₹22/min" },
       { tier: "Omnichannel WhatsApp + n8n", scope: "Meta Cloud API + LeadSquared/Zoho", destixPrice: "0% Meta markup", marketRange: "₹35k – ₹1.5L/mo" },
     ],
+    localHubSlug: "/mumbai",
     localFaqs: [
       {
         q: "Does data stay physically inside Maharashtra?",
@@ -450,6 +453,7 @@ export const GEO_PROFILES: Record<string, GeoProfile> = {
       { tier: "Sovereign Karnataka Stack", scope: "Kannada + English 435ms P50 voice", destixPrice: "₹3.50 – ₹5.50/min", marketRange: "₹11 – ₹21/min" },
       { tier: "Self-Hosted Automation + AEO", scope: "n8n + Next.js GEO + WhatsApp direct", destixPrice: "100% Client IP", marketRange: "₹50k – ₹2L/mo" },
     ],
+    localHubSlug: "/bengaluru",
     localFaqs: [
       {
         q: "Does your AI voice stack work well for callers outside Bengaluru in Mysuru or Hubballi?",
@@ -481,6 +485,7 @@ export const GEO_PROFILES: Record<string, GeoProfile> = {
       { tier: "AWS Hyderabad Sovereign AI", scope: "Telugu/Dakhini/English 435ms P50", destixPrice: "₹3.50 – ₹5.50/min", marketRange: "₹10 – ₹18/min" },
       { tier: "Pharma & Real Estate Automation", scope: "WhatsApp Cloud API + n8n ERP sync", destixPrice: "100% Client IP", marketRange: "₹30k – ₹1.4L/mo" },
     ],
+    localHubSlug: "/hyderabad",
     localFaqs: [
       {
         q: "Can Telangana pharma and hospital groups deploy in AWS Hyderabad?",
@@ -512,6 +517,7 @@ export const GEO_PROFILES: Record<string, GeoProfile> = {
       { tier: "Tamil Nadu Voice Grid", scope: "Chennai + Coimbatore + Madurai PRI", destixPrice: "₹3.50 – ₹5.50/min", marketRange: "₹10 – ₹18/min" },
       { tier: "Manufacturing & Clinic Workflows", scope: "WhatsApp Cloud API + Zoho/Tally sync", destixPrice: "0% Meta markup", marketRange: "₹30k – ₹1.2L/mo" },
     ],
+    localHubSlug: "/chennai",
     localFaqs: [
       {
         q: "Does the voice agent handle Tamil numbers and English SKU codes in the same sentence?",
@@ -543,6 +549,7 @@ export const GEO_PROFILES: Record<string, GeoProfile> = {
       { tier: "Surat/Ahmedabad COD AI", scope: "60s COD verification + 15m NDR rescue", destixPrice: "₹3.50 – ₹5.50/min", marketRange: "₹9 – ₹16/min" },
       { tier: "WhatsApp B2B Catalog AI", scope: "Meta Cloud API + Tally/Zoho sync", destixPrice: "0% Meta markup", marketRange: "₹20k – ₹90k/mo" },
     ],
+    localHubSlug: "/india",
     localFaqs: [
       {
         q: "Can Gujarat D2C brands automate 100% of COD confirmation & NDR rescue?",
@@ -574,6 +581,7 @@ export const GEO_PROFILES: Record<string, GeoProfile> = {
       { tier: "Pan-UP Hindi Voice Grid", scope: "UP-East + UP-West SIP + noise suppression", destixPrice: "₹3.50 – ₹5.50/min", marketRange: "₹9 – ₹16/min" },
       { tier: "Admissions & Distributor AI", scope: "WhatsApp Cloud API + n8n CRM", destixPrice: "100% Client IP", marketRange: "₹25k – ₹1L/mo" },
     ],
+    localHubSlug: "/noida",
     localFaqs: [
       {
         q: "How does your voice pipeline perform over patchy Tier-2 cellular networks in UP?",
@@ -605,6 +613,7 @@ export const GEO_PROFILES: Record<string, GeoProfile> = {
       { tier: "West Bengal Multilingual AI", scope: "Bengali + Hindi + English 435ms P50", destixPrice: "₹3.50 – ₹5.50/min", marketRange: "₹9 – ₹16/min" },
       { tier: "Wholesale Omnichannel AI", scope: "Voice + WhatsApp Cloud API + CRM", destixPrice: "0% Meta markup", marketRange: "₹25k – ₹95k/mo" },
     ],
+    localHubSlug: "/india",
     localFaqs: [
       {
         q: "Can one phone number answer calls across Kolkata, Siliguri, and Durgapur in multiple languages?",

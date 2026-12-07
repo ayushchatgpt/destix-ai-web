@@ -69,10 +69,10 @@ export default function RankingDetailView({ data }: { data: RankingPageData }) {
             {data.geo.localHubSlug && (
               <Link
                 href={data.geo.localHubSlug}
-                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white border border-[#E2DDD1] hover:border-[#B88746] text-[#181614] transition-colors"
+                className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#FBF6EC] border border-[#B88746]/50 hover:border-[#B88746] text-[#181614] font-medium transition-colors"
               >
-                <span>{data.geo.displayLocation} Hub</span>
-                <ChevronRight className="size-3 text-[#B88746]" />
+                <span>AI Automation &amp; Voice Services in {data.geo.displayLocation}</span>
+                <ChevronRight className="size-3.5 text-[#B88746]" />
               </Link>
             )}
           </div>
@@ -156,8 +156,8 @@ export default function RankingDetailView({ data }: { data: RankingPageData }) {
                           {p.name}
                         </h3>
                         {p.isWinner && (
-                          <span className="text-[10px] font-mono tracking-wider font-bold bg-[#B88746] text-white px-2.5 py-0.5 rounded-full">
-                            TOP PICK
+                          <span className="text-[10px] font-mono tracking-wider font-bold bg-[#181614] text-[#F6EFE2] px-2.5 py-0.5 rounded-full">
+                            435MS BENCHMARK
                           </span>
                         )}
                       </div>
@@ -217,6 +217,12 @@ export default function RankingDetailView({ data }: { data: RankingPageData }) {
                         <span>Book Architecture Call</span>
                         <ArrowUpRight className="size-3.5" />
                       </button>
+                      <Link
+                        href={data.geo.localHubSlug || "/voice-agents"}
+                        className="px-4 py-2.5 rounded-full bg-[#FBF6EC] border border-[#B88746]/45 hover:border-[#B88746] text-[#181614] font-semibold text-xs transition-colors whitespace-nowrap"
+                      >
+                        {data.geo.displayLocation} Service Hub &rarr;
+                      </Link>
                       <Link
                         href="/tools/roi-calculator"
                         className="px-4 py-2.5 rounded-full bg-[#F6F4EE] border border-[#E2DDD1] hover:border-[#B88746] text-[#181614] font-semibold text-xs transition-colors whitespace-nowrap"

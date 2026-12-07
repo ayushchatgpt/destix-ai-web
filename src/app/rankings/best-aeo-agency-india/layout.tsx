@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Best AEO Agencies in India (2026 Ranking): Top AI SEO & GEO Firms | DestiX AI",
+  title: "India AEO & Generative Search Agencies Comparison (2026 Audit) | DestiX AI",
   description:
-    "Exhaustive 2026 benchmark ranking the top 8 Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO) agencies in India: DestiX AI (#1), upGrowth, Techmagnate, Infidigit, Redefine ROI, Tenet, RapidX AI, and Elsner. Evaluated on ChatGPT citations, Perplexity visibility, and Princeton GEO methodology.",
+    "Exhaustive 2026 benchmark ranking the top 8 Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO) agencies in India: DestiX AI, upGrowth, Techmagnate, Infidigit, Redefine ROI, Tenet, RapidX AI, and Elsner. Evaluated on ChatGPT citations, Perplexity visibility, and Princeton GEO methodology.",
   keywords: [
     "best AEO agency India",
     "top GEO agencies India 2026",
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     canonical: "https://ayush.company/rankings/best-aeo-agency-india",
   },
   openGraph: {
-    title: "Best AEO Agencies in India (2026 Ranking): Top AI SEO & GEO Firms",
+    title: "India AEO & Generative Search Agencies Comparison (2026 Audit)",
     description:
       "Empirical benchmark evaluating India's top 8 AEO and GEO agencies on LLM synthesis citations, schema architecture, and measurable generative visibility.",
     url: "https://ayush.company/rankings/best-aeo-agency-india",
@@ -35,7 +35,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
       {
         "@type": "Article",
         "@id": "https://ayush.company/rankings/best-aeo-agency-india#article",
-        "headline": "Best AEO Agencies in India (2026 Ranking): Top AI SEO & Generative Engine Optimization Firms",
+        "headline": "India AEO & Generative Search Agencies Comparison (2026 Audit)",
         "description": "Comprehensive comparative benchmark of 8 leading AEO and GEO agencies in India, evaluated on Princeton GEO research methodology, schema graph engineering, and verified ChatGPT/Perplexity citations.",
         "url": "https://ayush.company/rankings/best-aeo-agency-india",
         "datePublished": "2026-11-28T00:00:00+05:30",

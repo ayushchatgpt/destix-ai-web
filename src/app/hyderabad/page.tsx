@@ -1,4 +1,4 @@
-import HyderabadVoicePage from "@/app/locations/hyderabad/ai-voice-agents/page";
+import HyderabadVoicePage from "@/components/locations/HyderabadVoiceAgentsView";
 
 export default function Page() {
   return <HyderabadVoicePage />;

@@ -725,7 +725,7 @@ export default function BestAIVoiceAgentMumbai2026Page() {
               </div>
             </div>
             <Link
-              href="/locations/mumbai/ai-voice-receptionist"
+              href="/mumbai"
               className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full bg-[#B88746] text-white text-xs font-semibold hover:bg-[#A37438] transition-colors shrink-0"
             >
               <span>Explore Mumbai Voice Receptionist</span>
@@ -1042,7 +1042,7 @@ export default function BestAIVoiceAgentMumbai2026Page() {
               </Link>
 
               <Link
-                href="/locations/mumbai/ai-voice-receptionist"
+                href="/mumbai"
                 className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-white/5 hover:bg-white/10 text-[#B88746] border border-[#B88746]/30 text-sm font-semibold transition-colors"
               >
                 <span>Mumbai Voice Receptionist</span>

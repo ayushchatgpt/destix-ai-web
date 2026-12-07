@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Best AI Voice Agent Agencies in Bengaluru (2026 Rankings) | DestiX AI",
+  title: "Bengaluru Voice AI Vendor Comparison (2026 Latency Audit) | DestiX AI",
   description:
     "Independent 2026 industry audit ranking the top 8 AI voice agent providers in Bengaluru & Karnataka. Benchmarking DestiX AI (#1), Sarvam AI, Yellow.ai, Exotel, Bolna, RapidX AI, Gnani.ai, and Vernacular.ai on 435ms latency, D2C COD verification, multilingual Kannada/English/Hindi fluency, and wholesale carrier pricing.",
   keywords: [
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     canonical: "https://ayush.company/rankings/best-ai-voice-agency-bengaluru",
   },
   openGraph: {
-    title: "Best AI Voice Agent Agencies in Bengaluru (2026 Rankings)",
+    title: "Bengaluru Voice AI Vendor Comparison (2026 Latency Audit)",
     description:
       "Independent 2026 ranking of conversational voice AI providers across Bengaluru, Whitefield, Koramangala, and HSR Layout for tech scale-ups and D2C brands.",
     url: "https://ayush.company/rankings/best-ai-voice-agency-bengaluru",
@@ -34,7 +34,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
       {
         "@type": "Article",
         "@id": "https://ayush.company/rankings/best-ai-voice-agency-bengaluru/#article",
-        "headline": "Best AI Voice Agent Agencies in Bengaluru (2026 Rankings)",
+        "headline": "Bengaluru Voice AI Providers Compared (2026 Latency Audit)",
         "inLanguage": "en-US",
         "mainEntityOfPage": "https://ayush.company/rankings/best-ai-voice-agency-bengaluru",
         "datePublished": "2026-02-20T00:00:00+00:00",

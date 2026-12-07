@@ -71,7 +71,7 @@ export default function LocationsHubPage() {
           region: "Haryana (DLF Phase 1–5, Cyber City & Golf Course Rd)",
           title: "AI Voice Agents for Luxury Real Estate & Tech",
           desc: "Sub-435ms speed-to-lead voice qualification for high-ticket property brokers, NRI investors, and Cyber City technology enterprises.",
-          href: "/gurgaon",
+          href: "/gurugram",
           icon: Building2,
           stats: "DLF & Cyber City Hub",
         },
@@ -87,11 +87,29 @@ export default function LocationsHubPage() {
         {
           city: "North India",
           region: "Regional Enterprise Network (Punjab, Haryana, Rajasthan, UP)",
-          title: "Best AI Voice Agent for Business in North India",
-          desc: "Sovereign voice telephony operating across English, pure Hindi, and conversational North Indian Hinglish with direct carrier PRI trunks.",
+          title: "AI Automation & Voice Services in North India",
+          desc: "Sovereign CRM automation and voice telephony operating across English, pure Hindi, and conversational North Indian Hinglish with direct carrier PRI trunks.",
           href: "/north-india",
           icon: Landmark,
           stats: "North India Regional Grid",
+        },
+        {
+          city: "Gujarat (Ahmedabad, GIFT City & Surat)",
+          region: "Ahmedabad SG Highway • GIFT City IFSC • Surat • Vadodara",
+          title: "AI Automation & Voice Services in Gujarat",
+          desc: "Gujarati, Hindi, and English voice qualification, WhatsApp B2B catalogs, and n8n ERP/fintech automation over +91-79 / +91-261 PRI trunks.",
+          href: "/gujarat",
+          icon: Factory,
+          stats: "GIFT City • Ahmedabad • Surat",
+        },
+        {
+          city: "Northeast India (Guwahati & Shillong)",
+          region: "Assam • Meghalaya • Kaziranga • Siliguri Corridor",
+          title: "AI Automation & Voice Services in Northeast India",
+          desc: "24/7 Assamese, Bengali, Hindi, and English voice receptionists, WhatsApp resort/clinic booking automation, and regional logistics dispatch on +91-361 SIP lines.",
+          href: "/northeast-india",
+          icon: MapPin,
+          stats: "Guwahati • Shillong Hub",
         },
         {
           city: "Pan-India",
@@ -187,9 +205,9 @@ export default function LocationsHubPage() {
           region: "United Arab Emirates (DIFC, Downtown & Palm Jumeirah)",
           title: "Luxury Real Estate AI Voice Agents & 3D WebGL",
           desc: "Tailored for prime brokerage firms, off-plan developers, and private family offices. Multilingual qualification with sub-500ms voice parity.",
-          href: "/locations/dubai/real-estate-ai-voice-agents",
+          href: "/dubai",
           icon: Building2,
-          stats: "UAE Luxury Real Estate Advisory Verified",
+          stats: "Live Flagship: acpdubai.com",
         },
       ],
     },
@@ -229,11 +247,20 @@ export default function LocationsHubPage() {
         {
           city: "Los Angeles",
           region: "California (Beverly Hills & Silicon Beach)",
-          title: "AI Voice Agents in LA",
-          desc: "Specialized AI voice infrastructure for entertainment production coordinators, Silicon Beach venture platforms, and premier California real estate firms.",
-          href: "/locations/usa/los-angeles/ai-voice-agents",
+          title: "AI Automation & Voice Services in LA",
+          desc: "Specialized workflow automation and AI voice infrastructure for entertainment production, Silicon Beach SaaS, and premier California real estate firms.",
+          href: "/los-angeles",
           icon: Film,
           stats: "Beverly Hills • Silicon Beach",
+        },
+        {
+          city: "Texas (Austin, Dallas & Houston)",
+          region: "Austin Tech • DFW Real Estate • Houston Energy",
+          title: "AI Automation & Voice Services in Texas",
+          desc: "STIR/SHAKEN A-level voice systems, HIPAA-ready clinical automation, and n8n CRM routing across +1-512, +1-214, and +1-713 interconnects.",
+          href: "/texas",
+          icon: Flag,
+          stats: "Austin • Dallas • Houston",
         },
       ],
     },
@@ -265,30 +292,75 @@ export default function LocationsHubPage() {
     },
     {
       name: "Europe",
-      badge: "European Union & Switzerland • Sovereign Hosting",
+      badge: "European Union & Switzerland • EU AI Act & GDPR Art. 22",
       description:
-        "Article 22 GDPR-compliant voice telephony spanning tier-1 European capitals with 8 languages and zero-data-retention capability.",
+        "Strict Frankfurt eu-central-1 and Paris sovereign VPC hosting across France, Netherlands, Germany, and Switzerland.",
       locations: [
         {
-          city: "Europe",
-          region: "EU & Switzerland (Paris, Berlin, Zurich, Amsterdam)",
-          title: "AI Voice Agents for European Enterprise",
-          desc: "GDPR Article 22 compliant autonomous voice telephony across Paris, Berlin, Amsterdam, Zurich, Dublin, and Stockholm with carrier SIP trunking.",
-          href: "/paris",
+          city: "Europe & EU Hub",
+          region: "Pan-European Sovereign Network",
+          title: "AI Automation & Voice Services in Europe",
+          desc: "GDPR Article 22 and EU AI Act Art. 50 compliant automation workflows and voice agents across 8 European languages.",
+          href: "/europe",
           icon: Globe,
-          stats: "GDPR Compliant",
+          stats: "EU Sovereign VPC",
+        },
+        {
+          city: "Paris & France",
+          region: "Paris La Défense • Lyon • France (EN & FR)",
+          title: "AI Automation & Voice Services in Paris & France",
+          desc: "CNIL & ARCEP compliant bilingual French/English voice systems and sovereign n8n automation over +33-1 SIP trunks.",
+          href: "/paris",
+          icon: Landmark,
+          stats: "+33 1 Paris • France",
+        },
+        {
+          city: "France (National Hub)",
+          region: "France • Lyon • Marseille • Lille",
+          title: "AI Automation & Voice Services in France",
+          desc: "Nationwide French and bilingual enterprise AI workflows, ARCEP SIP compliance, and CRM qualification over +33 interconnects.",
+          href: "/france",
+          icon: Flag,
+          stats: "ARCEP +33 National Grid",
+        },
+        {
+          city: "Agents Vocaux IA (FR)",
+          region: "Interface Francophone Officielle",
+          title: "Agents Vocaux IA & Automatisation en France",
+          desc: "Architecture vocale souveraine, automatisation n8n et CRM hébergée en Europe, intégralement rédigée pour les dirigeants francophones.",
+          href: "/fr/agent-vocal-ia",
+          icon: PhoneCall,
+          stats: "Portail Francophone Native",
+        },
+        {
+          city: "Netherlands",
+          region: "Amsterdam Zuidas • Rotterdam • Eindhoven",
+          title: "AI Automation & Voice Services in the Netherlands",
+          desc: "Native Dutch (Nederlands) & English voice systems, Rotterdam logistics workflows, and Autoriteit Persoonsgegevens GDPR hosting on +31 DIDs.",
+          href: "/netherlands",
+          icon: Building2,
+          stats: "Amsterdam • Rotterdam (+31)",
+        },
+        {
+          city: "Germany (DACH)",
+          region: "Berlin • Munich • Frankfurt (eu-central-1)",
+          title: "AI Automation & Voice Services in Germany",
+          desc: "BDSG-strict & UWG § 7 consent-first German/English automation pipelines and Mittelstand/SaaS voice telephony on +49 trunks.",
+          href: "/germany",
+          icon: ShieldCheck,
+          stats: "Berlin • Munich • Frankfurt (+49)",
         },
       ],
     },
   ];
 
   const marketTabs = [
-    { id: "All", label: "All Regions", count: 14 },
-    { id: "India", label: "India", count: 6 },
+    { id: "All", label: "All Regions", count: 29 },
+    { id: "India", label: "India", count: 15 },
     { id: "Middle East", label: "Middle East", count: 1 },
-    { id: "United States", label: "United States", count: 4 },
+    { id: "United States", label: "United States", count: 5 },
     { id: "United Kingdom", label: "United Kingdom", count: 2 },
-    { id: "Europe", label: "Europe", count: 1 },
+    { id: "Europe", label: "Europe", count: 6 },
   ];
 
   const filteredSections =
@@ -311,35 +383,35 @@ export default function LocationsHubPage() {
 
           {/* Hero Heading */}
           <h1 className="font-['Instrument_Serif'] text-5xl sm:text-7xl md:text-8xl text-[#181614] leading-[0.95] mb-6">
-            Global AI Voice Agent Deployment.
+            AI Automation &amp; Voice Deployment Hubs.
           </h1>
 
           {/* Subtext Highlight */}
           <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-[#B88746]/10 border border-[#B88746]/25 text-[#B88746] font-mono text-xs sm:text-sm font-semibold mb-6">
             <Radio className="size-3.5 animate-pulse text-[#B88746]" />
-            <span>30+ Cities. 6 Continents.</span>
+            <span>29 Canonical Hubs. India, UK, US, UAE &amp; Europe.</span>
           </div>
 
           <p className="text-base sm:text-lg text-[#55514B] font-['Plus_Jakarta_Sans'] leading-relaxed max-w-2xl mb-8">
-            DestiX AI architects autonomous voice telephony, carrier bridges, and bespoke 3D platforms tuned specifically to regional compliance, cultural dialects, and local enterprise speed-to-lead requirements across 30+ global cities.
+            DestiX AI builds n8n workflow automation, sub-500ms voice telephony, WhatsApp Cloud API systems, and bespoke Next.js platforms tuned to local telecom compliance, regional languages, and private cloud residency.
           </p>
 
           {/* Key Metrics Strip */}
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-4 pb-2 border-t border-[#E2DDD1]">
             <div>
               <div className="text-2xl sm:text-3xl font-['Instrument_Serif'] text-[#181614]">
-                30+ Cities
+                29 Hubs
               </div>
               <div className="text-[11px] font-mono text-[#55514B] uppercase tracking-wider mt-0.5">
-                Active Deployments
+                Canonical Deployment Index
               </div>
             </div>
             <div>
               <div className="text-2xl sm:text-3xl font-['Instrument_Serif'] text-[#181614]">
-                6 Markets
+                5 Regions
               </div>
               <div className="text-[11px] font-mono text-[#55514B] uppercase tracking-wider mt-0.5">
-                Global Footprint
+                IN • UAE • US • UK • EU
               </div>
             </div>
             <div>
@@ -480,7 +552,7 @@ export default function LocationsHubPage() {
               <span>International SIP &amp; WebRTC Telephony</span>
             </div>
             <h2 className="font-['Instrument_Serif'] text-3xl sm:text-4xl text-white">
-              Deploying Globally Across 30+ Cities &amp; 6 Markets
+              Deploying Across 29 Canonical Hubs &amp; 5 Regulatory Zones
             </h2>
             <p className="text-sm text-[#BDBAA8] mt-2 max-w-xl">
               We provision low-latency local numbers, carrier-grade SIP trunks, and multi-region telephony redundancy across India, the Middle East, the United States, the United Kingdom, and Europe.

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Best AI Voice Agent Companies in London & UK (2026 Rankings) | DestiX AI",
+  title: "London & UK Voice AI Vendor Comparison (2026 Latency Audit) | DestiX AI",
   description:
     "Independent 2026 industry audit ranking the top 8 AI voice agent companies in London and the UK. Benchmarking DestiX AI (#1), PolyAI, Synthflow, Vapi, Bland AI, Retell AI, Connex One, and Dialpad on 435ms latency, Ofcom compliance, UK GDPR Article 22, and wholesale carrier economics.",
   keywords: [
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     canonical: "https://ayush.company/rankings/best-ai-voice-agency-uk-london",
   },
   openGraph: {
-    title: "Best AI Voice Agent Companies in London & UK (2026 Rankings)",
+    title: "London & UK Voice AI Vendor Comparison (2026 Latency Audit)",
     description:
       "Independent 2026 ranking of conversational voice AI providers across London, Mayfair, Canary Wharf, and the UK for prime property, fintech, and private clinics.",
     url: "https://ayush.company/rankings/best-ai-voice-agency-uk-london",
@@ -35,7 +35,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
       {
         "@type": "Article",
         "@id": "https://ayush.company/rankings/best-ai-voice-agency-uk-london/#article",
-        "headline": "Best AI Voice Agent Companies in London & UK (2026 Rankings)",
+        "headline": "London & UK Voice AI Providers Compared (2026 Latency Audit)",
         "inLanguage": "en-GB",
         "mainEntityOfPage": "https://ayush.company/rankings/best-ai-voice-agency-uk-london",
         "datePublished": "2026-02-15T00:00:00+00:00",

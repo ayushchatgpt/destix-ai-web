@@ -104,7 +104,7 @@ Triggering automated n8n speed-to-lead sequence.
     // Return instant success status with simulated carrier response & fallback audio stream
     return NextResponse.json({
       success: true,
-      message: `Initiating carrier SIP interconnect to ${cleanPhone}. Your phone should ring within 30 to 45 seconds.`,
+      message: `Priority live demo request queued for ${cleanPhone}. Ayush Meena's telephony desk has been alerted—or talk directly to the live AI now at /studio.`,
       circuit: {
         latency: "435ms P50",
         vad: "Silero v4 (120ms)",

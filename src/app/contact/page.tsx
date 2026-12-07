@@ -16,6 +16,7 @@ import {
   Calendar,
   Sparkles,
   Phone,
+  MessageSquare,
 } from "lucide-react";
 import confetti from "canvas-confetti";
 
@@ -25,6 +26,7 @@ export default function ContactPage() {
   const [formData, setFormData] = useState({
     name: "",
     email: "",
+    phone: "",
     company: "",
     service: "Autonomous AI Voice Telephony",
     volume: "500 - 2,500 leads/mo",
@@ -32,10 +34,12 @@ export default function ContactPage() {
   });
 
   const [isSubmitting, setIsSubmitting] = useState(false);
+  const [submitError, setSubmitError] = useState("");
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setIsSubmitting(true);
+    setSubmitError("");
 
     try {
       const p1 = fetch("https://api.web3forms.com/submit", {
@@ -43,16 +47,17 @@ export default function ContactPage() {
         headers: { "Content-Type": "application/json", Accept: "application/json" },
         body: JSON.stringify({
           access_key: "309b2462-e5a9-417a-b2e0-6f7402aab022",
-          subject: `🚨 [CONTACT DOSSIER] ${formData.name} (${formData.company})`,
+          subject: `🚨 [CONTACT DOSSIER] ${formData.name}${formData.company ? ` (${formData.company})` : ""}`,
           from_name: "DestiX AI Contact Form",
           name: formData.name,
           email: formData.email,
-          company: formData.company,
+          phone: formData.phone || "Not provided",
+          company: formData.company || "Not provided",
           service: formData.service,
           volume: formData.volume,
           message: formData.message,
         }),
-      }).catch((e) => console.warn("Contact Web3Forms warning:", e));
+      });
 
       const p2 = fetch("/api/diagnostic-booking", {
         method: "POST",
@@ -60,8 +65,8 @@ export default function ContactPage() {
         body: JSON.stringify({
           name: formData.name,
           email: formData.email,
-          company: formData.company,
-          phone: "Via Contact Form",
+          company: formData.company || "Direct Prospect",
+          phone: formData.phone || "Via Contact Form",
           selectedService: formData.service,
           selectedWindow: formData.volume,
           notes: formData.message,
@@ -71,13 +76,20 @@ export default function ContactPage() {
             userAgent: typeof navigator !== "undefined" ? navigator.userAgent : "Unknown",
           },
         }),
-      }).catch((e) => console.warn("Contact API warning:", e));
+      });
 
-      await Promise.allSettled([p1, p2]);
-    } catch (err) {
-      console.error("Contact intake dispatch error:", err);
-    } finally {
-      setIsSubmitting(false);
+      const results = await Promise.allSettled([p1, p2]);
+      const anyOk = results.some(
+        (res) => res.status === "fulfilled" && res.value.ok
+      );
+
+      if (!anyOk) {
+        setSubmitError(
+          "Could not dispatch intake right now. Please retry or message Ayush directly on WhatsApp (+91 83196 99748)."
+        );
+        return;
+      }
+
       setSubmitted(true);
       confetti({
         particleCount: 75,
@@ -85,6 +97,13 @@ export default function ContactPage() {
         origin: { y: 0.6 },
         colors: ["#B88746", "#C5A059", "#181614", "#F6F4EE"],
       });
+    } catch (err) {
+      console.error("Contact intake dispatch error:", err);
+      setSubmitError(
+        "Network error while submitting intake. Please retry or message Ayush on WhatsApp (+91 83196 99748)."
+      );
+    } finally {
+      setIsSubmitting(false);
     }
   };
 
@@ -110,22 +129,32 @@ export default function ContactPage() {
               Schedule an unhurried 30-minute diagnostic session with Principal Ayush Meena or dispatch an operational intake dossier below. We audit your lead leakage against our strict 5x hurdle rate mandate.
             </p>
 
-            <div className="flex flex-wrap items-center gap-4">
+            <div className="flex flex-wrap items-center gap-3.5">
+              <a
+                href="https://wa.me/918319699748?text=Hi%20Ayush%2C%20I%20want%20to%20build%20or%20test%20an%20AI%20voice%20agent%20for%20my%20business."
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2.5 px-7 py-4 rounded-full bg-[#25D366] hover:bg-[#20BA5C] text-white font-semibold text-sm transition-all duration-300 shadow-sm"
+              >
+                <MessageSquare className="w-4 h-4" />
+                <span>WhatsApp Ayush Now</span>
+              </a>
+
               <button
                 onClick={() => setIsBookingOpen(true)}
-                className="group inline-flex items-center gap-2.5 px-7 py-4 rounded-full bg-[#B88746] hover:bg-[#A37336] text-[#F6F4EE] font-semibold text-sm transition-all duration-300 shadow-sm"
+                className="group inline-flex items-center gap-2.5 px-7 py-4 rounded-full bg-[#B88746] hover:bg-[#A37336] text-[#F6F4EE] font-semibold text-sm transition-all duration-300 shadow-sm cursor-pointer"
               >
                 <span>Direct Calendar Booking</span>
                 <Calendar className="w-4 h-4 text-[#F6F4EE]" />
               </button>
 
-              <a
-                href="mailto:ayush@ayush.company"
+              <Link
+                href="/studio"
                 className="inline-flex items-center gap-2 px-7 py-4 rounded-full border border-[#E2DDD1] bg-[#FFFFFF] hover:bg-[#EDE8DC] text-[#181614] font-semibold text-sm transition-all"
               >
-                <Mail className="w-4 h-4 text-[#B88746]" />
-                <span>ayush@ayush.company</span>
-              </a>
+                <Sparkles className="w-4 h-4 text-[#B88746]" />
+                <span>Talk to Live AI First</span>
+              </Link>
             </div>
           </div>
         </div>
@@ -149,7 +178,7 @@ export default function ContactPage() {
                 </p>
                 <div className="space-y-3 max-w-sm mx-auto mb-6">
                   <a
-                    href={`mailto:ayush@ayush.company?subject=${encodeURIComponent(`[Operational Dossier] ${formData.name} - ${formData.company}`)}&body=${encodeURIComponent(`Hi Ayush,\n\nI submitted an inquiry via ayush.company:\n\nName: ${formData.name}\nEmail: ${formData.email}\nCompany: ${formData.company}\nService: ${formData.service}\nVolume: ${formData.volume}\nNotes: ${formData.message}`)}`}
+                    href={`mailto:ayushmeenadestixai@gmail.com?subject=${encodeURIComponent(`[Operational Dossier] ${formData.name} - ${formData.company}`)}&body=${encodeURIComponent(`Hi Ayush,\n\nI submitted an inquiry via ayush.company:\n\nName: ${formData.name}\nEmail: ${formData.email}\nCompany: ${formData.company}\nService: ${formData.service}\nVolume: ${formData.volume}\nNotes: ${formData.message}`)}`}
                     className="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-[#181614] hover:bg-[#B88746] text-white text-xs font-mono font-semibold transition-colors shadow-xs"
                   >
                     <Mail className="size-3.5" />
@@ -157,7 +186,7 @@ export default function ContactPage() {
                   </a>
 
                   <a
-                    href={`https://wa.me/?text=${encodeURIComponent(`Hi Ayush, I just submitted an inquiry on ayush.company:\n\n• Name: ${formData.name}\n• Company: ${formData.company}\n• Service: ${formData.service}\n• Message: ${formData.message}`)}`}
+                    href={`https://wa.me/918319699748?text=${encodeURIComponent(`Hi Ayush, I just submitted an inquiry on ayush.company:\n\n• Name: ${formData.name}\n• Company: ${formData.company}\n• Service: ${formData.service}\n• Message: ${formData.message}`)}`}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-[#25D366] hover:bg-[#20BA5C] text-white text-xs font-mono font-semibold transition-colors shadow-xs"
@@ -228,10 +257,21 @@ export default function ContactPage() {
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
                     <label className="block text-xs font-['JetBrains_Mono'] uppercase tracking-wider text-[#55514B] mb-2 font-semibold">
-                      Company Name / URL *
+                      Phone / WhatsApp (For &lt;45s Callback)
                     </label>
                     <input
-                      required
+                      type="tel"
+                      placeholder="+91 98765 43210 / +44 / +1"
+                      value={formData.phone}
+                      onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
+                      className="w-full rounded-xl border border-[#E2DDD1] bg-[#FDFCFB] px-4 py-3 text-sm text-[#181614] placeholder-[#888277] focus:border-[#B88746] focus:bg-[#FFFFFF] focus:outline-none transition-colors"
+                    />
+                  </div>
+                  <div>
+                    <label className="block text-xs font-['JetBrains_Mono'] uppercase tracking-wider text-[#55514B] mb-2 font-semibold">
+                      Company Name / URL (Optional)
+                    </label>
+                    <input
                       type="text"
                       placeholder="e.g. Sovereign Living (sovereign.com)"
                       value={formData.company}
@@ -239,21 +279,22 @@ export default function ContactPage() {
                       className="w-full rounded-xl border border-[#E2DDD1] bg-[#FDFCFB] px-4 py-3 text-sm text-[#181614] placeholder-[#888277] focus:border-[#B88746] focus:bg-[#FFFFFF] focus:outline-none transition-colors"
                     />
                   </div>
-                  <div>
-                    <label className="block text-xs font-['JetBrains_Mono'] uppercase tracking-wider text-[#55514B] mb-2 font-semibold">
-                      Monthly Lead / Call Volume
-                    </label>
-                    <select
-                      value={formData.volume}
-                      onChange={(e) => setFormData({ ...formData, volume: e.target.value })}
-                      className="w-full rounded-xl border border-[#E2DDD1] bg-[#FDFCFB] px-4 py-3 text-sm text-[#181614] focus:border-[#B88746] focus:bg-[#FFFFFF] focus:outline-none transition-colors"
-                    >
-                      <option>&lt; 500 inquiries / month</option>
-                      <option>500 - 2,500 inquiries / month</option>
-                      <option>2,500 - 10,000 inquiries / month</option>
-                      <option>10,000+ inquiries / month (Enterprise)</option>
-                    </select>
-                  </div>
+                </div>
+
+                <div>
+                  <label className="block text-xs font-['JetBrains_Mono'] uppercase tracking-wider text-[#55514B] mb-2 font-semibold">
+                    Monthly Lead / Call Volume
+                  </label>
+                  <select
+                    value={formData.volume}
+                    onChange={(e) => setFormData({ ...formData, volume: e.target.value })}
+                    className="w-full rounded-xl border border-[#E2DDD1] bg-[#FDFCFB] px-4 py-3 text-sm text-[#181614] focus:border-[#B88746] focus:bg-[#FFFFFF] focus:outline-none transition-colors"
+                  >
+                    <option>&lt; 500 inquiries / month</option>
+                    <option>500 - 2,500 inquiries / month</option>
+                    <option>2,500 - 10,000 inquiries / month</option>
+                    <option>10,000+ inquiries / month (Enterprise)</option>
+                  </select>
                 </div>
 
                 <div>
@@ -285,11 +326,26 @@ export default function ContactPage() {
                   />
                 </div>
 
+                {submitError && (
+                  <div className="p-3.5 rounded-xl bg-rose-50 border border-rose-200 text-xs text-rose-700 font-['JetBrains_Mono'] space-y-2">
+                    <div>{submitError}</div>
+                    <a
+                      href={`https://wa.me/918319699748?text=${encodeURIComponent(`Hi Ayush, I would like to discuss an inquiry (${formData.name} - ${formData.company}): ${formData.message}`)}`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-block underline font-semibold text-[#181614]"
+                    >
+                      Ping Ayush directly on WhatsApp (+91 83196 99748) &rarr;
+                    </a>
+                  </div>
+                )}
+
                 <button
                   type="submit"
-                  className="group w-full py-4 rounded-xl bg-[#181614] hover:bg-[#B88746] text-[#F6F4EE] font-semibold text-sm transition-all duration-300 shadow-sm flex items-center justify-center gap-2"
+                  disabled={isSubmitting}
+                  className="group w-full py-4 rounded-xl bg-[#181614] hover:bg-[#B88746] text-[#F6F4EE] font-semibold text-sm transition-all duration-300 shadow-sm flex items-center justify-center gap-2 disabled:opacity-50"
                 >
-                  <span>Submit Intake for Principal Review</span>
+                  <span>{isSubmitting ? "Dispatching Intake..." : "Submit Intake for Principal Review"}</span>
                   <ArrowUpRight className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
                 </button>
 
@@ -303,6 +359,37 @@ export default function ContactPage() {
 
           {/* Right Column: Direct Channels & Guarantee */}
           <div className="space-y-6">
+            {/* Instant WhatsApp & Phone Desk */}
+            <div className="p-6 rounded-2xl bg-[#131210] text-[#F6F4EE] border border-[#2A2825] shadow-md">
+              <div className="text-[10px] font-['JetBrains_Mono'] uppercase tracking-wider text-[#B88746] font-semibold mb-2">
+                INSTANT 1-TAP FOUNDER ACCESS
+              </div>
+              <div className="font-['Instrument_Serif'] text-2xl text-[#F6F4EE] mb-2">
+                Skip the form. Message or call Ayush directly.
+              </div>
+              <p className="text-xs font-['Plus_Jakarta_Sans'] text-[#C5BDB1] mb-4">
+                Want a custom AI voice agent sample for your script today? Ping on WhatsApp or call directly.
+              </p>
+              <div className="space-y-2.5">
+                <a
+                  href="https://wa.me/918319699748?text=Hi%20Ayush%2C%20I%20am%20on%20ayush.company%20and%20want%20to%20discuss%20an%20AI%20voice%20agent%20for%20my%20business."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-full py-3 px-4 rounded-xl bg-[#25D366] hover:bg-[#20BA5C] text-white text-xs font-['JetBrains_Mono'] font-bold flex items-center justify-center gap-2 transition-colors"
+                >
+                  <MessageSquare className="w-4 h-4" />
+                  <span>WhatsApp Now (+91 83196 99748)</span>
+                </a>
+                <a
+                  href="tel:+918319699748"
+                  className="w-full py-2.5 px-4 rounded-xl bg-[#23201C] hover:bg-[#2D2824] border border-[#3A332E] text-[#F6F4EE] text-xs font-['JetBrains_Mono'] font-semibold flex items-center justify-center gap-2 transition-colors"
+                >
+                  <Phone className="w-3.5 h-3.5 text-[#B88746]" />
+                  <span>Call Direct: +91 83196 99748</span>
+                </a>
+              </div>
+            </div>
+
             {/* Direct Email */}
             <div className="p-6 rounded-2xl bg-[#FFFFFF] border border-[#E2DDD1] shadow-sm">
               <div className="flex items-start gap-4">
@@ -314,10 +401,10 @@ export default function ContactPage() {
                     DIRECT FOUNDER DESK
                   </div>
                   <a
-                    href="mailto:ayush@ayush.company"
+                    href="mailto:ayushmeenadestixai@gmail.com"
                     className="block font-['Plus_Jakarta_Sans'] font-semibold text-sm text-[#181614] hover:text-[#B88746] mt-1"
                   >
-                    ayush@ayush.company
+                    ayushmeenadestixai@gmail.com
                   </a>
                   <p className="text-xs font-['Plus_Jakarta_Sans'] text-[#55514B] mt-1">
                     Direct inbox of Principal Ayush Meena.

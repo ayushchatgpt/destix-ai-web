@@ -211,7 +211,7 @@ export default function BestAIVoiceAgentNewDelhiPage() {
           </div>
 
           <h1 className="font-['Instrument_Serif'] text-4xl sm:text-6xl font-medium tracking-tight leading-[1.08] text-[#131210] max-w-5xl mb-6">
-            Best AI Voice Agents in New Delhi:{" "}
+            New Delhi Voice AI Providers:{" "}
             <span className="italic font-normal text-[#7A756D]">
               2026 Comparison & Architectural Scorecard
             </span>

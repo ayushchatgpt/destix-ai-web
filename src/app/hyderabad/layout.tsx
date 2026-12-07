@@ -1,9 +1,9 @@
 ﻿import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Best AI Voice Agents in Hyderabad & Telangana | DestiX AI (435ms P50)",
+  title: "AI Automation & Voice Services in Hyderabad & Telangana | DestiX AI",
   description:
-    "Deploy the #1 enterprise autonomous AI voice agents in Hyderabad and Cyberabad with DestiX AI. Purpose-built for HITEC City & Gachibowli SaaS firms, Genome Valley pharma dispatch, and Jubilee Hills luxury real estate. Audited 435ms P50 latency, native Telugu/Hindi/English trilingual support, local +91 040 DIDs, and 100% compliant TRAI DLT 140/160 routing on Tata & Airtel PRI lines.",
+    "Deploy enterprise autonomous AI voice agents in Hyderabad and Cyberabad with DestiX AI. Purpose-built for HITEC City & Gachibowli SaaS firms, Genome Valley pharma dispatch, and Jubilee Hills luxury real estate. Audited 435ms P50 latency, native Telugu/Hindi/English trilingual support, local +91 040 DIDs, and 100% compliant TRAI DLT 140/160 routing on Tata & Airtel PRI lines.",
   alternates: {
     canonical: "https://ayush.company/hyderabad",
   },
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   },
   keywords: [
     "ai voice agent hyderabad",
-    "best ai voice agent in hyderabad",
+    "AI Automation & Voice Services in hyderabad",
     "ai voice agent hitec city",
     "ai voice agent gachibowli",
     "telugu ai voice agent",
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     "enterprise voice ai telangana",
   ],
   openGraph: {
-    title: "Best AI Voice Agents in Hyderabad & Telangana | DestiX AI",
+    title: "AI Automation & Voice Services in Hyderabad & Telangana | DestiX AI",
     description:
       "Enterprise autonomous AI voice telephony for HITEC City SaaS campuses, Genome Valley healthcare, and Jubilee Hills real estate. Audited 435ms P50 latency and trilingual Telugu/Hindi/English support.",
     url: "https://ayush.company/hyderabad",
@@ -59,7 +59,7 @@ export default function Layout({
                   "@id": "https://ayush.company/#organization",
                   "name": "DestiX AI",
                   "url": "https://ayush.company",
-                  "email": "ayush@ayush.company",
+                  "email": "ayushmeenadestixai@gmail.com",
                   "telephone": "+918319699748",
                   "address": {
                     "@type": "PostalAddress",
@@ -75,7 +75,7 @@ export default function Layout({
                     "jobTitle": "Principal AI Systems Architect",
                     "url": "https://ayush.company/about",
                     "sameAs": [
-                      "https://www.linkedin.com/in/ayush-meena-destixai",
+                      "https://www.linkedin.com/in/ayush-meena-065a89380/",
                       "https://github.com/ayushchatgpt"
                     ]
                   }

@@ -17,6 +17,33 @@
     }
   ],
   "paths": {
+    "/api/services": {
+      "get": {
+        "summary": "Retrieve core AI automation, sub-500ms voice, WhatsApp, web & AEO service lines plus 29 regional hubs",
+        "operationId": "getServices",
+        "responses": {
+          "200": { "description": "JSON registry of services and canonical hubs" }
+        }
+      }
+    },
+    "/api/pricing": {
+      "get": {
+        "summary": "Retrieve published turnkey sprint packages and wholesale per-minute carrier pass-through rates",
+        "operationId": "getPricing",
+        "responses": {
+          "200": { "description": "Published packages and carrier rates by currency" }
+        }
+      }
+    },
+    "/api/faq": {
+      "get": {
+        "summary": "Retrieve canonical engineering FAQs and scope criteria",
+        "operationId": "getFaq",
+        "responses": {
+          "200": { "description": "Canonical agency FAQ pairs" }
+        }
+      }
+    },
     "/api/diagnostic-booking": {
       "post": {
         "summary": "Schedule a 30-minute founder-led technical diagnostic session with Ayush Meena",

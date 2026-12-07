@@ -2,6 +2,8 @@ import { NextResponse } from "next/server";
 import { getLanguageDirective, getStudioAgent } from "@/lib/voiceStudioAgents";
 import { VoiceLanguage } from "@/types/dograh";
 
+export const runtime = "edge";
+
 interface TurnMessage {
   role: "user" | "assistant";
   content: string;
@@ -43,9 +45,10 @@ async function generateReplyText(
             ...history.slice(-6),
             { role: "user", content: userMessage },
           ],
-          max_tokens: 110,
+          max_tokens: 90,
           temperature: 0.6,
         }),
+        signal: AbortSignal.timeout(4500),
       });
       if (res.ok) {
         const data = await res.json();
@@ -78,8 +81,9 @@ async function generateReplyText(
           },
           body: JSON.stringify({
             contents: [{ parts: [{ text: promptText }] }],
-            generationConfig: { maxOutputTokens: 110, temperature: 0.6 },
+            generationConfig: { maxOutputTokens: 90, temperature: 0.6 },
           }),
+          signal: AbortSignal.timeout(4500),
         }
       );
       if (res.ok) {
@@ -124,6 +128,7 @@ async function synthesizeVoice(
           speaker,
           output_audio_codec: "mp3",
         }),
+        signal: AbortSignal.timeout(4500),
       });
       if (res.ok) {
         const data = await res.json();
@@ -163,6 +168,7 @@ async function synthesizeVoice(
               },
             },
           }),
+          signal: AbortSignal.timeout(4500),
         }
       );
       if (res.ok) {

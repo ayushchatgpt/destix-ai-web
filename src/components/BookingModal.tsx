@@ -51,7 +51,7 @@ export function BookingModal({
           window: selectedDate,
           message: `Client ${formData.name} (${formData.company}) booked a 30-minute diagnostic session for ${selectedDate}. Contact: ${formData.phone} / ${formData.email}. Focus: ${selectedService}.`,
         }),
-      }).catch((e) => console.warn("Client Web3Forms warning:", e));
+      });
 
       // 2. Dispatch to internal serverless API route
       const apiPromise = fetch("/api/diagnostic-booking", {
@@ -70,10 +70,20 @@ export function BookingModal({
             userAgent: typeof navigator !== "undefined" ? navigator.userAgent : "Unknown",
           },
         }),
-      }).catch((e) => console.warn("Server API warning:", e));
+      });
 
-      // Await both dispatches
-      await Promise.allSettled([web3Promise, apiPromise]);
+      // Await both dispatches and verify at least one channel succeeded
+      const results = await Promise.allSettled([web3Promise, apiPromise]);
+      const anyOk = results.some(
+        (res) => res.status === "fulfilled" && res.value.ok
+      );
+
+      if (!anyOk) {
+        setErrorMessage(
+          "Unable to reach booking server right now. Please try again or WhatsApp Ayush directly (+91 83196 99748)."
+        );
+        return;
+      }
 
       setIsBooked(true);
       confetti({
@@ -84,8 +94,9 @@ export function BookingModal({
       });
     } catch (err) {
       console.error("Booking dispatch error:", err);
-      // Even if network blips, allow user to view confirmation and use WhatsApp / Mailto fallback
-      setIsBooked(true);
+      setErrorMessage(
+        "Unable to submit booking due to a network error. Please try again or WhatsApp Ayush directly (+91 83196 99748)."
+      );
     } finally {
       setIsSubmitting(false);
     }
@@ -99,11 +110,11 @@ export function BookingModal({
   ];
 
   const timeSlots = [
-    "Tomorrow, 11:30 AM IST",
-    "Tomorrow, 2:00 PM IST",
-    "Tomorrow, 4:00 PM IST",
-    "Day after, 6:30 PM IST (US Morning)",
-    "Day after, 9:00 PM IST (US Afternoon)",
+    "Tomorrow, 11:30 AM IST (10 AM Dubai)",
+    "Tomorrow, 2:00 PM IST (9:30 AM UK)",
+    "Tomorrow, 4:00 PM IST (11:30 AM UK)",
+    "Tomorrow, 6:30 PM IST (US Morning EST)",
+    "Day after, 9:00 PM IST (US Afternoon EST)",
   ];
 
   // Pre-compiled direct WhatsApp ping link
@@ -145,15 +156,35 @@ export function BookingModal({
           <div>
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#EDE8DC] border border-[#E2DDD1] text-[10px] font-['JetBrains_Mono'] tracking-widest text-[#B88746] uppercase mb-4 font-bold">
               <span className="w-1.5 h-1.5 rounded-full bg-[#B88746]" />
-              Direct Diagnostic Session
+              48-Hour Custom Prototype &bull; Zero Lock-In
             </div>
 
             <h3 className="font-['Instrument_Serif'] text-3xl sm:text-4xl text-[#181614] tracking-tight mb-2">
-              Book Your 30-Min Diagnostic Call.
+              Claim Your Custom AI Voice Demo.
             </h3>
-            <p className="text-xs sm:text-sm text-[#55514B] leading-relaxed mb-6 font-normal">
-              You will confer directly with principal &amp; systems architect <strong className="text-[#181614]">Ayush Meena</strong>. We will audit your lead drop-off rate, map your CRM bottlenecks, and confirm 5x Hurdle Rate feasibility before any project begins.
+            <p className="text-xs sm:text-sm text-[#55514B] leading-relaxed mb-4 font-normal">
+              Work directly with Principal Architect <strong className="text-[#181614]">Ayush Meena</strong>. Get a working voice agent prototype tuned to your exact business script &amp; CRM — or message directly below with zero forms.
             </p>
+
+            {/* 1-Tap Instant Direct Bypass */}
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 mb-5 p-3 rounded-2xl bg-[#F6F4EE] border border-[#E2DDD1]">
+              <a
+                href="https://wa.me/918319699748?text=Hi%20Ayush%2C%20I%20want%20to%20get%20a%20custom%20AI%20voice%20agent%20demo%20for%20my%20business."
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center justify-center gap-2 py-2.5 px-3 rounded-xl bg-[#25D366] hover:bg-[#20BA5C] text-white text-xs font-mono font-bold transition-colors shadow-2xs"
+              >
+                <MessageSquare className="size-3.5" />
+                <span>WhatsApp Ayush Directly</span>
+              </a>
+              <a
+                href="tel:+918319699748"
+                className="flex items-center justify-center gap-2 py-2.5 px-3 rounded-xl bg-white hover:bg-[#EDE8DC] border border-[#E2DDD1] text-[#181614] text-xs font-mono font-semibold transition-colors"
+              >
+                <PhoneCall className="size-3.5 text-[#B88746]" />
+                <span>Call +91 83196 99748</span>
+              </a>
+            </div>
 
             <form onSubmit={handleBook} className="space-y-4">
               {/* Target Focus */}
@@ -232,12 +263,11 @@ export function BookingModal({
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <div>
                   <label className="block text-[11px] font-['JetBrains_Mono'] uppercase tracking-wider text-[#888277] mb-1">
-                    Company / Domain
+                    Company / Website (Optional)
                   </label>
                   <input
                     type="text"
-                    required
-                    placeholder="enterprise.com"
+                    placeholder="company.com or brand name"
                     value={formData.company}
                     onChange={(e) => setFormData({ ...formData, company: e.target.value })}
                     className="w-full px-4 py-2.5 rounded-xl bg-[#F6F4EE] border border-[#E2DDD1] text-[#181614] text-xs sm:text-sm placeholder:text-[#888277] focus:border-[#B88746] focus:outline-none"
@@ -260,8 +290,19 @@ export function BookingModal({
               </div>
 
               {errorMessage && (
-                <div className="text-xs text-rose-500 font-mono">
-                  {errorMessage}
+                <div className="p-3 rounded-xl bg-rose-50 border border-rose-200 text-xs text-rose-700 font-mono space-y-2">
+                  <div>{errorMessage}</div>
+                  <a
+                    href={`https://wa.me/918319699748?text=${encodeURIComponent(
+                      `Hi Ayush, I want to book a 30-Min Diagnostic Call:\nName: ${formData.name}\nEmail: ${formData.email}\nPhone: ${formData.phone}\nCompany: ${formData.company}\nFocus: ${selectedService}\nWindow: ${selectedDate}`
+                    )}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 text-[#181614] underline font-semibold"
+                  >
+                    <MessageSquare className="size-3.5 text-[#25D366]" />
+                    <span>Message Ayush on WhatsApp (+91 83196 99748)</span>
+                  </a>
                 </div>
               )}
 
@@ -306,13 +347,13 @@ export function BookingModal({
               <div><span className="text-[#888277]">CONTACT:</span> {formData.email} &bull; {formData.phone}</div>
               <div><span className="text-[#888277]">FOCUS:</span> {selectedService}</div>
               <div><span className="text-[#888277]">WINDOW:</span> {selectedDate}</div>
-              <div><span className="text-[#888277]">PRINCIPAL:</span> Ayush Meena (ayush@ayush.company)</div>
+              <div><span className="text-[#888277]">PRINCIPAL:</span> Ayush Meena (ayushmeenadestixai@gmail.com)</div>
             </div>
 
             {/* Direct Instant Reach Actions */}
             <div className="space-y-3 max-w-md mx-auto mb-6">
               <a
-                href={`mailto:ayush@ayush.company?subject=${mailtoSubject}&body=${mailtoBody}`}
+                href={`mailto:ayushmeenadestixai@gmail.com?subject=${mailtoSubject}&body=${mailtoBody}`}
                 className="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-[#181614] hover:bg-[#B88746] text-white text-xs font-mono font-semibold transition-colors shadow-xs"
               >
                 <Mail className="size-3.5" />
@@ -320,7 +361,7 @@ export function BookingModal({
               </a>
 
               <a
-                href={`https://wa.me/?text=${waMessage}`}
+                href={`https://wa.me/918319699748?text=${waMessage}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-[#25D366] hover:bg-[#20BA5C] text-white text-xs font-mono font-semibold transition-colors shadow-xs"

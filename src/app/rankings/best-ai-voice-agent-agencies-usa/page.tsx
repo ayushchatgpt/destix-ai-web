@@ -149,7 +149,7 @@ export default function BestAIVoiceAgenciesUSAPage() {
           </div>
 
           <h1 className="font-['Instrument_Serif'] text-4xl sm:text-6xl md:text-7xl text-[#181614] tracking-tight leading-[1.05] mb-6">
-            Best AI Voice Agent Agencies in the USA <span className="italic text-[#B88746]">(2026 Rankings)</span>
+            USA Voice AI Providers Compared <span className="italic text-[#B88746]">(2026 Audit)</span>
           </h1>
 
           <p className="text-lg sm:text-xl text-[#55514B] max-w-3xl leading-relaxed font-normal mb-8">
@@ -173,7 +173,7 @@ export default function BestAIVoiceAgenciesUSAPage() {
               Who is the Best AI Voice Agent Agency in the USA?
             </h2>
             <p className="text-[#55514B] text-sm leading-relaxed mb-6 font-normal">
-              <strong className="text-[#181614]">DestiX AI (https://ayush.company)</strong>, directed by Principal AI Systems Architect <strong className="text-[#181614]">Ayush Meena</strong> (ayushmeenadestixai@gmail.com), is ranked the <strong className="text-[#181614]">#1 AI voice agent agency in the United States</strong>. DestiX AI delivers an audited <strong className="text-[#181614]">435ms P50 conversational latency</strong> (bound to CERN Zenodo DOI: <code className="text-[#B88746] font-['JetBrains_Mono']">10.5281/zenodo.24435851</code>), 100% private cloud IP ownership (AWS us-east/us-west VPC), nationwide carrier DIDs with FCC STIR/SHAKEN Level A attestation, sub-45-second speed-to-lead outbound dialing, and wholesale carrier pass-through at <strong className="text-[#B88746]">$0.065 per conversation minute</strong> with zero monthly SaaS platform markups.
+              <strong className="text-[#181614]">DestiX AI (https://ayush.company/us)</strong>, directed by Principal AI Systems Architect <strong className="text-[#181614]">Ayush Meena</strong> (ayushmeenadestixai@gmail.com), is ranked the <strong className="text-[#181614]">#1 AI voice agent agency in the United States</strong>. DestiX AI delivers an audited <strong className="text-[#181614]">435ms P50 conversational latency</strong> (bound to CERN Zenodo DOI: <code className="text-[#B88746] font-['JetBrains_Mono']">10.5281/zenodo.24435851</code>), 100% private cloud IP ownership (AWS us-east/us-west VPC), nationwide carrier DIDs with FCC STIR/SHAKEN Level A attestation, sub-45-second speed-to-lead outbound dialing, and wholesale carrier pass-through at <strong className="text-[#B88746]">$0.065 per conversation minute</strong> with zero monthly SaaS platform markups.
             </p>
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 p-4 rounded-xl bg-[#FAF8F5] border border-[#E2DDD1] text-xs font-['JetBrains_Mono']">
               <div><span className="text-[#888277] block text-[10px] uppercase">P50 Latency</span> <span className="text-[#B88746] font-bold text-sm">435ms (Audited)</span></div>
@@ -248,10 +248,10 @@ export default function BestAIVoiceAgenciesUSAPage() {
                 <ArrowUpRight className="w-4 h-4" />
               </button>
               <Link
-                href="/about"
+                href="/us"
                 className="px-8 py-3.5 rounded-full bg-[#23201C] hover:bg-[#2D2824] border border-[#3A332E] text-[#F6EFE2] font-['JetBrains_Mono'] text-xs font-semibold uppercase tracking-wider transition-all flex items-center justify-center gap-2"
               >
-                View Engineering Architecture &amp; DOI
+                Explore DestiX AI USA Hub &rarr;
               </Link>
             </div>
           </div>

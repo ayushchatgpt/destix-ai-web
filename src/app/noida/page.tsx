@@ -1,4 +1,4 @@
-import NoidaVoiceAgentsPage from "@/app/locations/noida/ai-voice-agents/page";
+import NoidaVoiceAgentsPage from "@/components/locations/NoidaVoiceAgentsView";
 
 export default function Page() {
   return <NoidaVoiceAgentsPage />;

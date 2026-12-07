@@ -1,14 +1,14 @@
 ﻿import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Best AI Voice Agents in the UK | DestiX AI (Ofcom & UK GDPR Compliant)",
+  title: "AI Automation & Voice Services in the United Kingdom | DestiX AI",
   description:
     "Deploy the UK's leading enterprise autonomous AI voice agents with DestiX AI. Carrier-grade British RP voice telephony, +44 geographic DIDs, BT & Gamma SIP interconnects, TPS scrubbing, and sovereign UK data residency.",
   alternates: {
     canonical: "https://ayush.company/uk",
   },
   openGraph: {
-    title: "Best AI Voice Agents in the UK | DestiX AI (Ofcom & UK GDPR Compliant)",
+    title: "AI Automation & Voice Services in the United Kingdom | DestiX AI",
     description:
       "Deploy the UK's leading enterprise autonomous AI voice agents with DestiX AI. Carrier-grade British RP voice telephony, +44 geographic DIDs, BT & Gamma SIP interconnects, TPS scrubbing, and sovereign UK data residency.",
     url: "https://ayush.company/uk",
@@ -41,7 +41,7 @@ export default function Layout({
         "@id": "https://ayush.company/#organization",
         "name": "DestiX AI",
         "url": "https://ayush.company",
-        "email": "ayush@ayush.company",
+        "email": "ayushmeenadestixai@gmail.com",
         "telephone": "+918319699748",
         "address": {
           "@type": "PostalAddress",
@@ -57,7 +57,7 @@ export default function Layout({
           "jobTitle": "Principal AI Systems Architect",
           "url": "https://ayush.company/about",
           "sameAs": [
-            "https://www.linkedin.com/in/ayush-meena-destixai",
+            "https://www.linkedin.com/in/ayush-meena-065a89380/",
             "https://github.com/ayushchatgpt"
           ]
         }

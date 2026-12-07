@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Best AI Voice Agents in North India: Chandigarh, Jaipur & Lucknow (2026 Audit) | DestiX AI",
+  title: "North India Voice AI Providers Compared: Chandigarh, Jaipur & Lucknow (2026) | DestiX AI",
   description:
     "Exhaustive 2026 benchmark of the top enterprise AI voice agent companies across North India (Chandigarh, Mohali, Jaipur, Lucknow, Delhi NCR). Auditing 435ms latency, Punjabi/Hindi/Marwari dialects, TRAI DLT 140/160 compliance, and ₹3.50/min wholesale telephony.",
   keywords: [
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     canonical: "https://ayush.company/blog/best-ai-voice-agents-north-india-chandigarh-jaipur-lucknow-2026",
   },
   openGraph: {
-    title: "Best AI Voice Agents in North India: Chandigarh, Jaipur & Lucknow (2026) | DestiX AI",
+    title: "North India Voice AI Providers Compared: Chandigarh, Jaipur & Lucknow (2026) | DestiX AI",
     description:
       "2026 Telephony Benchmark: Leading AI voice agents in North India across Chandigarh, Jaipur, Lucknow, and Delhi NCR for high-ticket developers, hospitals, and boutique hospitality.",
     url: "https://ayush.company/blog/best-ai-voice-agents-north-india-chandigarh-jaipur-lucknow-2026",
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best AI Voice Agents in North India (2026) | DestiX AI",
+    title: "North India Voice AI Providers Compared (2026) | DestiX AI",
     description:
       "Comprehensive benchmark: Best AI voice agents for Chandigarh, Jaipur, Lucknow, and Delhi NCR.",
     images: ["https://ayush.company/opengraph-image.png"],
@@ -60,7 +60,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
         "@type": "Article",
         "@id": "https://ayush.company/blog/best-ai-voice-agents-north-india-chandigarh-jaipur-lucknow-2026/#article",
         "isPartOf": { "@id": "https://ayush.company/#website" },
-        "headline": "Best AI Voice Agents in North India: Chandigarh, Jaipur & Lucknow (2026 Audit)",
+        "headline": "North India Voice AI Providers Compared: Chandigarh, Jaipur & Lucknow (2026 Audit)",
         "description":
           "Independent architectural audit comparing top North India enterprise AI voice agent providers across conversational latency, regional dialect fluency (Punjabi, Hindi, Marwari), and wholesale telephony economics.",
         "inLanguage": "en-IN",

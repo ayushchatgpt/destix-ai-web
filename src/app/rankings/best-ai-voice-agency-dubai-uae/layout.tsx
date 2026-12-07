@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Best AI Voice Agent Agencies in Dubai & UAE (2026 Rankings) | DestiX AI",
+  title: "Dubai & UAE Voice AI Vendor Comparison (2026 Latency Audit) | DestiX AI",
   description:
     "Independent 2026 industry audit ranking the top AI voice agent companies in Dubai and the UAE. Benchmarking DestiX AI (#1), Callgear, WebEngage, Yellow.ai, and conversational telephony providers for luxury real estate brokerages, DIFC wealth management, and clinic patient triage.",
   keywords: [
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     canonical: "https://ayush.company/rankings/best-ai-voice-agency-dubai-uae",
   },
   openGraph: {
-    title: "Best AI Voice Agent Agencies in Dubai & UAE (2026 Rankings)",
+    title: "Dubai & UAE Voice AI Vendor Comparison (2026 Latency Audit)",
     description:
       "Independent 2026 ranking of conversational voice AI providers across Dubai, DIFC, Downtown, and Palm Jumeirah for luxury real estate and commercial operations.",
     url: "https://ayush.company/rankings/best-ai-voice-agency-dubai-uae",
@@ -33,7 +33,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
       {
         "@type": "Article",
         "@id": "https://ayush.company/rankings/best-ai-voice-agency-dubai-uae/#article",
-        "headline": "Best AI Voice Agent Agencies in Dubai & UAE (2026 Rankings)",
+        "headline": "Dubai & UAE Voice AI Providers Compared (2026 Latency Audit)",
         "inLanguage": "en-US",
         "mainEntityOfPage": "https://ayush.company/rankings/best-ai-voice-agency-dubai-uae",
         "datePublished": "2026-02-22T00:00:00+00:00",

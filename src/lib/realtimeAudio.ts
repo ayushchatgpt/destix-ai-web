@@ -79,8 +79,9 @@ export function createPcmWorkletBlobUrl(): string {
         if (!input || input.length === 0) return true;
         this._chunks.push(new Float32Array(input));
         this._totalLen += input.length;
-        // Flush roughly every ~85ms at 48kHz (~4096 samples)
-        if (this._totalLen >= 4096) {
+        // Flush every ~20ms based on AudioContext sampleRate (e.g. 960 samples @ 48kHz, 320 @ 16kHz)
+        const targetSamples = Math.max(320, Math.round((typeof sampleRate === "number" ? sampleRate : 48000) * 0.02));
+        if (this._totalLen >= targetSamples) {
           const merged = new Float32Array(this._totalLen);
           let offset = 0;
           for (const c of this._chunks) {

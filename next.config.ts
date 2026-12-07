@@ -251,12 +251,12 @@ const nextConfig: NextConfig = {
       },
       {
         source: "/locations/europe/:path*",
-        destination: "/paris",
+        destination: "/europe",
         permanent: true,
       },
       {
         source: "/locations/europe",
-        destination: "/paris",
+        destination: "/europe",
         permanent: true,
       },
       {

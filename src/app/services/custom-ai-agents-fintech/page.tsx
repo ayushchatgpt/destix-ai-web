@@ -89,7 +89,7 @@ export default function CustomAiAgentsFintechPage() {
                 <ArrowUpRight className="w-4 h-4 text-[#B88746]" />
               </button>
               <Link
-                href="/locations/uk/london/ai-voice-agents"
+                href="/london"
                 className="px-8 py-4 border border-[#E2DDD1] bg-[#FAF8F5] text-[#1A1817] rounded-full text-sm font-medium tracking-wide hover:border-[#B88746] transition-colors"
               >
                 Explore London Banking Practice

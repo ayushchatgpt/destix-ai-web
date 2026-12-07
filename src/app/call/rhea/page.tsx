@@ -1,7 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
-import { useDograhVoice } from "@/hooks/useDograhVoice";
+import React, { useEffect, useState } from "react";
+import { useRealtimeVoiceStudio } from "@/hooks/useRealtimeVoiceStudio";
 import {
   Mic,
   MicOff,
@@ -18,20 +18,25 @@ import {
 export default function RheaCallPage() {
   const {
     status,
-    isReady,
     error,
     callDuration,
     startCall,
     endCall,
-    retry,
     isMuted,
     toggleMute,
     audioLevel,
-  } = useDograhVoice("en");
+    isSpeaking,
+    micAvailable,
+    prefetchSessionToken,
+  } = useRealtimeVoiceStudio("south-delhi-luxury", "en");
 
-  const [hasInteracted, setHasInteracted] = useState(false);
+  useEffect(() => {
+    prefetchSessionToken();
+  }, [prefetchSessionToken]);
+
   const [isTapLocked, setIsTapLocked] = useState(false);
 
+  const isReady = true;
   const isConnected = status === "connected";
   const isConnecting = status === "connecting";
   const isEnded = status === "ended";
@@ -42,7 +47,6 @@ export default function RheaCallPage() {
   const handleConnect = async () => {
     if (isTapLocked || isConnecting || isConnected) return;
     setIsTapLocked(true);
-    setHasInteracted(true);
     try {
       await startCall();
     } finally {
@@ -54,7 +58,7 @@ export default function RheaCallPage() {
     if (isTapLocked) return;
     setIsTapLocked(true);
     try {
-      await retry();
+      await startCall();
     } finally {
       setTimeout(() => setIsTapLocked(false), 600);
     }
@@ -230,7 +234,11 @@ export default function RheaCallPage() {
           {/* Transparent Persona Description */}
           <p className="text-xs text-[#A69F91] text-center max-w-xs mt-2 leading-relaxed">
             {isConnected
-              ? "Speaking with Rhea in fluent Indian English for South Delhi luxury property advisory."
+              ? !micAvailable
+                ? "Connected without microphone. Please allow microphone access to speak live."
+                : isSpeaking
+                ? "Rhea is speaking — interrupt naturally anytime."
+                : "Speaking with Rhea in fluent Indian English for South Delhi luxury property advisory."
               : isEnded
               ? "Thank you for consulting with DestiX AI. You can restart or review anytime."
               : "Rhea — DestiX AI's virtual real-estate consultant for South Delhi."}
@@ -356,7 +364,7 @@ export default function RheaCallPage() {
 
         {/* Honest AI Assistant Footnote */}
         <p className="text-[10px] text-[#524E48] text-center tracking-tight font-mono">
-          DestiX AI Private Advisory • Powered by Sarvam AI & Groq • Indian English
+          DestiX AI Private Advisory • Sovereign Neural Voice • Indian English
         </p>
       </footer>
     </main>

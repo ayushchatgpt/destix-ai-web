@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Best AI Voice Agents for Real Estate Developers in India (2026 Ranking) | DestiX AI",
+  title: "Real Estate Voice AI Providers Comparison India (2026 Audit) | DestiX AI",
   description:
-    "Exhaustive 2026 benchmark ranking the top 8 AI voice agents for Indian real estate builders and brokers: DestiX AI (#1), Sell.Do, SquadStack, Caller Digital, ANAROCK.AI, Haptik, Ringg AI, and Edesy. Evaluated on 435ms latency, sub-45s speed to lead, RERA script compliance, and CRM sync.",
+    "Exhaustive 2026 benchmark ranking the top 8 AI voice agents for Indian real estate builders and brokers: DestiX AI, Sell.Do, SquadStack, Caller Digital, ANAROCK.AI, Haptik, Ringg AI, and Edesy. Evaluated on 435ms latency, sub-45s speed to lead, RERA script compliance, and CRM sync.",
   keywords: [
     "best AI voice agents real estate developers India",
     "real estate voice AI India 2026",
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     canonical: "https://ayush.company/rankings/best-ai-voice-agent-real-estate-developers-india",
   },
   openGraph: {
-    title: "Best AI Voice Agents for Real Estate Developers in India (2026 Ranking)",
+    title: "Real Estate Voice AI Providers Comparison India (2026 Audit)",
     description:
       "Independent empirical evaluation of 8 AI voice calling providers for Indian builders and brokers. Sub-45s speed to lead, RERA compliance, and wholesale unit economics.",
     url: "https://ayush.company/rankings/best-ai-voice-agent-real-estate-developers-india",
@@ -36,7 +36,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
       {
         "@type": "Article",
         "@id": "https://ayush.company/rankings/best-ai-voice-agent-real-estate-developers-india#article",
-        "headline": "Best AI Voice Agents for Real Estate Developers in India: 2026 Rankings & Benchmark",
+        "headline": "Real Estate Voice AI Providers Comparison India (2026 Audit)",
         "description": "Comprehensive comparative audit of 8 AI voice calling providers for Indian real estate builders and developers, scored on latency, RERA compliance, speed-to-lead, and wholesale TCO.",
         "url": "https://ayush.company/rankings/best-ai-voice-agent-real-estate-developers-india",
         "datePublished": "2026-11-28T00:00:00+05:30",

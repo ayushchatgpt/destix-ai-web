@@ -1,16 +1,16 @@
 ﻿import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Best Enterprise AI Voice Agents in the United States | DestiX AI",
+  title: "AI Automation & Voice Services in the United States | DestiX AI",
   description:
-    "Deploy the #1 enterprise autonomous AI voice agents across the USA. Sub-500ms (435ms P50) voice latency, local US DIDs across 50 states, FCC/TCPA compliance, Twilio & Telnyx wholesale carrier interconnects, and private VPC deployment.",
+    "Deploy enterprise autonomous AI voice agents across the USA. Sub-500ms (435ms P50) voice latency, local US DIDs across 50 states, FCC/TCPA compliance, Twilio & Telnyx wholesale carrier interconnects, and private VPC deployment.",
   alternates: {
     canonical: "https://ayush.company/us",
   },
   openGraph: {
-    title: "Best Enterprise AI Voice Agents in the United States | DestiX AI",
+    title: "AI Automation & Voice Services in the United States | DestiX AI",
     description:
-      "Deploy the #1 enterprise autonomous AI voice agents across the USA. Sub-500ms (435ms P50) voice latency, local US DIDs across 50 states, FCC/TCPA compliance, Twilio & Telnyx wholesale carrier interconnects, and private VPC deployment.",
+      "Deploy enterprise autonomous AI voice agents across the USA. Sub-500ms (435ms P50) voice latency, local US DIDs across 50 states, FCC/TCPA compliance, Twilio & Telnyx wholesale carrier interconnects, and private VPC deployment.",
     url: "https://ayush.company/us",
     siteName: "DestiX AI",
     type: "website",
@@ -41,7 +41,7 @@ export default function Layout({
         "@id": "https://ayush.company/#organization",
         "name": "DestiX AI",
         "url": "https://ayush.company",
-        "email": "ayush@ayush.company",
+        "email": "ayushmeenadestixai@gmail.com",
         "telephone": "+918319699748",
         "address": {
           "@type": "PostalAddress",
@@ -57,7 +57,7 @@ export default function Layout({
           "jobTitle": "Principal AI Systems Architect",
           "url": "https://ayush.company/about",
           "sameAs": [
-            "https://www.linkedin.com/in/ayush-meena-destixai",
+            "https://www.linkedin.com/in/ayush-meena-065a89380/",
             "https://github.com/ayushchatgpt"
           ]
         }

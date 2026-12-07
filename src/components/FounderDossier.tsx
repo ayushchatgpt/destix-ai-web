@@ -128,11 +128,11 @@ export default function FounderDossier({ onOpenBooking }: FounderDossierProps) {
                 </button>
 
                 <a
-                  href="mailto:ayush@ayush.company"
+                  href="mailto:ayushmeenadestixai@gmail.com"
                   className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-[#16181F] hover:bg-[#1E222D] border border-white/10 text-xs font-['JetBrains_Mono'] text-[#F4F4F6] hover:text-[#00F5A0] transition-colors"
                 >
                   <Mail className="w-3.5 h-3.5 text-[#00F5A0]" />
-                  <span>ayush@ayush.company</span>
+                  <span>ayushmeenadestixai@gmail.com</span>
                 </a>
               </div>
             </div>

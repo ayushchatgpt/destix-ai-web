@@ -1,4 +1,4 @@
-import BengaluruVoicePage from "@/app/locations/bengaluru/ai-voice-agents/page";
+import BengaluruVoicePage from "@/components/locations/BengaluruVoiceAgentsView";
 
 export default function Page() {
   return <BengaluruVoicePage />;

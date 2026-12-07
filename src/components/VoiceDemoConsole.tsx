@@ -24,6 +24,7 @@ import { useRealtimeVoiceStudio } from "@/hooks/useRealtimeVoiceStudio";
 
 interface VoiceDemoConsoleProps {
   onOpenBooking?: () => void;
+  initialAgentId?: string;
 }
 
 type StudioTab = "voice-agents" | "enterprise" | "tts" | "stt";
@@ -33,11 +34,59 @@ const AGENT_ICONS: Record<string, React.ReactNode> = {
   "delhi-ncr-investor": <Sparkles className="w-5 h-5 text-[#B88746]" />,
   "cart-recovery": <ShoppingCart className="w-5 h-5 text-emerald-500" />,
   "emi-reminder": <CreditCard className="w-5 h-5 text-amber-500" />,
-  "clinic-booking": <Calendar className="w-5 h-5 text-sky-500" />,
+  "clinic-booking": <Calendar className="w-5 h-5 text-[#B88746]" />,
 };
 
-export function VoiceDemoConsole({ onOpenBooking }: VoiceDemoConsoleProps) {
-  const [selectedAgent, setSelectedAgent] = useState(VOICE_STUDIO_AGENTS[0]);
+const REGIONAL_DEMO_PRESETS = [
+  {
+    id: "delhi-ncr",
+    label: "Delhi NCR",
+    meta: "Hindi / EN · +91 Tata PRI",
+    agentId: "south-delhi-luxury",
+    language: "hi" as const,
+  },
+  {
+    id: "london-uk",
+    label: "London UK",
+    meta: "English · +44 BT SIP",
+    agentId: "clinic-booking",
+    language: "en" as const,
+  },
+  {
+    id: "dubai-uae",
+    label: "Dubai UAE",
+    meta: "EN / Arabic · +971 TDRA",
+    agentId: "delhi-ncr-investor",
+    language: "en" as const,
+  },
+  {
+    id: "us-texas",
+    label: "US Texas",
+    meta: "STIR/SHAKEN A · +1 512",
+    agentId: "emi-reminder",
+    language: "en" as const,
+  },
+];
+
+export function VoiceDemoConsole({ onOpenBooking, initialAgentId }: VoiceDemoConsoleProps) {
+  const [activeRegionId, setActiveRegionId] = useState<string>("delhi-ncr");
+  const [prevInitialAgentId, setPrevInitialAgentId] = useState(initialAgentId);
+  const [selectedAgent, setSelectedAgent] = useState(
+    () =>
+      (initialAgentId &&
+        VOICE_STUDIO_AGENTS.find((a) => a.id === initialAgentId)) ||
+      VOICE_STUDIO_AGENTS[0]
+  );
+
+  if (initialAgentId !== prevInitialAgentId) {
+    setPrevInitialAgentId(initialAgentId);
+    const matched = initialAgentId
+      ? VOICE_STUDIO_AGENTS.find((a) => a.id === initialAgentId)
+      : undefined;
+    if (matched) {
+      setSelectedAgent(matched);
+    }
+  }
   const [activeTab, setActiveTab] = useState<StudioTab>("voice-agents");
   const [chatInput, setChatInput] = useState("");
   const [ttsSampleText, setTtsSampleText] = useState(
@@ -65,8 +114,11 @@ export function VoiceDemoConsole({ onOpenBooking }: VoiceDemoConsoleProps) {
     micAvailable,
     liveTurns,
     isSendingTurn,
+    latencyMetrics,
+    prefetchSessionToken,
     startCall,
     endCall,
+    resetSession,
     toggleMute,
     sendTextTurn,
     playBase64AudioClip,
@@ -241,26 +293,67 @@ export function VoiceDemoConsole({ onOpenBooking }: VoiceDemoConsoleProps) {
   return (
     <section
       id="voice-console"
-      className="bg-[#0C0A09] text-[#F6EFE2] py-24 px-4 sm:px-6 lg:px-8 border-y border-[#2D2824] relative overflow-hidden selection:bg-[#B88746]/20"
+      onMouseEnter={() => {
+        prefetchSessionToken();
+      }}
+      onTouchStart={() => {
+        prefetchSessionToken();
+      }}
+      onFocus={() => {
+        prefetchSessionToken();
+      }}
+      className="scroll-mt-28 bg-[#0C0A09] text-[#F6EFE2] py-16 sm:py-20 px-4 sm:px-6 lg:px-8 border-y border-[#2D2824] relative overflow-hidden selection:bg-[#B88746]/20"
     >
       {/* Background Luxury Ambient Glows */}
-      <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[500px] bg-gradient-to-b from-[#B88746]/10 via-[#B88746]/5 to-transparent rounded-full blur-[140px] pointer-events-none" />
+      <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[500px] bg-gradient-to-b from-[#2563EB]/10 via-[#B88746]/5 to-transparent rounded-full blur-[140px] pointer-events-none" />
 
       <div className="max-w-7xl mx-auto relative z-10">
         {/* Section Header */}
-        <div className="text-center max-w-3xl mx-auto mb-14">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#1C1917] border border-[#B88746]/30 text-[#B88746] text-xs font-mono tracking-wider uppercase mb-4">
+        <div className="text-center max-w-3xl mx-auto mb-10">
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#1C1917] border border-[#2563EB]/40 text-[#60A5FA] text-xs font-mono tracking-wider uppercase mb-4">
             <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-            <span>(06) AUTONOMOUS VOICE AGENT STUDIO</span>
+            <span>(04) INTERACTIVE REGIONAL VOICE STUDIO</span>
           </div>
 
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-serif text-[#F6EFE2] tracking-tight mb-4">
             Test Production Voice Agents In Real Time
           </h2>
 
-          <p className="text-sm sm:text-base text-[#A8A29E] leading-relaxed">
-            Speak live with any vertical agent below in English, Arabic, or Hindi—powered by real-time bidirectional native audio and DestiX Sovereign Neural voice synthesis with instant interruption handling.
+          <p className="text-sm sm:text-base text-[#A8A29E] leading-relaxed mb-6">
+            Switch deployment markets below and speak live across regional SIP personas—powered by real-time bidirectional native audio at sub-500ms parity.
           </p>
+
+          {/* Regional Quick-Switcher */}
+          <div className="inline-flex flex-wrap justify-center gap-2 p-1.5 rounded-2xl bg-[#131210] border border-[#2D2824]">
+            {REGIONAL_DEMO_PRESETS.map((preset) => {
+              const isSelected = activeRegionId === preset.id;
+              return (
+                <button
+                  key={preset.id}
+                  type="button"
+                  disabled={isConnected || isConnecting}
+                  onClick={() => {
+                    if (liveTurns.length > 0) resetSession();
+                    setActiveRegionId(preset.id);
+                    const agent = VOICE_STUDIO_AGENTS.find((a) => a.id === preset.agentId);
+                    if (agent) setSelectedAgent(agent);
+                    setLanguage(preset.language);
+                    prefetchSessionToken();
+                  }}
+                  className={`px-3.5 py-2 rounded-xl text-left transition-all cursor-pointer disabled:opacity-60 ${
+                    isSelected
+                      ? "bg-[#2563EB] text-white shadow-sm"
+                      : "bg-transparent hover:bg-[#1C1917] text-[#C5BDB1]"
+                  }`}
+                >
+                  <div className="text-xs font-semibold">{preset.label}</div>
+                  <div className={`text-[10px] font-mono ${isSelected ? "text-blue-100" : "text-[#888277]"}`}>
+                    {preset.meta}
+                  </div>
+                </button>
+              );
+            })}
+          </div>
         </div>
 
         {/* Tab Navigation Strip */}
@@ -428,10 +521,9 @@ export function VoiceDemoConsole({ onOpenBooking }: VoiceDemoConsoleProps) {
                     <button
                       key={agent.id}
                       onClick={() => {
-                        if (isConnected || isConnecting) {
-                          endCall();
-                        }
+                        resetSession();
                         setSelectedAgent(agent);
+                        prefetchSessionToken();
                       }}
                       className={`w-full text-left p-3.5 rounded-2xl flex items-start gap-3 transition-all cursor-pointer ${
                         isSelected
@@ -473,7 +565,10 @@ export function VoiceDemoConsole({ onOpenBooking }: VoiceDemoConsoleProps) {
               </div>
               <div className="grid grid-cols-3 gap-1.5 p-1 bg-[#1C1917] rounded-xl border border-[#2D2824]">
                 <button
-                  onClick={() => setLanguage("en")}
+                  onClick={() => {
+                    if (liveTurns.length > 0) resetSession();
+                    setLanguage("en");
+                  }}
                   disabled={isConnected || isConnecting}
                   className={`py-1.5 rounded-lg text-xs font-mono font-medium transition-all cursor-pointer disabled:opacity-60 ${
                     language === "en"
@@ -484,7 +579,10 @@ export function VoiceDemoConsole({ onOpenBooking }: VoiceDemoConsoleProps) {
                   English
                 </button>
                 <button
-                  onClick={() => setLanguage("ar")}
+                  onClick={() => {
+                    if (liveTurns.length > 0) resetSession();
+                    setLanguage("ar");
+                  }}
                   disabled={isConnected || isConnecting}
                   className={`py-1.5 rounded-lg text-xs font-mono font-medium transition-all cursor-pointer disabled:opacity-60 ${
                     language === "ar"
@@ -495,7 +593,10 @@ export function VoiceDemoConsole({ onOpenBooking }: VoiceDemoConsoleProps) {
                   العربية
                 </button>
                 <button
-                  onClick={() => setLanguage("hi")}
+                  onClick={() => {
+                    if (liveTurns.length > 0) resetSession();
+                    setLanguage("hi");
+                  }}
                   disabled={isConnected || isConnecting}
                   className={`py-1.5 rounded-lg text-xs font-mono font-medium transition-all cursor-pointer disabled:opacity-60 ${
                     language === "hi"
@@ -524,7 +625,11 @@ export function VoiceDemoConsole({ onOpenBooking }: VoiceDemoConsoleProps) {
                 <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
                 <span>{selectedAgent.badge}</span>
                 <span className="text-[#888277]">•</span>
-                <span>{selectedAgent.latency}</span>
+                <span>
+                  {latencyMetrics.lastTurnTtfaMs !== null
+                    ? `Live TTFA: ${latencyMetrics.lastTurnTtfaMs}ms`
+                    : selectedAgent.latency}
+                </span>
               </div>
 
               <h3 className="text-xl sm:text-2xl font-serif text-[#F6EFE2] mb-1">
@@ -623,6 +728,44 @@ export function VoiceDemoConsole({ onOpenBooking }: VoiceDemoConsoleProps) {
 
               {error && (
                 <p className="mt-2 text-[11px] text-amber-400">{error}</p>
+              )}
+
+              {(latencyMetrics.connectMs !== null ||
+                latencyMetrics.lastTurnTtfaMs !== null) && (
+                <div className="mt-4 w-full grid grid-cols-2 gap-2 text-[10px] font-mono">
+                  <div className="px-2.5 py-1.5 rounded-lg bg-[#1C1917] border border-[#2D2824] flex items-center justify-between">
+                    <span className="text-[#888277]">Connect</span>
+                    <span className="text-[#F6EFE2]">
+                      {latencyMetrics.connectMs !== null
+                        ? `${latencyMetrics.connectMs}ms`
+                        : "—"}
+                    </span>
+                  </div>
+                  <div className="px-2.5 py-1.5 rounded-lg bg-[#1C1917] border border-[#2D2824] flex items-center justify-between">
+                    <span className="text-[#888277]">Turn TTFA</span>
+                    <span className="text-emerald-400 font-semibold">
+                      {latencyMetrics.lastTurnTtfaMs !== null
+                        ? `${latencyMetrics.lastTurnTtfaMs}ms`
+                        : "—"}
+                    </span>
+                  </div>
+                  <div className="px-2.5 py-1.5 rounded-lg bg-[#1C1917] border border-[#2D2824] flex items-center justify-between">
+                    <span className="text-[#888277]">Avg TTFA</span>
+                    <span className="text-[#B88746]">
+                      {latencyMetrics.avgTurnTtfaMs !== null
+                        ? `${latencyMetrics.avgTurnTtfaMs}ms`
+                        : "—"}
+                    </span>
+                  </div>
+                  <div className="px-2.5 py-1.5 rounded-lg bg-[#1C1917] border border-[#2D2824] flex items-center justify-between">
+                    <span className="text-[#888277]">Audio Buffer</span>
+                    <span className="text-[#F6EFE2]">
+                      {engineMode === "live-ws"
+                        ? `${latencyMetrics.clientBufferMs}ms`
+                        : "HTTP clip"}
+                    </span>
+                  </div>
+                </div>
               )}
             </div>
           </div>
@@ -732,7 +875,11 @@ export function VoiceDemoConsole({ onOpenBooking }: VoiceDemoConsoleProps) {
             <span>•</span>
             <span>Neural Voice Core</span>
             <span>•</span>
-            <span className="text-emerald-400">435ms P50 latency</span>
+            <span className="text-emerald-400">
+              {latencyMetrics.avgTurnTtfaMs !== null
+                ? `Measured Avg TTFA: ${latencyMetrics.avgTurnTtfaMs}ms`
+                : "435ms P50 latency"}
+            </span>
           </div>
         </div>
       </div>

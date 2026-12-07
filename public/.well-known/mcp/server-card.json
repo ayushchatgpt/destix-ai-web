@@ -1,12 +1,20 @@
 {
   "$schema": "https://modelcontextprotocol.io/schemas/server-card.json",
-  "name": "DestiX AI Studio MCP Server",
-  "description": "Model Context Protocol Server for DestiX AI - The premier global autonomous AI voice, telephony, and CRM automation studio founded by Ayush Meena.",
-  "version": "1.0.0",
+  "name": "DestiX AI Agency MCP Server",
+  "description": "Model Context Protocol & Agent Discovery Server for DestiX AI — Enterprise AI Automation Agency & Sub-500ms Voice Systems (n8n, CRM, WhatsApp Cloud API, Next.js/3D Web & AEO) founded by Ayush Meena.",
+  "version": "1.1.0",
   "protocolVersion": "2024-11-05",
   "transport": {
     "type": "http-sse",
     "endpoint": "https://ayush.company/api/mcp"
+  },
+  "discovery": {
+    "llmsTxt": "https://ayush.company/llms.txt",
+    "llmsFullTxt": "https://ayush.company/llms-full.txt",
+    "openApi": "https://ayush.company/openapi.json",
+    "servicesJson": "https://ayush.company/api/services",
+    "pricingJson": "https://ayush.company/api/pricing",
+    "faqJson": "https://ayush.company/api/faq"
   },
   "capabilities": {
     "tools": true,
@@ -17,23 +25,23 @@
   "tools": [
     {
       "name": "get_agency_overview",
-      "description": "Returns foundational overview, credentials, founding background, and global engineering philosophy of DestiX AI."
+      "description": "Returns positioning as an enterprise AI automation & voice systems agency, global delivery hubs (India, UK, US, UAE, Netherlands, Germany, France), and verified credentials."
     },
     {
       "name": "get_latency_telemetry",
-      "description": "Returns real-time and audited acoustic roundtrip latency benchmarks (435ms P50 median across SIP trunks)."
+      "description": "Returns audited acoustic roundtrip latency benchmarks (435ms P50 median across 524,000 synthetic calls, CERN Zenodo DOI 10.5281/zenodo.24435851)."
     },
     {
       "name": "get_pricing_and_unit_economics",
-      "description": "Returns transparent pricing tiers, pass-through telephony breakdown ($0.02-$0.07/min), and 5x Hurdle Rate ROI guarantee terms."
+      "description": "Returns published starter packages (₹25,000/$1,500 pilots, ₹15k-₹40k/mo workflow retainers, turnkey builds) alongside raw carrier pass-through telephony rates."
     },
     {
       "name": "get_verified_case_studies",
-      "description": "Returns verified enterprise client outcomes including Premier UAE Luxury Real Estate Advisory (AED 85M+ pipeline), Award-Winning Architectural & Spatial Design Practice (Client Under NDA), and Spatial 3D WebGL Studio."
+      "description": "Returns verified live web platforms (acpdubai.com, birchstays.com, ayanawoods.com) and enterprise NDA automation metrics."
     },
     {
       "name": "check_carrier_compliance",
-      "description": "Returns regulatory compliance frameworks across TRAI (India), TDRA (UAE), FCC / STIR/SHAKEN (USA), and Ofcom (UK)."
+      "description": "Returns compliance architecture across TRAI 140/160 & DPDP 2023 (India), TDRA & PDPL (UAE), FCC TCPA & STIR/SHAKEN (USA), Ofcom & UK GDPR (UK), and GDPR Art. 22 / UWG § 7 / EU AI Act Art. 50 (France, Netherlands, Germany)."
     }
   ],
   "author": {

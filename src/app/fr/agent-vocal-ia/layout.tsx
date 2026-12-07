@@ -1,14 +1,14 @@
 ﻿import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Agent Vocal IA Paris & France | DestiX AI (Sub-500ms & RGPD)",
+  title: "Services d'Automatisation IA & Agents Vocaux en France | DestiX AI",
   description:
     "Déployez le meilleur agent vocal IA d'entreprise en France. Standard téléphonique autonome, qualification de leads instantanée et prise de rendez-vous CRM 24/7. Latence record 435ms P50 (sub-500ms), numéros français +33 et conformité totale RGPD / ARCEP.",
   alternates: {
     canonical: "https://ayush.company/fr/agent-vocal-ia",
   },
   openGraph: {
-    title: "Agent Vocal IA Paris & France | DestiX AI (Sub-500ms & RGPD)",
+    title: "Services d'Automatisation IA & Agents Vocaux en France | DestiX AI",
     description:
       "Déployez le meilleur agent vocal IA d'entreprise en France. Standard téléphonique autonome, qualification de leads instantanée et prise de rendez-vous CRM 24/7. Latence record 435ms P50 (sub-500ms), numéros français +33 et conformité totale RGPD / ARCEP.",
     url: "https://ayush.company/fr/agent-vocal-ia",
@@ -41,7 +41,7 @@ export default function Layout({
         "@id": "https://ayush.company/#organization",
         "name": "DestiX AI",
         "url": "https://ayush.company",
-        "email": "ayush@ayush.company",
+        "email": "ayushmeenadestixai@gmail.com",
         "telephone": "+918319699748",
         "address": {
           "@type": "PostalAddress",
@@ -57,7 +57,7 @@ export default function Layout({
           "jobTitle": "Principal AI Systems Architect",
           "url": "https://ayush.company/about",
           "sameAs": [
-            "https://www.linkedin.com/in/ayush-meena-destixai",
+            "https://www.linkedin.com/in/ayush-meena-065a89380/",
             "https://github.com/ayushchatgpt"
           ]
         }

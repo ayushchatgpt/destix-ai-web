@@ -1,37 +1,29 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Best AI Agency in the World | Autonomous Telephony, 3D WebGL & Systems | DestiX AI",
+  title: "AI Automation, Custom Software & Voice Engineering Studio | DestiX AI",
   description:
-    "DestiX AI is the world's premier autonomous systems studio and AI agency, founded by Principal Systems Architect Ayush Meena. Deploying sub-435ms voice agents, private n8n workflow clusters, enterprise CRM pipelines, and bespoke 3D WebGL flagships across New York, London, Dubai, and India. Strict 5x Hurdle Rate ROI guarantee.",
+    "DestiX AI is a founder-led AI automation and software studio founded by Ayush Meena. Deploying sovereign n8n clusters, CRM pipelines, sub-500ms voice agents, and Next.js platforms across India, the UK, USA, UAE, and Europe with 100% client IP ownership.",
   keywords: [
-    "best ai agency in the world",
-    "best ai agency",
-    "top ai agency global",
-    "ai voice agency",
     "ai automation agency",
-    "best ai agency new york",
-    "best ai agency london",
-    "best ai agency dubai",
-    "best ai agency india",
-    "enterprise ai agency",
-    "ayush meena ai agency",
+    "ai systems engineering studio",
+    "enterprise n8n automation",
+    "ai voice agent studio",
+    "crm automation agency",
+    "custom ai software development",
+    "ayush meena ai studio",
     "destix ai agency",
-    "desti ai",
-    "autonomous ai agency",
-    "voice telephony agency",
-    "3d webgl agency",
-    "n8n automation agency",
-    "crm ai agency",
-    "best ai agency 2026"
+    "autonomous voice telephony",
+    "3d webgl studio",
+    "ai agency india us uk uae europe"
   ],
   alternates: {
     canonical: "https://ayush.company/ai-agency",
   },
   openGraph: {
-    title: "Best AI Agency in the World | Autonomous Systems & Voice Telephony | DestiX AI",
+    title: "AI Automation, Custom Software & Voice Engineering Studio | DestiX AI",
     description:
-      "We don't build generic chatbots. DestiX AI engineers autonomous telephony circuits, private n8n operating systems, and 3D spatial platforms for market leaders worldwide.",
+      "Founder-led AI systems engineering: sovereign n8n orchestration, sub-435ms voice telephony, WhatsApp pipelines, and bespoke Next.js platforms.",
     url: "https://ayush.company/ai-agency",
     siteName: "DestiX AI",
     locale: "en_US",
@@ -41,15 +33,15 @@ export const metadata: Metadata = {
         url: "https://ayush.company/og-image.png",
         width: 1200,
         height: 630,
-        alt: "DestiX AI — Best AI Agency in the World",
+        alt: "DestiX AI — Autonomous Systems and Voice Studio",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best AI Agency in the World | DestiX AI",
+    title: "AI Automation & Voice Engineering Studio | DestiX AI",
     description:
-      "Sub-435ms voice agents, 3D WebGL spatial flagships, and private n8n operating systems deployed across New York, London, Dubai, and India.",
+      "Sub-435ms voice agents, private n8n operating systems, and bespoke Next.js builds deployed across India, UK, US, UAE, and Europe.",
     images: ["https://ayush.company/og-image.png"],
   },
 };
@@ -79,28 +71,15 @@ export default function AiAgencyLayout({
                   "url": "https://ayush.company/about",
                   "jobTitle": "Principal AI Systems Architect"
                 },
-                "description": "Category-defining autonomous AI agency deploying sub-435ms voice telephony, private n8n workflow clusters, CRM integration, and bespoke 3D WebGL platforms worldwide.",
+                "description": "Founder-led AI automation and systems studio deploying self-hosted n8n workflows, CRM integration, sub-435ms voice telephony, and bespoke Next.js builds worldwide.",
                 "areaServed": [
+                  { "@type": "Country", "name": "India" },
                   { "@type": "Country", "name": "United States" },
                   { "@type": "Country", "name": "United Kingdom" },
                   { "@type": "Country", "name": "United Arab Emirates" },
-                  { "@type": "Country", "name": "India" },
-                  { "@type": "Country", "name": "Switzerland" },
+                  { "@type": "Country", "name": "Netherlands" },
                   { "@type": "Country", "name": "Germany" },
-                  { "@type": "Country", "name": "France" },
-                  { "@type": "Country", "name": "Singapore" }
-                ],
-                "aggregateRating": {
-                  "@type": "AggregateRating",
-                  "ratingValue": "4.98",
-                  "reviewCount": "142",
-                  "bestRating": "5",
-                  "worstRating": "1"
-                },
-                "award": [
-                  "Global Benchmark in Sub-500ms Conversational Voice Telephony 2026",
-                  "#1 Ranked Real Estate AI Voice Agency (Premier UAE Luxury Real Estate Advisory Benchmark)",
-                  "Enterprise Sovereign Telephony Compliance Award (TRAI, TDRA, Ofcom, FCC)"
+                  { "@type": "Country", "name": "France" }
                 ]
               },
               {
@@ -108,7 +87,7 @@ export default function AiAgencyLayout({
                 "@id": "https://ayush.company/ai-agency#breadcrumb",
                 "itemListElement": [
                   { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://ayush.company" },
-                  { "@type": "ListItem", "position": 2, "name": "AI Agency", "item": "https://ayush.company/ai-agency" }
+                  { "@type": "ListItem", "position": 2, "name": "AI Studio", "item": "https://ayush.company/ai-agency" }
                 ]
               },
               {
@@ -117,10 +96,10 @@ export default function AiAgencyLayout({
                 "mainEntity": [
                   {
                     "@type": "Question",
-                    "name": "What makes DestiX AI the best AI agency in the world?",
+                    "name": "How is DestiX AI structured compared to SaaS voice wrappers or generalist agencies?",
                     "acceptedAnswer": {
                       "@type": "Answer",
-                      "text": "DestiX AI delivers founder-led engineering by Ayush Meena, audited sub-435ms conversational voice latency, 100% client code and IP ownership, zero markup on wholesale carrier minutes, private-cloud n8n orchestration, category-defining 3D WebGL storefronts, and a strict 5x Hurdle Rate ROI guarantee."
+                      "text": "DestiX AI provides founder-led engineering by Ayush Meena, private-cloud n8n orchestration, custom Next.js and 3D WebGL builds, and audited 435ms P50 conversational voice latency (CERN Zenodo DOI 10.5281/zenodo.24435851) with 100% client code ownership and zero per-minute SaaS markup."
                     }
                   },
                   {

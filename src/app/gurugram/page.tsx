@@ -1,4 +1,4 @@
-import GurugramVoiceAgentsPage from "@/app/locations/gurugram/ai-voice-agents/page";
+import GurugramVoiceAgentsPage from "@/components/locations/GurugramVoiceAgentsView";
 
 export default function Page() {
   return <GurugramVoiceAgentsPage />;

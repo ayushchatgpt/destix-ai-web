@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState, useMemo } from "react";
+import React, { useState } from "react";
 import Link from "next/link";
 import Header from "@/components/Header";
 import FinalDeploymentFooter from "@/components/FinalDeploymentFooter";
@@ -19,6 +19,44 @@ import {
   Users,
   Clock,
 } from "lucide-react";
+
+const CURRENCY_CONFIG = {
+  USD: { symbol: "$", rate: 1, humanSalaryPerRepYear: 42000, destixPerMin: 0.045, saasPerMin: 0.22 },
+  GBP: { symbol: "£", rate: 0.82, humanSalaryPerRepYear: 32000, destixPerMin: 0.038, saasPerMin: 0.18 },
+  EUR: { symbol: "€", rate: 0.95, humanSalaryPerRepYear: 38000, destixPerMin: 0.042, saasPerMin: 0.20 },
+  AED: { symbol: "AED ", rate: 3.67, humanSalaryPerRepYear: 96000, destixPerMin: 0.16, saasPerMin: 0.80 },
+  INR: { symbol: "₹", rate: 84.5, humanSalaryPerRepYear: 420000, destixPerMin: 4.8, saasPerMin: 18.5 },
+} as const;
+
+function computeRoiCalculations(
+  monthlyMinutes: number,
+  humanReps: number,
+  currency: keyof typeof CURRENCY_CONFIG
+) {
+  const cfg = CURRENCY_CONFIG[currency];
+  const annualMinutes = monthlyMinutes * 12;
+  const currentHumanCost = humanReps * cfg.humanSalaryPerRepYear;
+  const genericSaasCost = annualMinutes * cfg.saasPerMin;
+  const destixAnnualTelephony = annualMinutes * cfg.destixPerMin;
+  const destixEstimatedImplementation =
+    currency === "INR" ? 120000 : currency === "AED" ? 28000 : 8500 * cfg.rate;
+  const destixTotalYear1Cost = destixAnnualTelephony + destixEstimatedImplementation;
+
+  const annualSavingsVsHuman = Math.max(0, currentHumanCost - destixTotalYear1Cost);
+  const annualSavingsVsSaas = Math.max(0, genericSaasCost - destixTotalYear1Cost);
+  const roiMultiplier =
+    destixTotalYear1Cost > 0 ? (currentHumanCost / destixTotalYear1Cost).toFixed(1) : "5.0";
+
+  return {
+    currentHumanCost,
+    genericSaasCost,
+    destixTotalYear1Cost,
+    destixAnnualTelephony,
+    annualSavingsVsHuman,
+    annualSavingsVsSaas,
+    roiMultiplier,
+  };
+}
 
 export default function RoiCalculatorPage() {
   const [bookingOpen, setBookingOpen] = useState(false);
@@ -42,7 +80,7 @@ export default function RoiCalculatorPage() {
             name: "ROI Calculator Prospect",
             contact: execEmail,
             vertical: "Interactive ROI Calculator Lead",
-            callVolume: `${monthlyMinutes.toLocaleString()} mins/mo with ${humanReps} reps`,
+            callVolume: `${monthlyMinutes.toLocaleString("en-US")} mins/mo with ${humanReps} reps`,
             notes: `Projected ROI: ${calculations.roiMultiplier}x. Projected Net Annual Savings: ${currentCfg.symbol}${formatNumber(calculations.annualSavingsVsHuman)} in ${currency}.`,
           },
           telemetry: {
@@ -63,41 +101,11 @@ export default function RoiCalculatorPage() {
     }
   };
 
-  const currencyConfig = {
-    USD: { symbol: "$", rate: 1, humanSalaryPerRepYear: 42000, destixPerMin: 0.045, saasPerMin: 0.22 },
-    GBP: { symbol: "£", rate: 0.82, humanSalaryPerRepYear: 32000, destixPerMin: 0.038, saasPerMin: 0.18 },
-    EUR: { symbol: "€", rate: 0.95, humanSalaryPerRepYear: 38000, destixPerMin: 0.042, saasPerMin: 0.20 },
-    AED: { symbol: "AED ", rate: 3.67, humanSalaryPerRepYear: 96000, destixPerMin: 0.16, saasPerMin: 0.80 },
-    INR: { symbol: "₹", rate: 84.5, humanSalaryPerRepYear: 420000, destixPerMin: 4.8, saasPerMin: 18.5 },
-  };
-
-  const currentCfg = currencyConfig[currency];
-
-  const calculations = useMemo(() => {
-    const annualMinutes = monthlyMinutes * 12;
-    const currentHumanCost = humanReps * currentCfg.humanSalaryPerRepYear;
-    const genericSaasCost = annualMinutes * currentCfg.saasPerMin;
-    const destixAnnualTelephony = annualMinutes * currentCfg.destixPerMin;
-    const destixEstimatedImplementation = currency === "INR" ? 120000 : currency === "AED" ? 28000 : 8500 * currentCfg.rate;
-    const destixTotalYear1Cost = destixAnnualTelephony + destixEstimatedImplementation;
-
-    const annualSavingsVsHuman = Math.max(0, currentHumanCost - destixTotalYear1Cost);
-    const annualSavingsVsSaas = Math.max(0, genericSaasCost - destixTotalYear1Cost);
-    const roiMultiplier = destixTotalYear1Cost > 0 ? (currentHumanCost / destixTotalYear1Cost).toFixed(1) : "5.0";
-
-    return {
-      currentHumanCost,
-      genericSaasCost,
-      destixTotalYear1Cost,
-      destixAnnualTelephony,
-      annualSavingsVsHuman,
-      annualSavingsVsSaas,
-      roiMultiplier,
-    };
-  }, [monthlyMinutes, humanReps, currency, currentCfg]);
+  const currentCfg = CURRENCY_CONFIG[currency];
+  const calculations = computeRoiCalculations(monthlyMinutes, humanReps, currency);
 
   const formatNumber = (num: number) => {
-    return Math.round(num).toLocaleString();
+    return Math.round(num).toLocaleString("en-US");
   };
 
   return (

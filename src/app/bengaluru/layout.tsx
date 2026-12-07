@@ -1,9 +1,9 @@
 ﻿import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Best AI Voice Agents in Bengaluru & Bangalore | DestiX AI (435ms P50)",
+  title: "AI Automation & Voice Services in Bengaluru & Karnataka | DestiX AI",
   description:
-    "Deploy the #1 enterprise autonomous AI voice agents in Bengaluru (Bangalore) with DestiX AI. Purpose-built for Koramangala, Indiranagar, and Whitefield B2B SaaS demo scheduling, D2C COD order verification, and fintech KYC. Audited 435ms P50 latency, native Kannada/English/Hindi multilingual support, and 100% compliant TRAI DLT 140/160 routing on Exotel & Airtel PRI lines.",
+    "Deploy enterprise autonomous AI voice agents in Bengaluru (Bangalore) with DestiX AI. Purpose-built for Koramangala, Indiranagar, and Whitefield B2B SaaS demo scheduling, D2C COD order verification, and fintech KYC. Audited 435ms P50 latency, native Kannada/English/Hindi multilingual support, and 100% compliant TRAI DLT 140/160 routing on Exotel & Airtel PRI lines.",
   alternates: {
     canonical: "https://ayush.company/bengaluru",
   },
@@ -16,8 +16,8 @@ export const metadata: Metadata = {
   keywords: [
     "ai voice agent bengaluru",
     "ai voice agent bangalore",
-    "best ai voice agent in bangalore",
-    "best ai voice agent in bengaluru",
+    "AI Automation & Voice Services in bangalore",
+    "AI Automation & Voice Services in bengaluru",
     "saas speed to lead bangalore",
     "d2c cod voice verification bengaluru",
     "kannada ai voice agent",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     "enterprise voice ai karnataka",
   ],
   openGraph: {
-    title: "Best AI Voice Agents in Bengaluru & Bangalore | DestiX AI",
+    title: "AI Automation & Voice Services in Bengaluru & Karnataka | DestiX AI",
     description:
       "Enterprise autonomous AI voice telephony for SaaS scaleups, D2C brands, and fintech leaders across Bengaluru. Audited 435ms P50 latency and Kannada/English/Hindi support.",
     url: "https://ayush.company/bengaluru",
@@ -60,7 +60,7 @@ export default function Layout({
                   "@id": "https://ayush.company/#organization",
                   "name": "DestiX AI",
                   "url": "https://ayush.company",
-                  "email": "ayush@ayush.company",
+                  "email": "ayushmeenadestixai@gmail.com",
                   "telephone": "+918319699748",
                   "address": {
                     "@type": "PostalAddress",
@@ -76,7 +76,7 @@ export default function Layout({
                     "jobTitle": "Principal AI Systems Architect",
                     "url": "https://ayush.company/about",
                     "sameAs": [
-                      "https://www.linkedin.com/in/ayush-meena-destixai",
+                      "https://www.linkedin.com/in/ayush-meena-065a89380/",
                       "https://github.com/ayushchatgpt"
                     ]
                   }

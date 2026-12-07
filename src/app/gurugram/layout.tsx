@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Best AI Voice Agents in Gurugram (Gurgaon) | DestiX AI (435ms P50)",
+  title: "AI Automation & Voice Services in Gurugram & Haryana | DestiX AI",
   description:
-    "Deploy the #1 enterprise autonomous AI voice agents in Gurugram with DestiX AI. Purpose-built for Cyber City corporations, DLF Phase 1-5 luxury real estate, and rapid-scaling startups. 435ms P50 latency, native Hinglish, and sub-45-second speed-to-lead.",
+    "Deploy enterprise autonomous AI voice agents in Gurugram with DestiX AI. Purpose-built for Cyber City corporations, DLF Phase 1-5 luxury real estate, and rapid-scaling startups. 435ms P50 latency, native Hinglish, and sub-45-second speed-to-lead.",
   alternates: {
     canonical: "https://ayush.company/gurugram",
   },
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
   },
   keywords: [
     "ai voice agent gurugram",
-    "best ai voice agent in gurugram",
+    "AI Automation & Voice Services in gurugram",
     "ai voice agent gurgaon",
     "cyber city ai calling agency",
     "destix ai gurugram",
   ],
   openGraph: {
-    title: "Best AI Voice Agents in Gurugram | DestiX AI",
+    title: "AI Automation & Voice Services in Gurugram & Haryana | DestiX AI",
     description:
       "Enterprise autonomous AI voice telephony for businesses in Gurugram (Gurgaon). 435ms P50 latency, native Hinglish, and instant CRM sync.",
     url: "https://ayush.company/gurugram",

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Best AI Voice Agents in New Delhi (2026 Comparison) | DestiX AI",
+  title: "New Delhi Voice AI Providers Compared (2026 Vendor Audit) | DestiX AI",
   description:
     "Audited comparison of top AI voice agent companies in New Delhi: DestiX AI (Connaught Place), AI Sapiens, IVR Solutions, Renbotics & RapidX AI. Benchmarks for Hindi/Hinglish voice latency, Indian phone numbers, and pricing.",
   keywords: [
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     canonical: "https://ayush.company/blog/best-ai-voice-agent-in-new-delhi",
   },
   openGraph: {
-    title: "Best AI Voice Agents in New Delhi (2026 Comparison) | DestiX AI",
+    title: "New Delhi Voice AI Providers Compared (2026 Vendor Audit) | DestiX AI",
     description:
       "2026 benchmark comparison of top AI voice agent providers in New Delhi. Latency, Indian phone numbers, CRM integrations, and pricing audited.",
     url: "https://ayush.company/blog/best-ai-voice-agent-in-new-delhi",
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best AI Voice Agents in New Delhi (2026 Comparison) | DestiX AI",
+    title: "New Delhi Voice AI Providers Compared (2026 Vendor Audit) | DestiX AI",
     description:
       "Detailed evaluation of AI voice agent providers in New Delhi across speed-to-lead, latency, Hindi fluency, and cost.",
       images: ["https://ayush.company/og-delhi-ncr.png"],
@@ -90,7 +90,7 @@ export default function BestAIVoiceAgentNewDelhiLayout({
                 "@id":
                   "https://ayush.company/blog/best-ai-voice-agent-in-new-delhi#article",
                 "headline":
-                  "Best AI Voice Agents in New Delhi (2026 Comparison: DestiX AI vs Competitors)",
+                  "New Delhi Voice AI Providers Compared (2026 Audit: DestiX AI vs Competitors)",
                 "description":
                   "Comprehensive 2026 comparison of AI voice agent providers in New Delhi covering voice latency, Hindi/Hinglish accuracy, Indian SIP telephony, and transparent pricing.",
                 "author": {

@@ -1,4 +1,4 @@
-import MiamiVoiceAgentsPage from "@/app/locations/usa/miami/ai-voice-agents/page";
+import MiamiVoiceAgentsPage from "@/components/locations/MiamiVoiceAgentsView";
 
 export default function Page() {
   return <MiamiVoiceAgentsPage />;

@@ -265,7 +265,7 @@ export default function ClinicsLandingPage() {
                 <div className="flex justify-between text-xs font-mono font-semibold mb-2">
                   <span className="text-[#55514B]">AVERAGE TREATMENT / PROCEDURE VALUE</span>
                   <span className="text-[#181614] font-bold text-sm">
-                    ${avgProcedureValue.toLocaleString()}
+                    ${avgProcedureValue.toLocaleString("en-US")}
                   </span>
                 </div>
                 <input
@@ -317,10 +317,10 @@ export default function ClinicsLandingPage() {
               <div>
                 <div className="text-[11px] font-mono text-[#888277]">NEW ANNUALIZED CLINICAL REVENUE</div>
                 <div className="text-3xl sm:text-4xl font-serif font-bold text-[#F6F4EE]">
-                  ${annualRecoveredRevenue.toLocaleString()}
+                  ${annualRecoveredRevenue.toLocaleString("en-US")}
                 </div>
                 <div className="text-xs font-mono text-[#B88746] mt-0.5">
-                  &asymp; ${monthlyRecoveredRevenue.toLocaleString()} Net Added per Month
+                  &asymp; ${monthlyRecoveredRevenue.toLocaleString("en-US")} Net Added per Month
                 </div>
               </div>
 

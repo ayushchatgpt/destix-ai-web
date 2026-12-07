@@ -1,4 +1,4 @@
-import IndiaVoiceAgentsPage from "@/app/locations/india/ai-voice-agents/page";
+import IndiaVoiceAgentsPage from "@/components/locations/IndiaVoiceAgentsView";
 
 export default function Page() {
   return <IndiaVoiceAgentsPage />;

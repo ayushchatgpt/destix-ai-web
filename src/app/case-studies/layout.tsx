@@ -1,25 +1,24 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Client Case Studies & Verified Deployment Audits | DestiX AI",
+  title: "Client Builds & Verified Systems Proof | DestiX AI",
   description:
-    "Explore audited operational case studies from DestiX AI: Premier UAE Luxury Real Estate Advisory (AED 85M+ pipeline), Award-Winning Architectural & Spatial Design Practice (Client Under NDA), Spatial 3D WebGL Studio 3D, and Boutique Luxury Villa Network (Client Under NDA) luxury vacation network. Verified metrics with zero hypothetical claims.",
+    "Inspect live production websites built by DestiX AI — ACP Dubai (acpdubai.com), Birch Stays (birchstays.com), and Ayana Woods (ayanawoods.com) — alongside NDA voice AI & CERN Zenodo (435ms P50) benchmarks.",
   keywords: [
     "destix ai case studies",
-    "real estate voice agent case study",
+    "acpdubai.com build",
+    "birchstays.com build",
+    "ayanawoods.com build",
     "ai voice agent deployment proof",
-    "premier uae luxury real estate advisory ai",
-    "architectural studio case study",
-    "birch stays voice agent",
     "ayush meena client proof",
   ],
   alternates: {
     canonical: "https://ayush.company/case-studies",
   },
   openGraph: {
-    title: "Client Case Studies & Verified Deployment Audits | DestiX AI",
+    title: "Client Builds & Verified Systems Proof | DestiX AI",
     description:
-      "Real enterprise deployments and unscripted commercial outcomes across luxury real estate, healthcare triage, and spatial 3D WebGL.",
+      "Public live client websites (acpdubai.com, birchstays.com, ayanawoods.com) and NDA enterprise telephony and automation architectures.",
     url: "https://ayush.company/case-studies",
     siteName: "DestiX AI",
     locale: "en_IN",
@@ -29,15 +28,15 @@ export const metadata: Metadata = {
         url: "https://ayush.company/opengraph-image.png",
         width: 1200,
         height: 630,
-        alt: "DestiX AI Verified Client Case Studies",
+        alt: "DestiX AI Verified Client Builds and Audits",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Client Case Studies & Verified Deployment Audits | DestiX AI",
+    title: "Client Builds & Verified Systems Proof | DestiX AI",
     description:
-      "Real enterprise deployments and unscripted commercial outcomes. Verified metrics across real estate, hospitality, and web architecture.",
+      "Live client builds (acpdubai.com, birchstays.com, ayanawoods.com) alongside NDA voice and automation systems.",
     images: ["https://ayush.company/opengraph-image.png"],
     creator: "@ayushmeena",
   },
