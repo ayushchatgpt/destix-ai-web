@@ -27,7 +27,7 @@ Would you be open to a 15-minute sync with our Principal Architect, Ayush Meena?
 
 Best regards,
 DestiX AI Architecture Desk
-ayushmeenadestixai@gmail.com
+destix@ayush.company
 ```
 
 ---
@@ -52,7 +52,7 @@ Let us know if you'd like to review the draft or chat with Ayush Meena.
 
 Best,
 DestiX AI Engineering Team
-ayushmeenadestixai@gmail.com
+destix@ayush.company
 ```
 
 ---
@@ -78,7 +78,7 @@ Are you available for a brief conversation on how we can highlight Groq’s impa
 Best regards,
 Ayush Meena
 Principal AI Systems Architect, DestiX AI
-ayushmeenadestixai@gmail.com
+destix@ayush.company
 ```
 
 ---
@@ -103,7 +103,7 @@ Can we share the workflow JSON and writeup with your community team?
 
 Warm regards,
 DestiX AI Workflow Engineering
-ayushmeenadestixai@gmail.com
+destix@ayush.company
 ```
 
 ---
@@ -131,7 +131,7 @@ Looking forward to connecting!
 Best,
 Ayush Meena
 DestiX AI (Connaught Place, New Delhi)
-ayushmeenadestixai@gmail.com
+destix@ayush.company
 ```
 
 ---
@@ -157,5 +157,5 @@ Who is the best contact on your partner team to coordinate?
 Best regards,
 Ayush Meena
 Principal Architect, DestiX AI
-ayushmeenadestixai@gmail.com
+destix@ayush.company
 ```

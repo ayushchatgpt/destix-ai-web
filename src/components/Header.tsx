@@ -24,7 +24,8 @@ export function Header({ onOpenBooking }: HeaderProps) {
   }, []);
 
   const navLinks = [
-    { name: "Services", href: "/operating-system", isPill: false },
+    { name: "Voice Agents", href: "/voice-agents", isPill: false },
+    { name: "AI Automation", href: "/operating-system", isPill: false },
     { name: "Locations", href: "/locations", isPill: false },
     { name: "Case Studies", href: "/case-studies", isPill: false },
     { name: "AEO & GEO", href: "/aeo", isPill: true },
@@ -91,7 +92,7 @@ export function Header({ onOpenBooking }: HeaderProps) {
           </Link>
 
           {/* Center Widely Tracked Single-Row Navigation */}
-          <div className="hidden lg:flex items-center gap-6 xl:gap-7 text-[12px] font-['JetBrains_Mono'] uppercase tracking-[0.08em] text-[#55514B]">
+          <div className="hidden lg:flex items-center gap-4 xl:gap-6 text-[11px] xl:text-[12px] font-['JetBrains_Mono'] uppercase tracking-[0.07em] text-[#55514B]">
             {navLinks.map((link) => {
               const isActive = pathname === link.href;
               if (link.isPill) {

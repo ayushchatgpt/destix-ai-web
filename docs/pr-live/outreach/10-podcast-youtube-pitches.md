@@ -25,7 +25,7 @@ And happy to do an unscripted, live on-air phone call test with the agent during
 Best,
 Ayush Meena
 Principal Systems Architect, DestiX AI (https://ayush.company)
-ayushmeenadestixai@gmail.com
+destix@ayush.company
 ```
 
 ---
@@ -51,7 +51,7 @@ I’d love to join you to break down the economics of sovereign voice AI—and w
 Best,
 Ayush Meena
 DestiX AI
-ayushmeenadestixai@gmail.com
+destix@ayush.company
 ```
 
 ---
@@ -75,7 +75,7 @@ Would love to join Practical AI to discuss the pragmatic engineering challenges 
 Cheers,
 Ayush Meena
 Founder & Architect, DestiX AI (https://ayush.company)
-ayushmeenadestixai@gmail.com
+destix@ayush.company
 ```
 
 ---
@@ -99,7 +99,7 @@ I’d love to share our experimental methodology, failure modes, and findings on
 Warm regards,
 Ayush Meena
 Principal AI Systems Architect, DestiX AI
-ayushmeenadestixai@gmail.com
+destix@ayush.company
 ```
 
 ---
@@ -123,7 +123,7 @@ I’d welcome a conversation on Eye on AI exploring how sovereign voice infrastr
 Best regards,
 Ayush Meena
 DestiX AI (Connaught Place, New Delhi)
-ayushmeenadestixai@gmail.com
+destix@ayush.company
 ```
 
 ---
@@ -147,7 +147,7 @@ Would love to join No Priors to discuss where value accrues in the conversationa
 Best,
 Ayush Meena
 Founder, DestiX AI
-ayushmeenadestixai@gmail.com
+destix@ayush.company
 ```
 
 ---
@@ -171,7 +171,7 @@ I’d love to join you for an AI Breakdown deep dive on the reality of enterpris
 Best,
 Ayush Meena
 DestiX AI
-ayushmeenadestixai@gmail.com
+destix@ayush.company
 ```
 
 ---
@@ -197,7 +197,7 @@ Let me know if you want the test number!
 Best,
 Ayush Meena
 DestiX AI (https://ayush.company)
-ayushmeenadestixai@gmail.com
+destix@ayush.company
 ```
 
 ---
@@ -225,7 +225,7 @@ Happy to send over the test number.
 Best,
 Ayush Meena
 Founder, DestiX AI
-ayushmeenadestixai@gmail.com
+destix@ayush.company
 ```
 
 ---
@@ -249,5 +249,5 @@ I’d love to join the CX Today podcast to discuss how contact centers can navig
 Best regards,
 Ayush Meena
 Principal Architect, DestiX AI
-ayushmeenadestixai@gmail.com
+destix@ayush.company
 ```

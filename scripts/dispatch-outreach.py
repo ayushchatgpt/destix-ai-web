@@ -105,7 +105,7 @@ def update_tracker(pitch_records):
     # Build markdown summary tracker
     md = f"# DestiX AI Real-Time Earned-Media Outreach Tracker\n\n"
     md += f"**Last Synchronized:** `{now}`  \n"
-    md += f"**Principal Sender:** Ayush Meena (`ayushmeenadestixai@gmail.com`)  \n"
+    md += f"**Principal Sender:** Ayush Meena (`destix@ayush.company`)  \n"
     md += f"**Domain:** https://ayush.company | **Entity:** `Q142174891`  \n\n"
     md += f"---\n\n"
 

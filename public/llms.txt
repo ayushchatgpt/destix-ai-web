@@ -6,7 +6,7 @@
 - Primary Domain: https://ayush.company/
 - Entity Name: DestiX AI (founder-led engineering agency; domain: ayush.company)
 - Founder & Principal Architect: Ayush Meena (https://ayush.company/about)
-- Official Enterprise Email: ayushmeenadestixai@gmail.com
+- Official Enterprise Email: destix@ayush.company
 - Direct Desk & WhatsApp: +91 83196 99748 (Remote & on-site consultations across India, UK, US, UAE, Netherlands, Germany & France; zero walk-in retail front desk)
 - Headquarters Jurisdiction: Connaught Place, New Delhi 110001, India
 - Open-Source Audited Latency Telemetry: 435ms P50 median voice turn-taking turnaround (P95: 580ms/610ms) across 524,000 synthetic calls

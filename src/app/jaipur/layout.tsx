@@ -1,7 +1,7 @@
 ﻿import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "AI Automation & Voice Services in Jaipur & Rajasthan | DestiX AI",
+  title: "AI Automation & Voice Agent Agency in Jaipur & Rajasthan | DestiX AI",
   description:
     "Deploy enterprise autonomous AI voice agents in Jaipur and Rajasthan with DestiX AI. Purpose-built for luxury heritage hospitality, gemstone export houses, and aesthetic clinics. Audited 435ms P50 latency, sub-45s speed-to-lead outbound dialing, and 100% compliant TRAI DLT 140/160 series carrier routing on Airtel & Tata PRI lines.",
   alternates: {
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   },
   keywords: [
     "ai voice agent jaipur",
-    "AI Automation & Voice Services in jaipur",
+    "AI Automation & Voice Agent Agency in jaipur",
     "ai voice agent rajasthan",
     "hospitality ai voice agent jaipur",
     "luxury hotel ai caller jaipur",
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     "enterprise voice ai rajasthan",
   ],
   openGraph: {
-    title: "AI Automation & Voice Services in Jaipur & Rajasthan | DestiX AI",
+    title: "AI Automation & Voice Agent Agency in Jaipur & Rajasthan | DestiX AI",
     description:
       "Enterprise autonomous AI voice telephony for heritage hotels, export houses, and healthcare clinics across Jaipur and Rajasthan. Audited 435ms P50 latency and English/Hindi dialect support.",
     url: "https://ayush.company/jaipur",
@@ -58,7 +58,7 @@ export default function Layout({
                   "@id": "https://ayush.company/#organization",
                   "name": "DestiX AI",
                   "url": "https://ayush.company",
-                  "email": "ayushmeenadestixai@gmail.com",
+                  "email": "destix@ayush.company",
                   "telephone": "+918319699748",
                   "address": {
                     "@type": "PostalAddress",

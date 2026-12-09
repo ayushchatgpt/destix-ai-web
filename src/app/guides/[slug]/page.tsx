@@ -74,7 +74,7 @@ export default async function DynamicGuidePage({
           "name": "Ayush Meena",
           "jobTitle": "Principal AI Systems Architect",
           "url": "https://ayush.company/about",
-          "email": "ayushmeenadestixai@gmail.com",
+          "email": "ayush@ayush.company",
           "sameAs": [
             "https://www.linkedin.com/in/ayush-meena-065a89380/",
             "https://github.com/ayushchatgpt",

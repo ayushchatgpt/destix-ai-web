@@ -28,7 +28,7 @@ Would this suit AIM as a contributed technical feature or engineering exclusive?
 Best,
 Ayush Meena
 Principal AI Systems Architect, DestiX AI (Connaught Place, New Delhi)
-ayushmeenadestixai@gmail.com
+destix@ayush.company
 ```
 
 ### 2. Inc42
@@ -50,7 +50,7 @@ Would you be open to a 10-minute briefing on the shift from SaaS arbitrage to so
 Best,
 Ayush Meena
 Founder, DestiX AI
-ayushmeenadestixai@gmail.com
+destix@ayush.company
 ```
 
 ### 3. YourStory
@@ -72,7 +72,7 @@ I’d love to share our founder journey and how Indian engineering talent is bui
 Best regards,
 Ayush Meena
 Founder & Principal Systems Architect, DestiX AI
-ayushmeenadestixai@gmail.com
+destix@ayush.company
 ```
 
 ### 4. The Economic Times (ET Prime / Tech)
@@ -94,7 +94,7 @@ Available for a quick phone briefing or background commentary.
 Best,
 Ayush Meena
 DestiX AI, New Delhi
-ayushmeenadestixai@gmail.com
+destix@ayush.company
 ```
 
 ### 5. Mint (Livemint Tech / Corporate)
@@ -116,7 +116,7 @@ Would your enterprise desk be interested in an exclusive interview or guest op-e
 Best,
 Ayush Meena
 DestiX AI
-ayushmeenadestixai@gmail.com
+destix@ayush.company
 ```
 
 ### 6. Business Standard
@@ -138,7 +138,7 @@ Happy to provide a full briefing or executive quote.
 Best,
 Ayush Meena
 Principal Systems Architect, DestiX AI
-ayushmeenadestixai@gmail.com
+destix@ayush.company
 ```
 
 ### 7. MediaNama
@@ -160,7 +160,7 @@ Would you be interested in a contributed piece exploring the technical and legal
 Warm regards,
 Ayush Meena
 DestiX AI (Connaught Place, New Delhi)
-ayushmeenadestixai@gmail.com
+destix@ayush.company
 ```
 
 ---
@@ -186,7 +186,7 @@ Would this be of interest for Arabian Business Opinion or Tech/Real Estate?
 Best regards,
 Ayush Meena
 Founder, DestiX AI
-ayushmeenadestixai@gmail.com
+destix@ayush.company
 ```
 
 ### 9. Gulf News (Business & Technology)
@@ -210,7 +210,7 @@ Available for a 10-minute briefing on voice AI telecom infrastructure in the GCC
 Best,
 Ayush Meena
 DestiX AI
-ayushmeenadestixai@gmail.com
+destix@ayush.company
 ```
 
 ### 10. The National (UAE Business / Tech)
@@ -232,7 +232,7 @@ Would you be open to an interview or feature on data sovereignty in GCC enterpri
 Warm regards,
 Ayush Meena
 Principal AI Systems Architect, DestiX AI
-ayushmeenadestixai@gmail.com
+destix@ayush.company
 ```
 
 ### 11. Zawya (Refinitiv / LSEG)
@@ -254,7 +254,7 @@ We can provide verified data and commentary on commercial AI adoption in GCC rea
 Best regards,
 Ayush Meena
 DestiX AI
-ayushmeenadestixai@gmail.com
+destix@ayush.company
 ```
 
 ### 12. Khaleej Times (Business)
@@ -278,7 +278,7 @@ Happy to share exclusive data on AI speed-to-lead metrics in the UAE.
 Best,
 Ayush Meena
 DestiX AI
-ayushmeenadestixai@gmail.com
+destix@ayush.company
 ```
 
 ### 13. TechRadar Middle East
@@ -300,7 +300,7 @@ Would you be interested in covering the technical architecture or reviewing our 
 Best,
 Ayush Meena
 Principal Systems Architect, DestiX AI
-ayushmeenadestixai@gmail.com
+destix@ayush.company
 ```
 
 ---
@@ -328,7 +328,7 @@ Up for an interview or technical briefing?
 Best,
 Ayush Meena
 Principal Architect, DestiX AI
-ayushmeenadestixai@gmail.com
+destix@ayush.company
 ```
 
 ### 15. Tech.eu
@@ -352,7 +352,7 @@ Would love to discuss this for a Tech.eu infrastructure piece.
 Best regards,
 Ayush Meena
 Founder, DestiX AI
-ayushmeenadestixai@gmail.com
+destix@ayush.company
 ```
 
 ### 16. TechRadar Pro UK
@@ -376,7 +376,7 @@ Would this suit TechRadar Pro as an executive byline? Ready to send immediately.
 Best,
 Ayush Meena
 Principal AI Systems Architect, DestiX AI
-ayushmeenadestixai@gmail.com
+destix@ayush.company
 ```
 
 ### 17. The Register
@@ -398,7 +398,7 @@ Thought your sysadmin and network plumbing readers might enjoy tearing into the 
 Cheers,
 Ayush Meena
 DestiX AI
-ayushmeenadestixai@gmail.com
+destix@ayush.company
 ```
 
 ### 18. Property Week (UK PropTech)
@@ -422,7 +422,7 @@ Would you be open to an interview on how AI speed-to-lead is transforming UK res
 Best regards,
 Ayush Meena
 DestiX AI
-ayushmeenadestixai@gmail.com
+destix@ayush.company
 ```
 
 ### 19. Evening Standard (London Tech & Business)
@@ -446,7 +446,7 @@ Available for a demo or interview on London’s adoption of autonomous voice AI.
 Best,
 Ayush Meena
 Principal Systems Architect, DestiX AI
-ayushmeenadestixai@gmail.com
+destix@ayush.company
 ```
 
 ---
@@ -472,7 +472,7 @@ Would this be a great fit for Inman Opinion/Tech? Draft is complete and ready.
 Best,
 Ayush Meena
 Principal AI Systems Architect, DestiX AI
-ayushmeenadestixai@gmail.com
+destix@ayush.company
 ```
 
 ### 21. VentureBeat (AI / Enterprise)
@@ -494,7 +494,7 @@ Would your enterprise AI beat be interested in an exclusive deep dive on low-lat
 Best,
 Ayush Meena
 DestiX AI
-ayushmeenadestixai@gmail.com
+destix@ayush.company
 ```
 
 ### 22. TechCrunch (Enterprise)
@@ -518,7 +518,7 @@ Open to a brief chat on how the unit economics of enterprise voice are shifting.
 Best,
 Ayush Meena
 Founder, DestiX AI
-ayushmeenadestixai@gmail.com
+destix@ayush.company
 ```
 
 ### 23. The Information
@@ -540,7 +540,7 @@ Available for background commentary on enterprise voice AI unit economics.
 Best,
 Ayush Meena
 DestiX AI
-ayushmeenadestixai@gmail.com
+destix@ayush.company
 ```
 
 ### 24. Healthcare IT News (US)
@@ -562,7 +562,7 @@ Would you be interested in an interview on sovereign AI voice infrastructure in 
 Warm regards,
 Ayush Meena
 Principal Systems Architect, DestiX AI
-ayushmeenadestixai@gmail.com
+destix@ayush.company
 ```
 
 ### 25. Commercial Observer (US PropTech / NYC / Miami)
@@ -586,7 +586,7 @@ Happy to provide broker quotes and commercial data for an upcoming PropTech piec
 Best,
 Ayush Meena
 DestiX AI
-ayushmeenadestixai@gmail.com
+destix@ayush.company
 ```
 
 ### 26. The Real Deal (NYC / Miami Real Estate)
@@ -608,7 +608,7 @@ Available for a quick phone briefing or demo.
 Best regards,
 Ayush Meena
 Founder & Principal Architect, DestiX AI
-ayushmeenadestixai@gmail.com
+destix@ayush.company
 ```
 
 ### 27. Silicon Valley Business Journal
@@ -630,7 +630,7 @@ Would love to share insights on how the enterprise AI procurement model is evolv
 Best,
 Ayush Meena
 DestiX AI
-ayushmeenadestixai@gmail.com
+destix@ayush.company
 ```
 
 ---
@@ -656,7 +656,7 @@ Seriez-vous intéressés par la publication de cette tribune dans vos colonnes ?
 Bien cordialement,
 Ayush Meena
 Architecte Systèmes IA & Fondateur, DestiX AI
-ayushmeenadestixai@gmail.com
+destix@ayush.company
 ```
 
 ### 29. Maddyness (France / UK Tech)
@@ -678,7 +678,7 @@ Seriez-vous disponibles pour échanger sur cette transition vers la souverainet�
 Bien à vous,
 Ayush Meena
 DestiX AI
-ayushmeenadestixai@gmail.com
+destix@ayush.company
 ```
 
 ### 30. Les Echos (Tech & Innovation)
@@ -700,7 +700,7 @@ Disponible pour un entretien ou des éléments de décryptage exclusifs.
 Cordialement,
 Ayush Meena
 Fondateur, DestiX AI
-ayushmeenadestixai@gmail.com
+destix@ayush.company
 ```
 
 ### 31. Handelsblatt (Germany Tech & Enterprise)
@@ -724,7 +724,7 @@ Ich freue mich auf Ihre Rückmeldung.
 Mit freundlichen Grüßen,
 Ayush Meena
 Principal AI Systems Architect, DestiX AI
-ayushmeenadestixai@gmail.com
+destix@ayush.company
 ```
 
 ### 32. Gründerszene (Germany Startups & Tech)
@@ -746,7 +746,7 @@ Hätten Sie Interesse an einem Interview oder Hintergrundgespräch über die Evo
 Beste Grüße,
 Ayush Meena
 DestiX AI
-ayushmeenadestixai@gmail.com
+destix@ayush.company
 ```
 
 ### 33. Silicon Canals (Benelux & European Scaleups)
@@ -770,7 +770,7 @@ Would you be open to featuring this infrastructure breakthrough?
 Best regards,
 Ayush Meena
 Principal Systems Architect, DestiX AI
-ayushmeenadestixai@gmail.com
+destix@ayush.company
 ```
 
 ### 34. CX Today (Global Customer Experience)
@@ -792,5 +792,5 @@ Would this suit CX Today as an expert contributed feature? Draft is complete and
 Best regards,
 Ayush Meena
 Founder & Principal AI Systems Architect, DestiX AI
-ayushmeenadestixai@gmail.com
+destix@ayush.company
 ```

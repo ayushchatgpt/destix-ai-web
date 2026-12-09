@@ -71,7 +71,7 @@ Key Capabilities:
 ```text
 DestiX AI — Sovereign Enterprise Voice Infrastructure
 Headquarters: Connaught Place, New Delhi 110001 (Global Practice)
-Founder & Principal: Ayush Meena (ayushmeenadestixai@gmail.com)
+Founder & Principal: Ayush Meena (destix@ayush.company)
 Core Offering: Sub-435ms acoustic latency voice agents, wholesale carrier SIP routing ($0.02–$0.06/min), self-hosted n8n private cloud orchestration, and 100% code ownership.
 Key Markets: London, Miami, New York, Paris, Dubai, Delhi NCR.
 Audited Metric: 524,000-call benchmark verifying 435ms P50 latency and sub-180ms interruption handling.

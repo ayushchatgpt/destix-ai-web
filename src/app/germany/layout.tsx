@@ -32,7 +32,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
       <JsonLdGraph
         pageUrl={`https://ayush.company${profile.slug}`}
         pageTitle={profile.title}
-        serviceName="AI Automation & Voice Services in Germany"
+        serviceName="AI Automation & Voice Agent Agency in Germany"
         serviceDescription={profile.directSummary}
         areaServed={[
           { type: "Country", name: "Germany" },

@@ -1,14 +1,14 @@
 ﻿import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "AI Automation & Voice Services in France | DestiX AI",
+  title: "AI Automation & Voice Agent Agency in France | DestiX AI",
   description:
     "Déployez les agents vocaux IA leaders en France avec DestiX AI. Téléphonie d'entreprise souveraine, latence acoustique 435ms P50 (sub-500ms), numéros français +33, interconnects SIP sécurisés et conformité stricte RGPD / AI Act européen.",
   alternates: {
     canonical: "https://ayush.company/france",
   },
   openGraph: {
-    title: "AI Automation & Voice Services in France | DestiX AI",
+    title: "AI Automation & Voice Agent Agency in France | DestiX AI",
     description:
       "Déployez les agents vocaux IA leaders en France avec DestiX AI. Téléphonie d'entreprise souveraine, latence acoustique 435ms P50 (sub-500ms), numéros français +33, interconnects SIP sécurisés et conformité stricte RGPD / AI Act européen.",
     url: "https://ayush.company/france",
@@ -41,7 +41,7 @@ export default function Layout({
         "@id": "https://ayush.company/#organization",
         "name": "DestiX AI",
         "url": "https://ayush.company",
-        "email": "ayushmeenadestixai@gmail.com",
+        "email": "destix@ayush.company",
         "telephone": "+918319699748",
         "address": {
           "@type": "PostalAddress",

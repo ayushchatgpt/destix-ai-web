@@ -84,13 +84,13 @@ export function buildRootGraph() {
         "contactPoint": [
           {
             "@type": "ContactPoint",
-            "email": "ayushmeenadestixai@gmail.com",
+            "email": "destix@ayush.company",
             "contactType": "sales",
             "availableLanguage": ["English", "Hindi"]
           },
           {
             "@type": "ContactPoint",
-            "email": "ayushmeenadestixai@gmail.com",
+            "email": "destix@ayush.company",
             "contactType": "technical support",
             "availableLanguage": ["English", "Hindi"]
           }
@@ -121,7 +121,7 @@ export function buildRootGraph() {
         "url": BASE_URL,
         "description":
           "Carrier-grade AI voice agents, sub-435ms voice parity, private n8n workflow clusters, and 3D WebGL spatial storefronts for high-ticket real estate and enterprise operations.",
-        "email": "ayushmeenadestixai@gmail.com",
+        "email": "destix@ayush.company",
         "priceRange": "$2,000 - $$$$",
         "currenciesAccepted": "USD, EUR, GBP, AED, INR, CAD, AUD",
         "address": {

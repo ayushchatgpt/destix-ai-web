@@ -119,7 +119,7 @@ The raw dataset and test harness are openly reproducible on GitHub. Would your r
 Best,
 Ayush Meena
 Principal AI Systems Architect, DestiX AI
-ayushmeenadestixai@gmail.com | ayush.company
+destix@ayush.company | ayush.company
 ```
 
 *1-Line Follow-Up (Day 4):*  
@@ -150,7 +150,7 @@ I can share the exact operational before/after metrics and audio transcripts of 
 Best,
 Ayush Meena
 Principal, DestiX AI
-ayushmeenadestixai@gmail.com | ayush.company
+destix@ayush.company | ayush.company
 ```
 
 *1-Line Follow-Up (Day 4):*  
@@ -178,7 +178,7 @@ Could I contribute a data-backed column on how sub-45s voice telephony is reshap
 Best,
 Ayush Meena
 Founder & Principal Architect, DestiX AI
-ayush.company | ayushmeenadestixai@gmail.com
+ayush.company | destix@ayush.company
 ```
 
 *1-Line Follow-Up (Day 4):*  
@@ -205,7 +205,7 @@ Would your team be interested in publishing a technical case study or developer 
 Best,
 Ayush Meena
 Principal Architect, DestiX AI
-ayushmeenadestixai@gmail.com
+destix@ayush.company
 ```
 
 *1-Line Follow-Up (Day 4):*  
@@ -235,7 +235,7 @@ Would this contrarian perspective resonate with your executive readership?
 Best,
 Ayush Meena
 Principal Systems Architect, DestiX AI
-ayushmeenadestixai@gmail.com
+destix@ayush.company
 ```
 
 *1-Line Follow-Up (Day 4):*  
@@ -263,7 +263,7 @@ No PR fluff—just pure systems architecture and live audio telemetry. Would thi
 Best,
 Ayush Meena
 Principal AI Systems Architect, DestiX AI
-ayush.company | ayushmeenadestixai@gmail.com
+ayush.company | destix@ayush.company
 ```
 
 *1-Line Follow-Up (Day 4):*  

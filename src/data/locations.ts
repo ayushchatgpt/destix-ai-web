@@ -50,8 +50,8 @@ export const CANONICAL_LOCATIONS_REGISTRY: Record<string, CanonicalLocationMeta>
   delhi: {
     slug: "/delhi",
     locationName: "Delhi NCR",
-    title: "AI Automation & Voice Services in Delhi NCR | DestiX AI",
-    h1: "AI Automation & Voice Services in",
+    title: "AI Automation & Voice Agent Agency in Delhi NCR | DestiX AI",
+    h1: "AI Automation & Voice Agent Agency in",
     h1Highlight: "Delhi NCR.",
     directSummary:
       "DestiX AI builds production AI workflow automation, sub-500ms voice agents, WhatsApp Cloud API systems, and Next.js digital platforms in Delhi NCR. Headquartered in Connaught Place, New Delhi (+91-11 / +91-124), every build runs in client-owned VPC infrastructure with TRAI DLT 140/160 compliance and audited 435ms median latency.",
@@ -69,8 +69,8 @@ export const CANONICAL_LOCATIONS_REGISTRY: Record<string, CanonicalLocationMeta>
   gurugram: {
     slug: "/gurugram",
     locationName: "Gurugram & Haryana",
-    title: "AI Automation & Voice Services in Gurugram & Haryana | DestiX AI",
-    h1: "AI Automation & Voice Services in",
+    title: "AI Automation & Voice Agent Agency in Gurugram & Haryana | DestiX AI",
+    h1: "AI Automation & Voice Agent Agency in",
     h1Highlight: "Gurugram & Haryana.",
     directSummary:
       "DestiX AI engineers enterprise AI automation and sub-500ms voice telephony for Cyber City, Golf Course Road, Sohna Road, and Faridabad. Systems connect n8n pipelines, CRM calendars, WhatsApp Business API, and +91-124 PRI trunks under HRERA and TRAI DLT rules.",
@@ -88,8 +88,8 @@ export const CANONICAL_LOCATIONS_REGISTRY: Record<string, CanonicalLocationMeta>
   noida: {
     slug: "/noida",
     locationName: "Noida & Uttar Pradesh",
-    title: "AI Automation & Voice Services in Noida & Uttar Pradesh | DestiX AI",
-    h1: "AI Automation & Voice Services in",
+    title: "AI Automation & Voice Agent Agency in Noida & Uttar Pradesh | DestiX AI",
+    h1: "AI Automation & Voice Agent Agency in",
     h1Highlight: "Noida & Uttar Pradesh.",
     directSummary:
       "DestiX AI delivers AI workflow orchestration, bilingual Hindi/English voice agents, and WhatsApp lead automation across Noida Sector 62, Noida Expressway, Sector 150, and Greater Noida, operating on local +91-120 SIP trunks with UP-RERA and HubSpot/Zoho integration.",
@@ -107,8 +107,8 @@ export const CANONICAL_LOCATIONS_REGISTRY: Record<string, CanonicalLocationMeta>
   mumbai: {
     slug: "/mumbai",
     locationName: "Mumbai & Maharashtra",
-    title: "AI Automation & Voice Services in Mumbai & Maharashtra | DestiX AI",
-    h1: "AI Automation & Voice Services in",
+    title: "AI Automation & Voice Agent Agency in Mumbai & Maharashtra | DestiX AI",
+    h1: "AI Automation & Voice Agent Agency in",
     h1Highlight: "Mumbai & Maharashtra.",
     directSummary:
       "DestiX AI architects sovereign AI workflow automation and low-latency voice agents for Bandra Kurla Complex (BKC), Worli, Lower Parel, and Thane. Hosted in AWS Mumbai (ap-south-1) on +91-22 PRI trunks with Marathi, Hindi, and English fluency under MahaRERA and RBI guidelines.",
@@ -126,8 +126,8 @@ export const CANONICAL_LOCATIONS_REGISTRY: Record<string, CanonicalLocationMeta>
   pune: {
     slug: "/pune",
     locationName: "Pune & Western Maharashtra",
-    title: "AI Automation & Voice Services in Pune & Maharashtra | DestiX AI",
-    h1: "AI Automation & Voice Services in",
+    title: "AI Automation & Voice Agent Agency in Pune & Maharashtra | DestiX AI",
+    h1: "AI Automation & Voice Agent Agency in",
     h1Highlight: "Pune & Maharashtra.",
     directSummary:
       "DestiX AI builds n8n CRM pipelines, autonomous outbound voice systems, and custom web applications for Hinjawadi SaaS companies, Baner/Kharadi real estate developers, and Chakan industrial B2B operators on local +91-20 SIP lines.",
@@ -145,8 +145,8 @@ export const CANONICAL_LOCATIONS_REGISTRY: Record<string, CanonicalLocationMeta>
   bengaluru: {
     slug: "/bengaluru",
     locationName: "Bengaluru & Karnataka",
-    title: "AI Automation & Voice Services in Bengaluru & Karnataka | DestiX AI",
-    h1: "AI Automation & Voice Services in",
+    title: "AI Automation & Voice Agent Agency in Bengaluru & Karnataka | DestiX AI",
+    h1: "AI Automation & Voice Agent Agency in",
     h1Highlight: "Bengaluru & Karnataka.",
     directSummary:
       "DestiX AI engineers self-hosted n8n automations, Shopify D2C COD confirmation voice agents, SaaS demo schedulers, and fintech KYC verification pipelines for Koramangala, Indiranagar, and Whitefield teams over Exotel and Airtel +91-80 SIP interconnects.",
@@ -164,8 +164,8 @@ export const CANONICAL_LOCATIONS_REGISTRY: Record<string, CanonicalLocationMeta>
   hyderabad: {
     slug: "/hyderabad",
     locationName: "Hyderabad & Telangana",
-    title: "AI Automation & Voice Services in Hyderabad & Telangana | DestiX AI",
-    h1: "AI Automation & Voice Services in",
+    title: "AI Automation & Voice Agent Agency in Hyderabad & Telangana | DestiX AI",
+    h1: "AI Automation & Voice Agent Agency in",
     h1Highlight: "Hyderabad & Telangana.",
     directSummary:
       "DestiX AI deploys private VPC n8n automation, SaaS qualification voice agents, and healthcare scheduling systems across HITEC City, Gachibowli, and Financial District using AWS Hyderabad (ap-south-2) compute and +91-40 telecom lines.",
@@ -183,8 +183,8 @@ export const CANONICAL_LOCATIONS_REGISTRY: Record<string, CanonicalLocationMeta>
   chennai: {
     slug: "/chennai",
     locationName: "Chennai & Tamil Nadu",
-    title: "AI Automation & Voice Services in Chennai & Tamil Nadu | DestiX AI",
-    h1: "AI Automation & Voice Services in",
+    title: "AI Automation & Voice Agent Agency in Chennai & Tamil Nadu | DestiX AI",
+    h1: "AI Automation & Voice Agent Agency in",
     h1Highlight: "Chennai & Tamil Nadu.",
     directSummary:
       "DestiX AI architects Tamil/Tanglish/English AI voice systems, WhatsApp logistics coordination, and CRM workflow automation for OMR SaaS corridors, Guindy enterprises, and Sriperumbudur industrial hubs over +91-44 SIP trunks.",
@@ -202,8 +202,8 @@ export const CANONICAL_LOCATIONS_REGISTRY: Record<string, CanonicalLocationMeta>
   chandigarh: {
     slug: "/chandigarh",
     locationName: "Chandigarh & Tricity",
-    title: "AI Automation & Voice Services in Chandigarh & Tricity | DestiX AI",
-    h1: "AI Automation & Voice Services in",
+    title: "AI Automation & Voice Agent Agency in Chandigarh & Tricity | DestiX AI",
+    h1: "AI Automation & Voice Agent Agency in",
     h1Highlight: "Chandigarh & Tricity.",
     directSummary:
       "DestiX AI builds trilingual Punjabi, Hindi, and English AI voice qualification, CRM automation, and NRI inquiry capture systems across Chandigarh, Mohali IT City, and Panchkula on verified +91-172 telecom trunks.",
@@ -221,8 +221,8 @@ export const CANONICAL_LOCATIONS_REGISTRY: Record<string, CanonicalLocationMeta>
   jaipur: {
     slug: "/jaipur",
     locationName: "Jaipur & Rajasthan",
-    title: "AI Automation & Voice Services in Jaipur & Rajasthan | DestiX AI",
-    h1: "AI Automation & Voice Services in",
+    title: "AI Automation & Voice Agent Agency in Jaipur & Rajasthan | DestiX AI",
+    h1: "AI Automation & Voice Agent Agency in",
     h1Highlight: "Jaipur & Rajasthan.",
     directSummary:
       "DestiX AI delivers bilingual concierge voice systems, hospitality WhatsApp automation, and export/D2C n8n CRM integrations for heritage resorts, luxury real estate, and Sitapura B2B operators across Jaipur and Rajasthan.",
@@ -240,8 +240,8 @@ export const CANONICAL_LOCATIONS_REGISTRY: Record<string, CanonicalLocationMeta>
   lucknow: {
     slug: "/lucknow",
     locationName: "Lucknow & Uttar Pradesh",
-    title: "AI Automation & Voice Services in Lucknow & UP | DestiX AI",
-    h1: "AI Automation & Voice Services in",
+    title: "AI Automation & Voice Agent Agency in Lucknow & UP | DestiX AI",
+    h1: "AI Automation & Voice Agent Agency in",
     h1Highlight: "Lucknow & UP.",
     directSummary:
       "DestiX AI engineers formal Hindustani, Hindi, and English voice receptionists, patient booking automation, and CRM workflows across Gomti Nagar, Hazratganj, and Kanpur/UP commercial corridors on +91-522 lines.",
@@ -259,8 +259,8 @@ export const CANONICAL_LOCATIONS_REGISTRY: Record<string, CanonicalLocationMeta>
   gujarat: {
     slug: "/gujarat",
     locationName: "Gujarat (Ahmedabad, GIFT City & Surat)",
-    title: "AI Automation & Voice Services in Gujarat (Ahmedabad, GIFT City & Surat) | DestiX AI",
-    h1: "AI Automation & Voice Services in",
+    title: "AI Automation & Voice Agent Agency in Gujarat (Ahmedabad, GIFT City & Surat) | DestiX AI",
+    h1: "AI Automation & Voice Agent Agency in",
     h1Highlight: "Gujarat.",
     directSummary:
       "DestiX AI builds sovereign n8n workflow automation, Gujarati/Hindi/English AI voice agents, WhatsApp B2B catalogs, and Next.js platforms across Ahmedabad (SG Highway & Prahlad Nagar), GIFT City IFSC fintech desks, Surat diamond/textile corridors, and Vadodara industrial operations.",
@@ -278,8 +278,8 @@ export const CANONICAL_LOCATIONS_REGISTRY: Record<string, CanonicalLocationMeta>
   "northeast-india": {
     slug: "/northeast-india",
     locationName: "Northeast India (Guwahati & Shillong)",
-    title: "AI Automation & Voice Services in Northeast India (Guwahati & Shillong) | DestiX AI",
-    h1: "AI Automation & Voice Services in",
+    title: "AI Automation & Voice Agent Agency in Northeast India (Guwahati & Shillong) | DestiX AI",
+    h1: "AI Automation & Voice Agent Agency in",
     h1Highlight: "Northeast India.",
     directSummary:
       "DestiX AI deploys 24/7 multilingual AI voice receptionists, WhatsApp booking flows, and n8n/CRM automation for Guwahati commercial centers, Kaziranga/Shillong hospitality groups, regional hospital networks, and Siliguri-Northeast logistics corridors on +91-361 SIP lines.",
@@ -297,8 +297,8 @@ export const CANONICAL_LOCATIONS_REGISTRY: Record<string, CanonicalLocationMeta>
   "north-india": {
     slug: "/north-india",
     locationName: "North India",
-    title: "AI Automation & Voice Services in North India | DestiX AI",
-    h1: "AI Automation & Voice Services in",
+    title: "AI Automation & Voice Agent Agency in North India | DestiX AI",
+    h1: "AI Automation & Voice Agent Agency in",
     h1Highlight: "North India.",
     directSummary:
       "DestiX AI serves multi-city enterprises across Delhi NCR, Gurugram, Noida, Chandigarh, Jaipur, and Lucknow with unified n8n automation, multilingual Hindi/Hinglish/Punjabi voice telephony, WhatsApp dispatch, and technical AEO.",
@@ -316,8 +316,8 @@ export const CANONICAL_LOCATIONS_REGISTRY: Record<string, CanonicalLocationMeta>
   india: {
     slug: "/india",
     locationName: "India",
-    title: "AI Automation & Voice Services in India | DestiX AI",
-    h1: "AI Automation & Voice Services in",
+    title: "AI Automation & Voice Agent Agency in India | DestiX AI",
+    h1: "AI Automation & Voice Agent Agency in",
     h1Highlight: "India.",
     directSummary:
       "DestiX AI is a New Delhi AI automation and voice systems engineering agency building sovereign n8n CRM workflows, sub-500ms TRAI DLT-compliant voice agents, direct WhatsApp Cloud API systems, and technical AEO/GEO across India with AWS Mumbai/Hyderabad hosting.",
@@ -335,8 +335,8 @@ export const CANONICAL_LOCATIONS_REGISTRY: Record<string, CanonicalLocationMeta>
   london: {
     slug: "/london",
     locationName: "London",
-    title: "AI Automation & Voice Services in London | DestiX AI",
-    h1: "AI Automation & Voice Services in",
+    title: "AI Automation & Voice Agent Agency in London | DestiX AI",
+    h1: "AI Automation & Voice Agent Agency in",
     h1Highlight: "London.",
     directSummary:
       "DestiX AI engineers enterprise workflow automation, Ofcom-compliant sub-500ms British voice agents, Rightmove/Zoopla speed-to-lead, and bespoke Next.js platforms for Mayfair wealth desks, Canary Wharf fintech, and Harley Street medical clinics.",
@@ -354,8 +354,8 @@ export const CANONICAL_LOCATIONS_REGISTRY: Record<string, CanonicalLocationMeta>
   uk: {
     slug: "/uk",
     locationName: "United Kingdom",
-    title: "AI Automation & Voice Services in the United Kingdom | DestiX AI",
-    h1: "AI Automation & Voice Services in the",
+    title: "AI Automation & Voice Agent Agency in the United Kingdom | DestiX AI",
+    h1: "AI Automation & Voice Agent Agency in the",
     h1Highlight: "United Kingdom.",
     directSummary:
       "DestiX AI delivers UK GDPR Article 22-aligned workflow automation, private EU/UK-West VPC voice agents (+44 carrier trunks), CRM pipeline automation, and AEO engineering across London, Manchester, Birmingham, and Edinburgh.",
@@ -373,8 +373,8 @@ export const CANONICAL_LOCATIONS_REGISTRY: Record<string, CanonicalLocationMeta>
   "new-york": {
     slug: "/new-york",
     locationName: "New York City",
-    title: "AI Automation & Voice Services in New York City | DestiX AI",
-    h1: "AI Automation & Voice Services in",
+    title: "AI Automation & Voice Agent Agency in New York City | DestiX AI",
+    h1: "AI Automation & Voice Agent Agency in",
     h1Highlight: "New York City.",
     directSummary:
       "DestiX AI builds high-speed CRM/n8n automations, STIR/SHAKEN Level-A attested AI voice systems, and WebGL/Next.js flagships for Manhattan luxury brokerages, wealth managers, and B2B SaaS teams over +1-212 and +1-917 interconnects.",
@@ -392,8 +392,8 @@ export const CANONICAL_LOCATIONS_REGISTRY: Record<string, CanonicalLocationMeta>
   miami: {
     slug: "/miami",
     locationName: "Miami & South Florida",
-    title: "AI Automation & Voice Services in Miami & South Florida | DestiX AI",
-    h1: "AI Automation & Voice Services in",
+    title: "AI Automation & Voice Agent Agency in Miami & South Florida | DestiX AI",
+    h1: "AI Automation & Voice Agent Agency in",
     h1Highlight: "Miami & South Florida.",
     directSummary:
       "DestiX AI deploys bilingual English and Spanish voice agents, WhatsApp investor qualification, and Follow Up Boss CRM automation for Brickell, Coral Gables, and Miami Beach brokerages and elective healthcare clinics on +1-305 trunks.",
@@ -411,8 +411,8 @@ export const CANONICAL_LOCATIONS_REGISTRY: Record<string, CanonicalLocationMeta>
   "los-angeles": {
     slug: "/los-angeles",
     locationName: "Los Angeles",
-    title: "AI Automation & Voice Services in Los Angeles & California | DestiX AI",
-    h1: "AI Automation & Voice Services in",
+    title: "AI Automation & Voice Agent Agency in Los Angeles & California | DestiX AI",
+    h1: "AI Automation & Voice Agent Agency in",
     h1Highlight: "Los Angeles.",
     directSummary:
       "DestiX AI delivers AI automation workflows, CCPA-conscious voice triage, and custom 3D digital flagships for Beverly Hills/Malibu real estate teams, aesthetics clinics, and media production agencies over +1-310 / +1-213 US-West lines.",
@@ -430,8 +430,8 @@ export const CANONICAL_LOCATIONS_REGISTRY: Record<string, CanonicalLocationMeta>
   texas: {
     slug: "/texas",
     locationName: "Texas (Austin, Dallas & Houston)",
-    title: "AI Automation & Voice Services in Texas (Austin, Dallas & Houston) | DestiX AI",
-    h1: "AI Automation & Voice Services in",
+    title: "AI Automation & Voice Agent Agency in Texas (Austin, Dallas & Houston) | DestiX AI",
+    h1: "AI Automation & Voice Agent Agency in",
     h1Highlight: "Texas.",
     directSummary:
       "DestiX AI builds n8n operational workflows, HIPAA-ready clinic pipelines, and outbound/inbound AI voice infrastructure for Austin SaaS, Dallas commercial real estate, and Houston B2B operators across +1-512, +1-214, and +1-713 trunks.",
@@ -449,8 +449,8 @@ export const CANONICAL_LOCATIONS_REGISTRY: Record<string, CanonicalLocationMeta>
   us: {
     slug: "/us",
     locationName: "United States",
-    title: "AI Automation & Voice Services in the United States | DestiX AI",
-    h1: "AI Automation & Voice Services in the",
+    title: "AI Automation & Voice Agent Agency in the United States | DestiX AI",
+    h1: "AI Automation & Voice Agent Agency in the",
     h1Highlight: "United States.",
     directSummary:
       "DestiX AI architects sovereign AI workflow automation, STIR/SHAKEN A-level voice agents, HIPAA-ready clinical pipelines, and technical AEO systems hosted in client AWS US-East/US-West accounts with ~$0.065/min wholesale pass-through rates.",
@@ -468,8 +468,8 @@ export const CANONICAL_LOCATIONS_REGISTRY: Record<string, CanonicalLocationMeta>
   dubai: {
     slug: "/dubai",
     locationName: "Dubai & UAE",
-    title: "AI Automation & Voice Services in Dubai & UAE | DestiX AI",
-    h1: "AI Automation & Voice Services in",
+    title: "AI Automation & Voice Agent Agency in Dubai & UAE | DestiX AI",
+    h1: "AI Automation & Voice Agent Agency in",
     h1Highlight: "Dubai & UAE.",
     directSummary:
       "DestiX AI engineers off-plan investor speed-to-lead, Gulf Arabic & English bilingual AI voice agents, automated WhatsApp portfolio delivery, and 3D WebGL real estate platforms for DIFC, Downtown Dubai, and Palm Jumeirah over +971-4 compliant routes.",
@@ -487,8 +487,8 @@ export const CANONICAL_LOCATIONS_REGISTRY: Record<string, CanonicalLocationMeta>
   paris: {
     slug: "/paris",
     locationName: "Paris",
-    title: "AI Automation & Voice Services in Paris | DestiX AI",
-    h1: "AI Automation & Voice Services in",
+    title: "AI Automation & Voice Agent Agency in Paris | DestiX AI",
+    h1: "AI Automation & Voice Agent Agency in",
     h1Highlight: "Paris.",
     directSummary:
       "DestiX AI builds EU-sovereign n8n workflows, French & English bilingual AI voice agents, and Next.js luxury platforms for La Défense enterprises, 8th Arrondissement private firms, and hospitality brands on +33-1 SIP trunks.",
@@ -506,8 +506,8 @@ export const CANONICAL_LOCATIONS_REGISTRY: Record<string, CanonicalLocationMeta>
   france: {
     slug: "/france",
     locationName: "France",
-    title: "AI Automation & Voice Services in France | DestiX AI",
-    h1: "AI Automation & Voice Services in",
+    title: "AI Automation & Voice Agent Agency in France | DestiX AI",
+    h1: "AI Automation & Voice Agent Agency in",
     h1Highlight: "France.",
     directSummary:
       "DestiX AI deploys ARCEP-aware telephony, EU-hosted n8n CRM orchestration, and native French/English AI voice assistants compliant with CNIL rules and EU AI Act Article 50 disclosure.",
@@ -544,8 +544,8 @@ export const CANONICAL_LOCATIONS_REGISTRY: Record<string, CanonicalLocationMeta>
   netherlands: {
     slug: "/netherlands",
     locationName: "Netherlands (Amsterdam & Rotterdam)",
-    title: "AI Automation & Voice Services in the Netherlands (Amsterdam & Rotterdam) | DestiX AI",
-    h1: "AI Automation & Voice Services in the",
+    title: "AI Automation & Voice Agent Agency in the Netherlands (Amsterdam & Rotterdam) | DestiX AI",
+    h1: "AI Automation & Voice Agent Agency in the",
     h1Highlight: "Netherlands.",
     directSummary:
       "DestiX AI engineers GDPR-sovereign n8n workflow automation, native Dutch & English bilingual voice agents, WhatsApp Cloud API systems, and AEO architectures for Amsterdam Zuidas fintechs, Rotterdam maritime/logistics hubs, and Eindhoven SaaS firms over +31-20 SIP lines.",
@@ -563,8 +563,8 @@ export const CANONICAL_LOCATIONS_REGISTRY: Record<string, CanonicalLocationMeta>
   germany: {
     slug: "/germany",
     locationName: "Germany (Berlin, Munich & Frankfurt)",
-    title: "AI Automation & Voice Services in Germany (Berlin, Munich & Frankfurt) | DestiX AI",
-    h1: "AI Automation & Voice Services in",
+    title: "AI Automation & Voice Agent Agency in Germany (Berlin, Munich & Frankfurt) | DestiX AI",
+    h1: "AI Automation & Voice Agent Agency in",
     h1Highlight: "Germany.",
     directSummary:
       "DestiX AI deploys Frankfurt eu-central-1 VPC automation clusters, UWG § 7 consent-first German/English AI voice pipelines, ERP/CRM integrations, and technical AEO/GEO for Berlin tech companies, Munich industrial Mittelstand B2B firms, and Frankfurt finance desks on +49 DIDs.",
@@ -582,8 +582,8 @@ export const CANONICAL_LOCATIONS_REGISTRY: Record<string, CanonicalLocationMeta>
   europe: {
     slug: "/europe",
     locationName: "Europe & EU",
-    title: "AI Automation & Voice Services in Europe & EU | DestiX AI",
-    h1: "AI Automation & Voice Services in",
+    title: "AI Automation & Voice Agent Agency in Europe & EU | DestiX AI",
+    h1: "AI Automation & Voice Agent Agency in",
     h1Highlight: "Europe & EU.",
     directSummary:
       "DestiX AI operates a GDPR-sovereign AI automation and multilingual voice engineering practice across France, the Netherlands, Germany, and Switzerland, deploying strict zero-data-retention pipelines in Paris and Frankfurt AWS VPC clusters under EU AI Act Art. 50.",

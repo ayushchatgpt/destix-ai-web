@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "AI Automation & Voice Services in Noida & Uttar Pradesh | DestiX AI",
+  title: "AI Automation & Voice Agent Agency in Noida & Uttar Pradesh | DestiX AI",
   description:
     "Deploy enterprise autonomous AI voice agents in Noida & Greater Noida with DestiX AI. Optimized for Sector 62 tech parks, Expressway BPOs, and North India customer contact centers. 435ms P50 voice latency, TRAI DLT compliance, and native Hinglish support.",
   alternates: {
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
   },
   keywords: [
     "ai voice agent noida",
-    "AI Automation & Voice Services in noida",
+    "AI Automation & Voice Agent Agency in noida",
     "ai voice agent greater noida",
     "bpo voice ai automation noida",
     "destix ai noida",
   ],
   openGraph: {
-    title: "AI Automation & Voice Services in Noida & Uttar Pradesh | DestiX AI",
+    title: "AI Automation & Voice Agent Agency in Noida & Uttar Pradesh | DestiX AI",
     description:
       "Enterprise autonomous AI voice telephony for businesses in Noida and Greater Noida. 435ms P50 latency and sub-45-second lead capture.",
     url: "https://ayush.company/noida",

@@ -26,7 +26,7 @@ Ayush Meena
 Founder & Principal AI Systems Architect, DestiX AI
 HQ: Connaught Place, New Delhi
 Website: https://ayush.company
-Direct Desk: ayushmeenadestixai@gmail.com
+Direct Desk: destix@ayush.company
 ```
 
 ---

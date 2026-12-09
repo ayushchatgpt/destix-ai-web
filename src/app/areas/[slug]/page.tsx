@@ -307,7 +307,7 @@ export default async function AreaPage({
           "@type": "Organization",
           "name": "DestiX AI",
           "url": "https://ayush.company",
-          "email": "ayushmeenadestixai@gmail.com",
+          "email": "destix@ayush.company",
           "address": {
             "@type": "PostalAddress",
             "streetAddress": "Connaught Place",

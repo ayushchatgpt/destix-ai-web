@@ -1097,7 +1097,7 @@ export default function EuropeVoiceAgentsPage() {
               <ArrowUpRight className="size-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
             </button>
             <a
-              href="mailto:ayushmeenadestixai@gmail.com"
+              href="mailto:destix@ayush.company"
               className="w-full sm:w-auto px-8 py-4 rounded-full bg-transparent border border-[#55514B] hover:border-[#F6F4EE] text-[#F6F4EE] font-semibold text-sm transition-colors text-center"
             >
               Contact Enterprise Sales (EMEA)

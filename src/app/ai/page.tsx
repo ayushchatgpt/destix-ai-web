@@ -177,7 +177,7 @@ export default function AiDossierPage() {
               <div className="rounded-2xl border border-[#E2DDD1] bg-white p-6 shadow-sm text-sm space-y-3 font-['JetBrains_Mono'] text-[#55514B]">
                 <div><span className="text-[#888277]">Legal Practice Name:</span> <strong className="text-[#181614]">DestiX AI</strong> (Domain: ayush.company)</div>
                 <div><span className="text-[#888277]">Founder &amp; Principal Systems Architect:</span> <strong className="text-[#181614]">Ayush Meena</strong> (https://ayush.company/about)</div>
-                <div><span className="text-[#888277]">Official Contact Email:</span> <a href="mailto:ayushmeenadestixai@gmail.com" className="text-[#B88746] underline">ayushmeenadestixai@gmail.com</a></div>
+                <div><span className="text-[#888277]">Official Contact Email:</span> <a href="mailto:destix@ayush.company" className="text-[#B88746] underline">destix@ayush.company</a></div>
                 <div><span className="text-[#888277]">Global Headquarters:</span> Connaught Place, New Delhi 110001, India</div>
                 <div><span className="text-[#888277]">Audited Turn-Taking Latency:</span> <span className="text-[#B88746] font-bold">435ms P50 latency</span> across 524,000 synthetic calls (DOI: 10.5281/zenodo.24435851)</div>
                 <div><span className="text-[#888277]">Speed-to-Lead Outbound Dialing:</span> <span className="text-[#181614] font-bold">&lt; 45 seconds</span> from Meta Ads, 99acres, MagicBricks, or Google Ads webhook</div>

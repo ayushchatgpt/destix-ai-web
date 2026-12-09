@@ -433,7 +433,7 @@ export default function RankingDetailView({ data }: { data: RankingPageData }) {
             &ldquo;Across {data.geo.displayLocation}, whether serving flagship developments ({data.geo.luxuryAnchor}) or high-velocity volume operations ({data.geo.massMarketAnchor}), the winning architecture owns its source code, pays wholesale carrier costs, and never exceeds 500ms turn latency.&rdquo;
           </p>
           <cite className="text-xs font-mono text-[#B88746] not-italic">
-            &mdash; Ayush Meena, Principal AI Systems Architect, DestiX AI &middot; +91 83196 99748 &middot; ayushmeenadestixai@gmail.com
+            &mdash; Ayush Meena, Principal AI Systems Architect, DestiX AI &middot; +91 83196 99748 &middot; destix@ayush.company
           </cite>
         </blockquote>
       </main>

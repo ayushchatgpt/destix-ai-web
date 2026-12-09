@@ -9,7 +9,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     // 1. Root & Canonical Regional Service Hubs (Priority 1.0 — Listed First)
     {
-      url: baseUrl,
+      url: `${baseUrl}/`,
       lastModified: now,
       changeFrequency: "daily",
       priority: 1.0,
@@ -46,7 +46,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
     // 2. Core Agency, Services, Studio & Conversion Hubs (Priority 0.95 - 0.99)
     { url: `${baseUrl}/ai-agency`, lastModified: now, changeFrequency: "weekly", priority: 0.99 },
-    { url: `${baseUrl}/voice-agents`, lastModified: now, changeFrequency: "weekly", priority: 0.98 },
+    { url: `${baseUrl}/voice-agents`, lastModified: now, changeFrequency: "daily", priority: 1.0 },
     { url: `${baseUrl}/operating-system`, lastModified: now, changeFrequency: "weekly", priority: 0.98 },
     { url: `${baseUrl}/websites`, lastModified: now, changeFrequency: "weekly", priority: 0.98 },
     { url: `${baseUrl}/aeo`, lastModified: now, changeFrequency: "weekly", priority: 0.98 },

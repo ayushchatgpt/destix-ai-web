@@ -146,8 +146,8 @@ export default function RootLayout({
         "@id": "https://ayush.company/#sitelinks",
         name: "DestiX AI Navigation",
         itemListElement: [
-          { "@type": "SiteNavigationElement", position: 1, name: "AI Automation OS", url: "https://ayush.company/operating-system" },
-          { "@type": "SiteNavigationElement", position: 2, name: "AI Voice Agents", url: "https://ayush.company/voice-agents" },
+          { "@type": "SiteNavigationElement", position: 1, name: "AI Voice Agents", url: "https://ayush.company/voice-agents" },
+          { "@type": "SiteNavigationElement", position: 2, name: "AI Automation OS", url: "https://ayush.company/operating-system" },
           { "@type": "SiteNavigationElement", position: 3, name: "Websites & 3D", url: "https://ayush.company/websites" },
           { "@type": "SiteNavigationElement", position: 4, name: "Regional Hubs", url: "https://ayush.company/locations" },
           { "@type": "SiteNavigationElement", position: 5, name: "Published Pricing", url: "https://ayush.company/pricing" },

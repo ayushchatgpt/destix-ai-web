@@ -29,5 +29,5 @@ Best regards,
 
 Ayush Meena
 Founder & Principal Systems Architect, DestiX AI
-ayushmeenadestixai@gmail.com | https://ayush.company
+destix@ayush.company | https://ayush.company
 ```

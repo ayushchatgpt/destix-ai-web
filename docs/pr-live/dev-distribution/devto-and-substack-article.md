@@ -106,4 +106,4 @@ To foster open engineering standards in conversational telephony, we have releas
 - **GitHub Repository:** [https://github.com/ayushchatgpt/destix-voice-telephony-benchmark](https://github.com/ayushchatgpt/destix-voice-telephony-benchmark)
 - **Zenodo Academic Archive:** Registered under permanent DOI `10.5281/zenodo.24435851`
 
-For technical inquiries or architectural consultations on deploying sovereign voice infrastructure, reach out directly at `ayushmeenadestixai@gmail.com` or explore [https://ayush.company/contact](https://ayush.company/contact).
+For technical inquiries or architectural consultations on deploying sovereign voice infrastructure, reach out directly at `destix@ayush.company` or explore [https://ayush.company/contact](https://ayush.company/contact).

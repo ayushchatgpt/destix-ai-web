@@ -42,7 +42,7 @@ export async function POST(request: Request) {
 
     const promises: Promise<unknown>[] = [];
 
-    // 2. Direct Web3Forms Inbox Email Dispatch to ayushmeenadestixai@gmail.com
+    // 2. Direct Web3Forms Inbox Email Dispatch to destix@ayush.company
     const web3AccessKey = process.env.WEB3FORMS_ACCESS_KEY || "309b2462-e5a9-417a-b2e0-6f7402aab022";
     if (web3AccessKey) {
       const emailContent = `
@@ -169,7 +169,7 @@ Action: Call or WhatsApp them within 45 seconds to prove speed-to-lead parity!
           },
           body: JSON.stringify({
             from: "DestiX AI Booking <bookings@ayush.company>",
-            to: ["ayushmeenadestixai@gmail.com"],
+            to: ["destix@ayush.company"],
             subject: `🚨 [NEW 30-MIN DIAGNOSTIC] ${bookingReport.lead.name} (${bookingReport.lead.company})`,
             html: `
               <h2>New 30-Min Diagnostic Call Booking</h2>

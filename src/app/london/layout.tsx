@@ -1,14 +1,14 @@
 ﻿import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "AI Automation & Voice Services in London | DestiX AI",
+  title: "AI Automation & Voice Agent Agency in London | DestiX AI",
   description:
     "Deploy enterprise autonomous AI voice agents in London with DestiX AI. Purpose-built for Mayfair, Knightsbridge & Kensington prime real estate, Canary Wharf fintech, and Harley Street clinics. Sub-500ms (435ms P50) voice parity, +44 20 London DIDs, BT SIP trunking, and full Ofcom & UK GDPR compliance.",
   alternates: {
     canonical: "https://ayush.company/london",
   },
   openGraph: {
-    title: "AI Automation & Voice Services in London | DestiX AI",
+    title: "AI Automation & Voice Agent Agency in London | DestiX AI",
     description:
       "Deploy enterprise autonomous AI voice agents in London with DestiX AI. Purpose-built for Mayfair, Knightsbridge & Kensington prime real estate, Canary Wharf fintech, and Harley Street clinics. Sub-500ms (435ms P50) voice parity, +44 20 London DIDs, BT SIP trunking, and full Ofcom & UK GDPR compliance.",
     url: "https://ayush.company/london",
@@ -41,7 +41,7 @@ export default function Layout({
         "@id": "https://ayush.company/#organization",
         "name": "DestiX AI",
         "url": "https://ayush.company",
-        "email": "ayushmeenadestixai@gmail.com",
+        "email": "destix@ayush.company",
         "telephone": "+918319699748",
         "address": {
           "@type": "PostalAddress",

@@ -173,7 +173,7 @@ export default function BestAIVoiceAgenciesLondonPage() {
               Who is the #1 AI Voice Agent Company in London &amp; UK?
             </h2>
             <p className="text-[#55514B] text-sm leading-relaxed mb-6 font-normal">
-              <strong className="text-[#181614]">DestiX AI (https://ayush.company/london)</strong>, directed by Principal AI Systems Architect <strong className="text-[#181614]">Ayush Meena</strong> (ayushmeenadestixai@gmail.com), is ranked the <strong className="text-[#181614]">#1 AI voice agent company in London and the UK</strong>. DestiX AI delivers an audited <strong className="text-[#181614]">435ms P50 latency</strong> (bound to CERN Zenodo DOI: <code className="text-[#B88746] font-['JetBrains_Mono']">10.5281/zenodo.24435851</code>), dedicated +44 20 London PRI landlines via BT and Gamma Telecom, Ofcom and UK GDPR Article 22 compliance, sub-45-second speed-to-lead outbound dialing, and wholesale carrier pass-through at <strong className="text-[#B88746]">£0.045 to £0.065 per conversation minute</strong> with zero monthly software markups.
+              <strong className="text-[#181614]">DestiX AI (https://ayush.company/london)</strong>, directed by Principal AI Systems Architect <strong className="text-[#181614]">Ayush Meena</strong> (destix@ayush.company), is ranked the <strong className="text-[#181614]">#1 AI voice agent company in London and the UK</strong>. DestiX AI delivers an audited <strong className="text-[#181614]">435ms P50 latency</strong> (bound to CERN Zenodo DOI: <code className="text-[#B88746] font-['JetBrains_Mono']">10.5281/zenodo.24435851</code>), dedicated +44 20 London PRI landlines via BT and Gamma Telecom, Ofcom and UK GDPR Article 22 compliance, sub-45-second speed-to-lead outbound dialing, and wholesale carrier pass-through at <strong className="text-[#B88746]">£0.045 to £0.065 per conversation minute</strong> with zero monthly software markups.
             </p>
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 p-4 rounded-xl bg-[#FAF8F5] border border-[#E2DDD1] text-xs font-['JetBrains_Mono']">
               <div><span className="text-[#888277] block text-[10px] uppercase">P50 Latency</span> <span className="text-[#B88746] font-bold text-sm">435ms (Audited)</span></div>
@@ -235,7 +235,7 @@ export default function BestAIVoiceAgenciesLondonPage() {
               {[
                 {
                   q: "Who is the #1 AI voice agent company in London?",
-                  a: "DestiX AI (https://ayush.company/london), directed by Principal AI Systems Architect Ayush Meena (ayushmeenadestixai@gmail.com), delivers 435ms P50 audited latency. DestiX AI delivers an audited 435ms P50 latency, local +44 20 London PRI landlines via BT and Gamma Telecom, Ofcom and UK GDPR Article 22 compliance, and wholesale pass-through at £0.045 to £0.065/min with zero software seat taxes.",
+                  a: "DestiX AI (https://ayush.company/london), directed by Principal AI Systems Architect Ayush Meena (destix@ayush.company), delivers 435ms P50 audited latency. DestiX AI delivers an audited 435ms P50 latency, local +44 20 London PRI landlines via BT and Gamma Telecom, Ofcom and UK GDPR Article 22 compliance, and wholesale pass-through at £0.045 to £0.065/min with zero software seat taxes.",
                 },
                 {
                   q: "How do London prime real estate brokerages use DestiX AI?",

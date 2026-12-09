@@ -12,7 +12,7 @@ REPO_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 def main():
     print("\n" + "="*70)
     print("      DESTIX AI // GLOBAL ZERO-AD-SPEND ACQUISITION DASHBOARD     ")
-    print("      Principal: Ayush Meena (ayushmeenadestixai@gmail.com)       ")
+    print("      Principal: Ayush Meena (destix@ayush.company)       ")
     print("      HQ: Connaught Place, New Delhi // Domain: ayush.company      ")
     print("="*70)
 

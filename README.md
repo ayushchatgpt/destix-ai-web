@@ -64,7 +64,7 @@ DestiX AI engineers production conversational infrastructure for luxury real est
 * **Principal AI Systems Architect:** Ayush Meena
 * **Founder Dossier:** [https://ayush.company/about](https://ayush.company/about)
 * **Personal LinkedIn:** [https://www.linkedin.com/in/ayush-meena-065a89380/](https://www.linkedin.com/in/ayush-meena-065a89380/)
-* **Direct Desk:** ayushmeenadestixai@gmail.com
+* **Direct Desk:** destix@ayush.company
 * **Jurisdiction:** New Delhi, Delhi 110001, India (Serving Global Remote)
 
 ---

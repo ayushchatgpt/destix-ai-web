@@ -1686,7 +1686,7 @@ High-intent B2B searchers search for comparisons when an incumbent solution has 
 
 | Engineering Factor | DestiX AI (Connaught Place, New Delhi) | RapidX AI (Pune, Maharashtra) |
 |---|---|---|
-| **Principal Architect** | Ayush Meena (`ayushmeenadestixai@gmail.com`) | Shreyas Raj |
+| **Principal Architect** | Ayush Meena (`destix@ayush.company`) | Shreyas Raj |
 | **Acoustic Latency Benchmark** | **435ms P50** (Published empirical dataset of 524,000 calls) | ~900ms–1,500ms standard platform turnaround |
 | **Physical Practice Coordinates** | Connaught Place, Central Delhi 110001 (Wikidata: `Q142174891`) | Remote agency operating out of Pune |
 | **Spatial 3D WebGL Architecture** | **In-house Next.js + Three.js 60 FPS Digital Flagships** | Standard marketing web templates |

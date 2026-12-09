@@ -1,7 +1,7 @@
 ﻿import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "AI Automation & Voice Services in Los Angeles & California | DestiX AI",
+  title: "AI Automation & Voice Agent Agency in Los Angeles & California | DestiX AI",
   description:
     "Deploy enterprise autonomous AI voice agents in Los Angeles with DestiX AI. Purpose-built for Beverly Hills & Westside trophy real estate, Hollywood studio client triage, Silicon Beach tech scale-ups, and Rodeo Drive aesthetic clinics. Audited 435ms P50 latency, +1 310, 213, 818 DIDs, STIR/SHAKEN Tier-A attestation, and wholesale Twilio SIP interconnects.",
   alternates: {
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   },
   keywords: [
     "ai voice agent los angeles",
-    "AI Automation & Voice Services in los angeles",
+    "AI Automation & Voice Agent Agency in los angeles",
     "ai voice agent beverly hills",
     "ai voice agent california",
     "entertainment ai voice agent la",
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     "enterprise voice ai california",
   ],
   openGraph: {
-    title: "AI Automation & Voice Services in Los Angeles & California | DestiX AI",
+    title: "AI Automation & Voice Agent Agency in Los Angeles & California | DestiX AI",
     description:
       "Enterprise autonomous AI voice telephony for Beverly Hills real estate, Hollywood studios, and Silicon Beach tech scaleups. Audited 435ms P50 latency.",
     url: "https://ayush.company/los-angeles",
@@ -59,7 +59,7 @@ export default function Layout({
                   "@id": "https://ayush.company/#organization",
                   "name": "DestiX AI",
                   "url": "https://ayush.company",
-                  "email": "ayushmeenadestixai@gmail.com",
+                  "email": "destix@ayush.company",
                   "telephone": "+918319699748",
                   "address": {
                     "@type": "PostalAddress",

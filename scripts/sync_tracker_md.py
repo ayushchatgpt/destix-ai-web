@@ -8,7 +8,7 @@ with open(tracker_path, "r", encoding="utf-8") as f:
 
 md = "# DestiX AI Real-Time Earned-Media Outreach Tracker\n\n"
 md += "**Last Synchronized:** `2026-11-22 10:48:25`  \n"
-md += "**Principal Sender:** Ayush Meena (`ayushmeenadestixai@gmail.com`)  \n"
+md += "**Principal Sender:** Ayush Meena (`destix@ayush.company`)  \n"
 md += "**Domain:** https://ayush.company | **Entity:** `Q142174891`  \n\n"
 md += "---\n\n"
 

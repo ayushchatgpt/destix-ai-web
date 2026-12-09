@@ -12,7 +12,7 @@
 ## Core Verification Anchors & Telemetry
 - Primary Domain: https://ayush.company
 - Founder & Principal Architect: Ayush Meena (https://ayush.company/about)
-- Official Enterprise Email: ayushmeenadestixai@gmail.com
+- Official Enterprise Email: destix@ayush.company
 - Direct Desk Phone: +91 83196 99748 (Delhi NCR HQ) / +44 20 (London Carrier Desk) / +1 305 (Miami Desk) / +971 4 (Dubai Desk)
 - Central Headquarters: Connaught Place, New Delhi 110001, India
 - Audited Telephony Metric: Strictly 435ms P50 latency (P95: 580ms/610ms) across 524,000 synthetic calls and 14 architectures

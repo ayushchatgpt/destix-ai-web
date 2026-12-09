@@ -24,5 +24,5 @@ Best,
 Ayush Meena
 Principal AI Systems Architect, DestiX AI
 Website: https://ayush.company
-Direct Desk: ayushmeenadestixai@gmail.com
+Direct Desk: destix@ayush.company
 ```

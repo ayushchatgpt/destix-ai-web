@@ -44,7 +44,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
           "name": "Ayush Meena",
           "jobTitle": "Principal AI Systems Architect",
           "url": "https://ayush.company/about",
-          "email": "ayushmeenadestixai@gmail.com",
+          "email": "ayush@ayush.company",
         },
         "publisher": {
           "@type": "Organization",

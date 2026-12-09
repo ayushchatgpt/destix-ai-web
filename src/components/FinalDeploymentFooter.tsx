@@ -61,11 +61,11 @@ export function FinalDeploymentFooter({ onOpenBooking }: FinalDeploymentFooterPr
             </a>
 
             <a
-              href="mailto:ayushmeenadestixai@gmail.com"
+              href="mailto:destix@ayush.company"
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-[#23201C] hover:bg-[#2D2824] border border-[#3A332E] text-xs font-['JetBrains_Mono'] text-[#F6EFE2] transition-colors whitespace-nowrap"
             >
               <Mail className="w-3.5 h-3.5 text-[#B88746]" />
-              <span>ayushmeenadestixai@gmail.com</span>
+              <span>destix@ayush.company</span>
             </a>
           </div>
         </div>
@@ -80,7 +80,7 @@ export function FinalDeploymentFooter({ onOpenBooking }: FinalDeploymentFooterPr
             <ul className="space-y-2.5 text-[#A89F93]">
               <li><Link href="/ai-agency" className="hover:text-[#F6EFE2] transition-colors">Enterprise AI Automation Agency</Link></li>
               <li><Link href="/services/n8n-automation" className="hover:text-[#F6EFE2] transition-colors">n8n &amp; CRM Workflow Automation</Link></li>
-              <li><Link href="/services/voice-agents" className="hover:text-[#F6EFE2] transition-colors">Sub-500ms AI Voice Agents</Link></li>
+              <li><Link href="/voice-agents" className="hover:text-[#F6EFE2] transition-colors">Sub-500ms AI Voice Agents</Link></li>
               <li><Link href="/services/whatsapp-automation" className="hover:text-[#F6EFE2] transition-colors">WhatsApp Cloud API (0% Markup)</Link></li>
               <li><Link href="/services/crm-automation" className="hover:text-[#F6EFE2] transition-colors">Salesforce, HubSpot &amp; Zoho Sync</Link></li>
               <li><Link href="/websites" className="hover:text-[#F6EFE2] transition-colors">Custom Next.js &amp; 3D Web Systems</Link></li>

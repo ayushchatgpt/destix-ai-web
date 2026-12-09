@@ -179,7 +179,7 @@ export function useRealtimeVoiceStudio(agentId: string, defaultLanguage: VoiceLa
         if (data.mode === "live" && data.wsUrl) {
           const entry = {
             wsUrl: data.wsUrl,
-            model: data.model || "models/gemini-3.1-flash-live-preview",
+            model: data.model || "models/gemini-3.8-live",
             fetchedAt: Date.now(),
           };
           prefetchedTokenRef.current = entry;
@@ -772,7 +772,7 @@ export function useRealtimeVoiceStudio(agentId: string, defaultLanguage: VoiceLa
 
     ws.onopen = () => {
       const activeModel =
-        tokenData.model || "models/gemini-3.1-flash-live-preview";
+        tokenData.model || "models/gemini-3.8-live";
       const thinkingConfig = activeModel.includes("gemini-3")
         ? { thinkingLevel: "minimal" }
         : { thinkingBudget: 0 };

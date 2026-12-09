@@ -116,7 +116,7 @@ export async function POST(request: Request) {
     return NextResponse.json({
       mode: "live",
       wsUrl,
-      model: "models/gemini-3.1-flash-live-preview",
+      model: "models/gemini-3.8-live",
       fallbackModel: "models/gemini-2.5-flash-native-audio-latest",
       agentId: agent.id,
       agentName: agent.agentName,

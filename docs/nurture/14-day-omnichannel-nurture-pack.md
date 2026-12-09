@@ -1,5 +1,5 @@
 # DestiX AI // 14-Day Omnichannel Lead Nurture Pack
-**Author:** Ayush Meena (`ayushmeenadestixai@gmail.com`)  
+**Author:** Ayush Meena (`destix@ayush.company`)  
 **Channels:** Email + WhatsApp + SMS + LinkedIn InMail  
 **Trigger:** Fires automatically when a lead enters their phone/email on `/lp/real-estate`, `/lp/clinics`, `/lp/white-label-agencies`, or `/contact`.  
 **Attribution Tracking:** Includes `destix_attr` parameters to log end-to-end conversion.
@@ -59,7 +59,7 @@ Best regards,
 
 Ayush Meena
 Principal AI Systems Architect, DestiX AI
-ayushmeenadestixai@gmail.com | +91 8319699748
+destix@ayush.company | +91 8319699748
 https://ayush.company
 ```
 
@@ -242,7 +242,7 @@ Best regards,
 
 Ayush Meena
 Founder & Principal AI Systems Architect, DestiX AI
-ayushmeenadestixai@gmail.com | +91 8319699748
+destix@ayush.company | +91 8319699748
 Connaught Place, New Delhi 110001
 https://ayush.company
 ```

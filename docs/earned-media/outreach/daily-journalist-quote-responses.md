@@ -16,7 +16,7 @@ In our audited benchmark of 524,000 synthetic calls across 14 voice architecture
 — Ayush Meena, Founder & Principal AI Systems Architect at DestiX AI (https://ayush.company)
 Headquarters: Connaught Place, New Delhi
 Bio: https://ayush.company/press
-Contact: ayushmeenadestixai@gmail.com
+Contact: destix@ayush.company
 ```
 
 ---
@@ -32,7 +32,7 @@ Furthermore, under Article 50 of the European Union Artificial Intelligence Act 
 
 — Ayush Meena, Principal Systems Architect at DestiX AI (https://ayush.company/compliance)
 Compliance Dossier: https://ayush.company/compliance
-Contact: ayushmeenadestixai@gmail.com
+Contact: destix@ayush.company
 ```
 
 ---
@@ -48,5 +48,5 @@ By replacing slow, multi-hour human callback queues with sub-500ms voice agents 
 
 — Ayush Meena, Founder of DestiX AI (https://ayush.company/case-studies)
 Case Studies: https://ayush.company/case-studies
-Contact: ayushmeenadestixai@gmail.com
+Contact: destix@ayush.company
 ```

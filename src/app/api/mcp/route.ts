@@ -96,7 +96,7 @@ export async function GET() {
         inputSchema: { type: "object", properties: {} },
         data: {
           calendarBookingUrl: "https://ayush.company/contact",
-          principalEmail: "ayushmeenadestixai@gmail.com",
+          principalEmail: "destix@ayush.company",
           consultationFormat: "30-minute diagnostic session with Ayush Meena including a live 30-second telephone audition call"
         }
       }

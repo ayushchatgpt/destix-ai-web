@@ -47,7 +47,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
         "name": "DestiX AI",
         "url": "https://ayush.company",
         "logo": "https://ayush.company/icon.svg",
-        "email": "ayushmeenadestixai@gmail.com",
+        "email": "destix@ayush.company",
         "founder": {
           "@type": "Person",
           "@id": "https://ayush.company/#founder",

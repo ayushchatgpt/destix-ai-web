@@ -110,14 +110,14 @@ export function buildOrganizationNode() {
     contactPoint: [
       {
         "@type": "ContactPoint",
-        email: "ayushmeenadestixai@gmail.com",
+        email: "destix@ayush.company",
         telephone: "+918319699748",
         contactType: "sales",
         availableLanguage: ["English", "Hindi"],
       },
       {
         "@type": "ContactPoint",
-        email: "ayushmeenadestixai@gmail.com",
+        email: "destix@ayush.company",
         telephone: "+918319699748",
         contactType: "technical support",
         availableLanguage: ["English", "Hindi"],

@@ -117,7 +117,7 @@ Happy to share the raw benchmark logs and architecture diagrams.
 Best,
 Ayush Meena
 Founder & Principal Architect, DestiX AI
-ayushmeenadestixai@gmail.com
+destix@ayush.company
 ```
 
 ---

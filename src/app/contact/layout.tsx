@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     "Ayush Meena contact",
     "Desti consultation",
     "book AI diagnostic call",
-    "ayushmeenadestixai@gmail.com",
+    "destix@ayush.company",
     "DestiX AI desk",
   ],
   alternates: {
