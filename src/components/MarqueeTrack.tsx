@@ -4,7 +4,7 @@ import React from "react";
 
 export function MarqueeTrack() {
   const items = [
-    "Founder-Led Delivery",
+    "Enterprise Systems Delivery",
     "AI Automation & n8n",
     "Sub-500ms Voice Agents",
     "WhatsApp Cloud API (0% Markup)",

@@ -102,7 +102,7 @@ export function Hero({ onOpenBooking, onScrollToDemo }: HeroProps) {
         {/* 4. Single-Line Credibility Strip with Vertical Hairline Divider */}
         <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-xs sm:text-sm text-[#55514B] font-['Plus_Jakarta_Sans'] pb-8 border-b border-[#E2DDD1]">
           <span className="font-medium text-[#181614]">
-            Founder-led implementation by Ayush Meena
+            Dedicated AI systems &amp; voice engineering pod — directed by Ayush Meena
           </span>
           <span className="hidden sm:inline h-4 w-px bg-[#D4CEC2]" aria-hidden="true" />
           <span>
@@ -172,10 +172,10 @@ export function Hero({ onOpenBooking, onScrollToDemo }: HeroProps) {
 
           <div className="px-6 py-5 sm:py-6 text-left">
             <div className="text-[10px] font-['JetBrains_Mono'] tracking-[0.16em] text-[#888277] uppercase mb-1.5">
-              Founder-Led Build
+              Modeled ROI Hurdle
             </div>
             <div className="text-3xl sm:text-4xl font-['Instrument_Serif'] text-[#B88746] leading-none">
-              1:1
+              5x+
             </div>
           </div>
         </div>

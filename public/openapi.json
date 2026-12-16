@@ -46,7 +46,7 @@
     },
     "/api/diagnostic-booking": {
       "post": {
-        "summary": "Schedule a 30-minute founder-led technical diagnostic session with Ayush Meena",
+        "summary": "Schedule a 30-minute enterprise AI architecture diagnostic session with DestiX AI",
         "operationId": "bookDiagnostic",
         "requestBody": {
           "required": true,

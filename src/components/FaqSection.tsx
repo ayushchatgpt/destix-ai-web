@@ -13,11 +13,11 @@ export function FaqSection() {
     },
     {
       q: "Where is DestiX AI based, and how do you deliver globally?",
-      a: "DestiX AI is headquartered in Connaught Place, New Delhi, led directly by Founder Ayush Meena. We operate globally via 1:1 remote and on-site engineering—deploying local SIP trunks, sovereign VPC clusters (Mumbai ap-south-1, Frankfurt eu-central-1, London, and US AWS), and CRM/WhatsApp systems across India, UK, US, UAE, France, Netherlands, and Germany.",
+      a: "DestiX AI is headquartered in Connaught Place, New Delhi, directed by Principal AI Systems Architect Ayush Meena and our dedicated engineering team. We operate globally via remote and on-site engineering—deploying local SIP trunks, sovereign VPC clusters (Mumbai ap-south-1, Frankfurt eu-central-1, London, and US AWS), and CRM/WhatsApp systems across India, UK, US, UAE, France, Netherlands, and Germany.",
     },
     {
       q: "What packages and pricing models do you offer?",
-      a: "We publish clear entry points alongside wholesale usage: Pilot Sprints start at ₹25,000 ($1,500 / €1,500) to get one live workflow or voice pipeline running inside 10 days; Workflow & WhatsApp Automation Retainers run ₹15,000–₹40,000/month ($1,800–$3,500/mo); Sovereign Voice + CRM + 3D builds range from ₹35,000–₹1,50,000 one-time; and Technical AEO sprints start at ₹50,000. Ongoing telephony runs at wholesale pass-through (~₹3.50–₹5.50/min India, ~$0.065/min US, £0.045–£0.065/min UK, €0.035–€0.049/min EU).",
+      a: "We structure transparent tiers across mid-market pilots and full enterprise rollouts: Production AI Pilot Sprints start at ₹25,000 ($1,500 / €1,500) for one live workflow or voice pipeline inside 10 days (100% credited toward full rollout); Workflow & WhatsApp Growth Systems run ₹25,000–₹60,000/month ($1,800–$3,800/mo); full Enterprise Voice, CRM & Sovereign Web architectures start at ₹2,50,000+ ($5,000+ / €5,000+); and Technical AEO sprints start at ₹50,000 ($2,500). Ongoing telephony runs at wholesale pass-through (~₹3.50–₹5.50/min India, ~$0.065/min US, £0.045–£0.065/min UK, €0.035–€0.049/min EU).",
     },
     {
       q: "How is DestiX AI's 435ms voice latency verified?",

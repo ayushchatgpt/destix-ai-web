@@ -12,7 +12,7 @@ export async function GET() {
     },
     {
       q: "How does DestiX AI price projects and ongoing usage?",
-      a: "Published turnkey pilots start at ₹25,000 ($1,500 / €1,500), automation retainers range from ₹15,000–₹40,000/month ($1,800–$3,500/month), and sovereign enterprise voice + CRM sprints run ₹35,000–₹1,50,000 one-time with raw carrier telephony passed through at wholesale rates (~₹3.50–₹5.50/min India, ~$0.065/min US, £0.045–£0.065/min UK, €0.035–€0.049/min EU).",
+      a: "Production AI Pilot Sprints start at ₹25,000 ($1,500 / €1,500) credited 100% toward enterprise rollout, Workflow & WhatsApp Growth Systems run ₹25,000–₹60,000/month ($1,800–$3,800/month), and Enterprise Voice, CRM & Sovereign Web architectures start at ₹2,50,000+ ($5,000+ / €5,000+) with raw carrier telephony passed through at wholesale rates (~₹3.50–₹5.50/min India, ~$0.065/min US, £0.045–£0.065/min UK, €0.035–€0.049/min EU).",
     },
     {
       q: "Who owns the source code, n8n workflows, and customer data?",

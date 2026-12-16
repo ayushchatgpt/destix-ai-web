@@ -2,32 +2,13 @@
 
 import React from "react";
 import Image from "next/image";
-import { Mail, Globe, MapPin, ArrowUpRight, CheckCircle2 } from "lucide-react";
+import { Mail, Globe, MapPin, ArrowUpRight } from "lucide-react";
 
 interface LeadershipDossierProps {
   onOpenBooking: () => void;
 }
 
 export function LeadershipDossier({ onOpenBooking }: LeadershipDossierProps) {
-  const credentials = [
-    {
-      title: "Founder-Led Practice",
-      desc: "Zero delegation to junior account reps or offshore intermediaries. You interface directly with the architect responsible for your system's deployment.",
-    },
-    {
-      title: "Direct Architect Access",
-      desc: "Every prompt state machine, n8n data orchestration, and Three.js WebGL shader is authored and verified under Ayush's personal oversight.",
-    },
-    {
-      title: "Bespoke Codebases",
-      desc: "We do not sell pre-packaged SaaS licenses. We engineer custom Next.js platforms and telephony infrastructure owned 100% by your firm.",
-    },
-    {
-      title: "The 5x Hurdle Rate",
-      desc: "If the conversion economics do not clear a modelled 5x return on our discovery audit, we politely decline the engagement.",
-    },
-  ];
-
   return (
     <section id="leadership" className="py-16 sm:py-20 bg-[#F6F4EE] relative border-b border-[#E2DDD1]">
       <div className="max-w-6xl mx-auto px-5 sm:px-6">
@@ -39,10 +20,10 @@ export function LeadershipDossier({ onOpenBooking }: LeadershipDossierProps) {
           </div>
           <h2 className="font-['Instrument_Serif'] text-4xl sm:text-6xl md:text-7xl text-[#181614] leading-[1.0] mb-6">
             Principal &amp; systems{" "}
-            <span className="italic text-[#B88746]">architect.</span>
+            <span className="italic text-[#B88746]">architecture.</span>
           </h2>
           <p className="text-base sm:text-lg text-[#55514B] leading-relaxed font-normal">
-            DestiX AI operates with the intimacy and precision of a private advisory practice. Direct builder access with zero corporate bloat.
+            DestiX AI combines institutional systems engineering with direct principal accountability—zero corporate bloat or junior hand-offs.
           </p>
         </div>
 
@@ -96,7 +77,7 @@ export function LeadershipDossier({ onOpenBooking }: LeadershipDossierProps) {
               </blockquote>
 
               <p className="text-sm sm:text-base text-[#55514B] leading-relaxed mb-6 font-normal">
-                DestiX AI operates as a sovereign, founder-led systems practice. You interface directly with the architect who designs, codes, and tunes your deployment. Zero junior account managers, zero template code, and an uncompromising 5x ROI threshold.
+                DestiX AI operates as an independent AI systems engineering studio. Clients collaborate directly with our principal architecture pod across every production deployment—zero junior account managers, zero template code, and an enforced 5x ROI threshold.
               </p>
 
               {/* 4 Sleek Credential Badges */}

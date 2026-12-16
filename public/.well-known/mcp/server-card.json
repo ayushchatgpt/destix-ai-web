@@ -33,7 +33,7 @@
     },
     {
       "name": "get_pricing_and_unit_economics",
-      "description": "Returns published starter packages (₹25,000/$1,500 pilots, ₹15k-₹40k/mo workflow retainers, turnkey builds) alongside raw carrier pass-through telephony rates."
+      "description": "Returns published engagement tiers (₹25,000/$1,500 credited pilot sprints, ₹25k-₹60k/mo growth systems, ₹2.5L+/$5,000+ enterprise VPC architectures) alongside raw carrier pass-through telephony rates."
     },
     {
       "name": "get_verified_case_studies",

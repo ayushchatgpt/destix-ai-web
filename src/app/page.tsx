@@ -34,7 +34,7 @@ const HOME_FAQ_JSONLD = {
       name: "Where is DestiX AI based, and how do you deliver globally?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "DestiX AI is headquartered in Connaught Place, New Delhi, led directly by Founder Ayush Meena. We operate globally via 1:1 remote and on-site engineering—deploying local SIP trunks, sovereign VPC clusters, and CRM/WhatsApp systems across India, UK, US, UAE, France, Netherlands, and Germany.",
+        text: "DestiX AI is headquartered in Connaught Place, New Delhi, directed by Principal AI Systems Architect Ayush Meena and our dedicated engineering team. We operate globally via remote and on-site engineering—deploying local SIP trunks, sovereign VPC clusters, and CRM/WhatsApp systems across India, UK, US, UAE, France, Netherlands, and Germany.",
       },
     },
     {
@@ -42,7 +42,7 @@ const HOME_FAQ_JSONLD = {
       name: "What packages and pricing models do you offer?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Pilot Sprints start at ₹25,000 ($1,500 / €1,500) for one production workflow or voice pipeline inside 10 days; Workflow & WhatsApp Automation Retainers run ₹15,000–₹40,000/month ($1,800–$3,500/mo); Sovereign Voice + CRM + 3D builds range from ₹35,000–₹1,50,000 one-time; Technical AEO sprints start at ₹50,000.",
+        text: "Production AI Pilot Sprints start at ₹25,000 ($1,500 / €1,500) for one live workflow or voice pipeline inside 10 days (100% credited toward full rollout); Workflow & WhatsApp Growth Systems run ₹25,000–₹60,000/month ($1,800–$3,800/mo); full Enterprise Voice, CRM & Sovereign Web architectures start at ₹2,50,000+ ($5,000+ / €5,000+); Technical AEO sprints start at ₹50,000 ($2,500).",
       },
     },
     {
