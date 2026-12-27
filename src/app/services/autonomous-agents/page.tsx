@@ -112,6 +112,80 @@ export default function AutonomousAgentsPage() {
           ))}
         </section>
 
+        {/* Production Multi-Agent Workflows & Security Model */}
+        <section className="mb-20 p-8 sm:p-12 rounded-3xl bg-white border border-[#E2DDD1] shadow-xs">
+          <div className="max-w-3xl mb-10">
+            <span className="text-[11px] font-mono tracking-widest uppercase text-[#B88746] font-semibold block mb-2">
+              2027 Production Agent Blueprints
+            </span>
+            <h2 className="font-['Instrument_Serif'] text-3xl sm:text-5xl text-[#181614] mb-4">
+              Three Deterministic Agent Swarms Deployed Inside Your VPC
+            </h2>
+            <p className="text-sm sm:text-base text-[#55514B] font-['Plus_Jakarta_Sans'] leading-relaxed">
+              Unbounded chat agents hallucinate and break production workflows. DestiX AI wraps every autonomous agent in typed JSON tool schemas, strict retry limits, budget caps, and human-in-the-loop approval checkpoints inside your private AWS, GCP, or EU VPC.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
+            <div className="p-6 rounded-2xl bg-[#F6F4EE] border border-[#E2DDD1]">
+              <div className="text-[10px] font-mono uppercase tracking-wider text-[#B88746] font-bold mb-2">WORKFLOW 01</div>
+              <h3 className="font-['Instrument_Serif'] text-2xl text-[#181614] mb-2">Inbound Lead Research &amp; Enrich Swarm</h3>
+              <p className="text-xs sm:text-sm text-[#55514B] leading-relaxed">
+                Triggered in &lt;2 seconds when a form or call arrives. Enriches company LinkedIn, domain stack, funding stage, and decision-maker role, scores ICP fit, writes 14 structured fields to HubSpot/Salesforce, and drafts a custom scoping brief before your AE or voice agent dials out.
+              </p>
+            </div>
+            <div className="p-6 rounded-2xl bg-[#F6F4EE] border border-[#E2DDD1]">
+              <div className="text-[10px] font-mono uppercase tracking-wider text-[#B88746] font-bold mb-2">WORKFLOW 02</div>
+              <h3 className="font-['Instrument_Serif'] text-2xl text-[#181614] mb-2">CRM Triage &amp; Pipeline Recovery Agent</h3>
+              <p className="text-xs sm:text-sm text-[#55514B] leading-relaxed">
+                Continuously audits stalled deals across Zoho CRM, LeadSquared, and HubSpot, parses call transcripts + WhatsApp threads, detects missed follow-ups, drafts compliant reactivation messages, and schedules automated callbacks with full human approval gates.
+              </p>
+            </div>
+            <div className="p-6 rounded-2xl bg-[#F6F4EE] border border-[#E2DDD1]">
+              <div className="text-[10px] font-mono uppercase tracking-wider text-[#B88746] font-bold mb-2">WORKFLOW 03</div>
+              <h3 className="font-['Instrument_Serif'] text-2xl text-[#181614] mb-2">Document &amp; Compliance Auditor</h3>
+              <p className="text-xs sm:text-sm text-[#55514B] leading-relaxed">
+                Ingests vendor PDFs, KYC packets, invoices, and call logs, validates against regulatory checklists (TRAI DLT, DPDP, GDPR, HIPAA-ready rules), flags anomalies with exact page/timestamp citations, and pushes structured audit records to Postgres or ERP.
+              </p>
+            </div>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 pt-8 border-t border-[#E2DDD1]">
+            <div>
+              <h3 className="font-['Instrument_Serif'] text-2xl text-[#181614] mb-3">
+                Private VPC Security &amp; Commercial Ownership
+              </h3>
+              <p className="text-xs sm:text-sm text-[#55514B] leading-relaxed mb-4">
+                Every LangGraph state machine, tool adapter, and n8n bridge runs inside Docker/Kubernetes containers on your own cloud account. You retain 100% source code ownership, zero per-seat SaaS lock-in, and complete audit logging of every LLM call and tool execution.
+              </p>
+              <ul className="space-y-2 text-xs text-[#181614] font-medium">
+                <li>• Pilot Sprint: ₹25,000 / $1,500 (14-day single-agent deployment)</li>
+                <li>• Growth Workflow Retainer: ₹25,000 – ₹60,000/mo</li>
+                <li>• Full Enterprise VPC Swarm: ₹2,50,000+ / $5,000+ one-time</li>
+              </ul>
+            </div>
+            <div>
+              <h3 className="font-['Instrument_Serif'] text-2xl text-[#181614] mb-3">
+                Autonomous Agent Engineering FAQ
+              </h3>
+              <div className="space-y-3 text-xs sm:text-sm text-[#55514B]">
+                <div>
+                  <strong className="text-[#181614]">How do you prevent agents from hallucinating API calls?</strong>
+                  <p>Every tool call is validated via strict Zod/Pydantic schemas, sandboxed permissions, and deterministic state transitions with human confirmation for destructive writes.</p>
+                </div>
+                <div>
+                  <strong className="text-[#181614]">Can agents trigger phone calls and WhatsApp messages?</strong>
+                  <p>Yes. Agents natively connect to our 435ms P50 SIP/WebRTC voice stack and zero-markup Meta WhatsApp Cloud API workflows.</p>
+                </div>
+                <div>
+                  <strong className="text-[#181614]">Do we own the codebase after deployment?</strong>
+                  <p>Yes. All workflows, prompts, and TypeScript/Python agent repositories are delivered directly into your GitHub/GitLab and cloud VPC.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
         <div className="p-8 sm:p-12 rounded-3xl bg-[#181614] text-[#F6F4EE] border border-[#33302B] text-center">
           <h2 className="font-['Instrument_Serif'] text-3xl sm:text-5xl text-white mb-4">
             Build Your Autonomous Workforce.

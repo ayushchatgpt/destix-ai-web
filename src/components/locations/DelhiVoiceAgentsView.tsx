@@ -144,6 +144,7 @@ export default function DelhiVoiceAgentsPage() {
     <div className="min-h-screen bg-[#F6F4EE] text-[#181614] selection:bg-[#B88746]/20 selection:text-[#181614]">
       <Header onOpenBooking={() => setBookingOpen(true)} />
 
+      <main>
       {/* Hero Section */}
       <section className="pt-36 sm:pt-44 pb-16 max-w-6xl mx-auto px-5 sm:px-6">
         <div className="max-w-3xl">
@@ -176,8 +177,8 @@ export default function DelhiVoiceAgentsPage() {
           </h1>
           <p className="text-base sm:text-lg text-[#55514B] font-['Plus_Jakarta_Sans'] leading-relaxed max-w-2xl mb-8">
             {isNorthIndia
-              ? "Engineered by Ayush Meena at DestiX AI. Deploy TRAI DLT-compliant English, Hindi, Punjabi, and Hinglish autonomous voice telephony across Delhi NCR, Haryana, Punjab, Rajasthan, and Uttar Pradesh with sub-45s lead capture."
-              : "Engineered by Ayush Meena at DestiX AI. We deploy enterprise-grade autonomous voice telephony systems that intercept inbound leads under 45 seconds, converse fluently in English and Hinglish, and book high-ticket deals 24/7 across Gurugram, Noida, and New Delhi."}
+              ? "DestiX AI is a founder-led AI automation and autonomous voice agency serving North India (Delhi NCR, Chandigarh, Jaipur & Lucknow). We engineer self-hosted n8n & CRM pipelines, WhatsApp Cloud API workflows, and TRAI DLT-compliant English, Hindi, Punjabi, and Hinglish voice agents with sub-45s lead capture."
+              : "DestiX AI is a founder-led AI automation and autonomous voice agency in Delhi NCR (HQ: Connaught Place, New Delhi), serving Gurugram and Noida. We engineer self-hosted n8n & CRM workflow clusters (HubSpot, Salesforce, Zoho, LeadSquared), zero-markup WhatsApp Cloud API systems, custom Next.js platforms, and 435ms P50 Hinglish/Hindi voice agents over Airtel and Tata PRI lines."}
           </p>
 
           <div className="flex flex-col sm:flex-row items-center gap-4">
@@ -474,6 +475,7 @@ export default function DelhiVoiceAgentsPage() {
       </section>
 
       <LocationServiceBridge locationKey={isNorthIndia ? "north-india" : "delhi"} onOpenBooking={() => setBookingOpen(true)} />
+      </main>
       <FinalDeploymentFooter onOpenBooking={() => setBookingOpen(true)} />
       <BookingModal isOpen={bookingOpen} onClose={() => setBookingOpen(false)} />
     </div>

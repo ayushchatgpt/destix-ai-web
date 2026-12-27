@@ -53,6 +53,9 @@ export default function PressLayout({
                 "@id": "https://ayush.company/press#webpage",
                 "url": "https://ayush.company/press",
                 "name": "Press & Executive Media Kit — Ayush Meena & DestiX AI",
+                "mainEntity": {
+                  "@id": "https://ayush.company/#person",
+                },
                 "description":
                   "Official press releases, canonical founder biography, and media assets for Ayush Meena and DestiX AI.",
                 "breadcrumb": {
@@ -81,7 +84,6 @@ export default function PressLayout({
                   "Ayush",
                   "Ayush Meena AI",
                   "Ayush DestiX",
-                  "Ayush Desti",
                   "Meena AI",
                 ],
                 "jobTitle": "Founder & Principal AI Systems Architect",

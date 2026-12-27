@@ -125,6 +125,60 @@ export default function AiChatbotsPage() {
           ))}
         </section>
 
+        {/* Hybrid RAG Architecture & Omnichannel Matrix */}
+        <section className="mb-20 p-8 sm:p-12 rounded-3xl bg-white border border-[#E2DDD1] shadow-xs">
+          <div className="max-w-3xl mb-10">
+            <span className="text-[11px] font-mono tracking-widest uppercase text-[#B88746] font-semibold block mb-2">
+              2027 Hybrid RAG &amp; Omnichannel Architecture
+            </span>
+            <h2 className="font-['Instrument_Serif'] text-3xl sm:text-5xl text-[#181614] mb-4">
+              Zero-Hallucination Grounding Across Web, WhatsApp &amp; Instagram
+            </h2>
+            <p className="text-sm sm:text-base text-[#55514B] font-['Plus_Jakarta_Sans'] leading-relaxed">
+              Generic ChatGPT wrappers invent prices, quote wrong inventory, and leak leads. DestiX AI builds hybrid dense + BM25 vector retrieval pipelines (pgvector / Pinecone) with mandatory source-chunk verification, sub-800ms time-to-first-token, and direct CRM handoff.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
+            <div className="p-6 rounded-2xl bg-[#F6F4EE] border border-[#E2DDD1]">
+              <div className="text-[10px] font-mono uppercase tracking-wider text-[#B88746] font-bold mb-2">CHANNEL 01</div>
+              <h3 className="font-['Instrument_Serif'] text-2xl text-[#181614] mb-2">Web Conversion Concierge</h3>
+              <p className="text-xs sm:text-sm text-[#55514B] leading-relaxed">
+                Lightweight Next.js widget grounded in your pricing, case studies, and inventory docs. Captures name, company, WhatsApp/phone, and books directly into Cal.com or Calendly—plus triggers a sub-45s AI voice callback on request.
+              </p>
+            </div>
+            <div className="p-6 rounded-2xl bg-[#F6F4EE] border border-[#E2DDD1]">
+              <div className="text-[10px] font-mono uppercase tracking-wider text-[#B88746] font-bold mb-2">CHANNEL 02</div>
+              <h3 className="font-['Instrument_Serif'] text-2xl text-[#181614] mb-2">Official Meta WhatsApp Cloud API</h3>
+              <p className="text-xs sm:text-sm text-[#55514B] leading-relaxed">
+                Zero per-message markup. Understands text, voice notes (Hindi, Hinglish, English, Arabic, French), and PDF brochures. Sends floor plans, payment links, and appointment passes while syncing 14 structured fields to Zoho, HubSpot, or LeadSquared.
+              </p>
+            </div>
+            <div className="p-6 rounded-2xl bg-[#F6F4EE] border border-[#E2DDD1]">
+              <div className="text-[10px] font-mono uppercase tracking-wider text-[#B88746] font-bold mb-2">CHANNEL 03</div>
+              <h3 className="font-['Instrument_Serif'] text-2xl text-[#181614] mb-2">Internal Ops &amp; Support Copilot</h3>
+              <p className="text-xs sm:text-sm text-[#55514B] leading-relaxed">
+                Private Slack, Teams, or web portal assistant connected to SOPs, ERP stock, and support tickets inside your AWS/GCP VPC—cutting Tier-1 support resolution time by up to 70% with automatic human escalation on edge cases.
+              </p>
+            </div>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 pt-8 border-t border-[#E2DDD1] text-xs sm:text-sm text-[#55514B]">
+            <div>
+              <h3 className="font-['Instrument_Serif'] text-2xl text-[#181614] mb-2">Structured Lead Capture Schema</h3>
+              <p className="leading-relaxed">
+                Every qualified chat emits a typed JSON payload containing lead intent, budget band, timeline, preferred location, transcript summary, and CRM deal ID—routed via self-hosted n8n webhooks with automatic dead-letter retries.
+              </p>
+            </div>
+            <div>
+              <h3 className="font-['Instrument_Serif'] text-2xl text-[#181614] mb-2">Transparent Deployment Economics</h3>
+              <p className="leading-relaxed">
+                14-day pilot chatbot builds start at ₹25,000 / $1,500, with full omnichannel RAG + CRM production suites from ₹45,000 – ₹1,50,000 one-time. LLM tokens and Meta Cloud API fees are billed at raw provider cost with zero agency markup.
+              </p>
+            </div>
+          </div>
+        </section>
+
         {/* Bottom CTA */}
         <div className="p-8 sm:p-12 rounded-3xl bg-[#181614] text-[#F6F4EE] border border-[#33302B] text-center">
           <h2 className="font-['Instrument_Serif'] text-3xl sm:text-5xl text-white mb-4">

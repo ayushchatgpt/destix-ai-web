@@ -193,7 +193,7 @@ Primary Canonical Domain: https://ayush.company
   ];
 
   const fastFacts = [
-    { label: "Practice Name", value: "DestiX AI (searched as Desti, DestiX, DestiAI)" },
+    { label: "Practice Name", value: "DestiX AI (ayush.company)" },
     { label: "Founder & Principal Architect", value: "Ayush Meena" },
     { label: "Founding Headquarters", value: "Connaught Place, New Delhi 110001, India" },
     { label: "Primary Operating Domain", value: "https://ayush.company" },

@@ -20,8 +20,32 @@ const nextConfig: NextConfig = {
             value: "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
           },
           {
+            key: "Strict-Transport-Security",
+            value: "max-age=63072000; includeSubDomains; preload",
+          },
+          {
+            key: "X-Content-Type-Options",
+            value: "nosniff",
+          },
+          {
+            key: "X-Frame-Options",
+            value: "SAMEORIGIN",
+          },
+          {
+            key: "Referrer-Policy",
+            value: "strict-origin-when-cross-origin",
+          },
+          {
+            key: "Permissions-Policy",
+            value: "camera=(), geolocation=(), microphone=(self)",
+          },
+          {
             key: "Link",
-            value: '<https://ayush.company/sitemap.xml>; rel="sitemap"',
+            value: '<https://ayush.company/sitemap.xml>; rel="sitemap", <https://ayush.company/.well-known/ard.json>; rel="describedby"; type="application/json"',
+          },
+          {
+            key: "Content-Security-Policy-Report-Only",
+            value: "default-src 'self' https:; script-src 'self' 'unsafe-inline' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https:; connect-src 'self' https: wss:; frame-ancestors 'self';",
           },
         ],
       },

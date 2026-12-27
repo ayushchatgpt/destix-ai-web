@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "AI Automation & Voice Agent Agency in Dubai & UAE | DestiX AI",
+  title: "AI Automation & Voice Agency in Dubai | DestiX AI",
   description:
-    "DestiX AI Dubai: Autonomous AI voice agents for prime UAE real estate, bilingual Arabic/English telephony, sub-45-second speed to lead, and bespoke 3D WebGL storefronts for Dubai Hills, Palm Jebel Ali, and DIFC family offices.",
+    "Dubai and UAE enterprise AI automation agency building n8n CRM systems, bilingual Arabic/English voice agents, and 3D WebGL real estate platforms.",
   keywords: [
     "AI Voice Agent for Dubai Real Estate",
     "Autonomous Telephony for UAE Family Offices",

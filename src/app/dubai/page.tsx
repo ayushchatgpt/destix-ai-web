@@ -109,7 +109,7 @@ export default function DubaiStudioPage() {
           </h1>
 
           <p className="text-base sm:text-lg text-[#55514B] font-['Plus_Jakarta_Sans'] leading-relaxed max-w-2xl mb-8">
-            Engineered by Principal AI Systems Architect Ayush Meena. DestiX AI builds autonomous voice infrastructure and 3D WebGL platforms that capture high-velocity international capital for prime UAE developers, luxury brokerages, and DIFC family offices.
+            DestiX AI engineers sovereign AI automation, self-hosted n8n &amp; CRM pipelines, official WhatsApp Cloud API workflows, 3D WebGL property showcases, and 435ms P50 Arabic/English voice agents for Dubai and UAE developers, family offices, and clinics—aligned with UAE TDRA and PDPL requirements.
           </p>
 
           <div className="flex flex-col sm:flex-row items-center gap-4">

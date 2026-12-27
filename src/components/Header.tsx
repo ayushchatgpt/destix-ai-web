@@ -86,8 +86,8 @@ export function Header({ onOpenBooking }: HeaderProps) {
               className="w-[26px] h-[26px] object-contain shrink-0"
               priority
             />
-            <span className="font-['Instrument_Serif'] text-2xl font-normal tracking-tight text-[#181614]">
-              Desti<span className="italic text-[#2563EB]">X</span>AI
+            <span aria-label="DestiX AI" className="font-['Instrument_Serif'] text-2xl font-normal tracking-tight text-[#181614]">
+              DestiX AI
             </span>
           </Link>
 

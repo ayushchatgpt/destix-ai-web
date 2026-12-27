@@ -292,7 +292,7 @@ export default function LondonVoiceAgentsPage() {
           </h1>
 
           <p className="text-base sm:text-lg text-[#55514B] font-['Plus_Jakarta_Sans'] leading-relaxed max-w-2xl mb-8">
-            The gold standard in conversational AI telephony for London&apos;s prime industries. DestiX AI engineers autonomous voice systems with sub-500ms acoustic parity—powering Mayfair &amp; Kensington prime estate brokerages, Canary Wharf fintech KYC verification, Harley Street private clinics, and Shoreditch tech scale-ups with BT SIP trunking and full UK GDPR compliance.
+            DestiX AI is a full-stack AI automation and voice agency serving London and the UK across Mayfair real estate, Canary Wharf fintech, and Harley Street clinics. We deploy GDPR-compliant n8n &amp; CRM automations, WhatsApp Business systems, and 435ms P50 British RP voice agents over +44 BT/Gamma SIP trunks hosted on AWS London (eu-west-2), delivered with 100% client code ownership.
           </p>
 
           <div className="flex flex-col sm:flex-row items-center gap-4">

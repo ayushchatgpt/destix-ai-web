@@ -544,7 +544,7 @@ export const CANONICAL_LOCATIONS_REGISTRY: Record<string, CanonicalLocationMeta>
   netherlands: {
     slug: "/netherlands",
     locationName: "Netherlands (Amsterdam & Rotterdam)",
-    title: "AI Automation & Voice Agent Agency in the Netherlands (Amsterdam & Rotterdam) | DestiX AI",
+    title: "AI Automation Agency in Netherlands | DestiX AI",
     h1: "AI Automation & Voice Agent Agency in the",
     h1Highlight: "Netherlands.",
     directSummary:
@@ -563,7 +563,7 @@ export const CANONICAL_LOCATIONS_REGISTRY: Record<string, CanonicalLocationMeta>
   germany: {
     slug: "/germany",
     locationName: "Germany (Berlin, Munich & Frankfurt)",
-    title: "AI Automation & Voice Agent Agency in Germany (Berlin, Munich & Frankfurt) | DestiX AI",
+    title: "AI Automation & Voice Agency in Germany | DestiX AI",
     h1: "AI Automation & Voice Agent Agency in",
     h1Highlight: "Germany.",
     directSummary:

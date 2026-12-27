@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "AEO & GEO Agency | Answer & Generative Engine Optimization | DestiX AI",
+  title: "AEO & GEO Agency | AI Search Optimization | DestiX AI",
   description:
-    "Dominate AI search rankings across ChatGPT, Perplexity, Claude, Google Gemini, and SearchGPT. DestiX AI engineers machine-readable knowledge graphs, llms.txt, ARD standards, and authoritative benchmark citations.",
+    "Technical Answer Engine and Generative Engine Optimization engineering: JSON-LD entity graphs, valid llms.txt & ARD manifests, and AI citation growth.",
   keywords: [
     "aeo agency",
     "answer engine optimization",

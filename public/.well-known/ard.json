@@ -1,42 +1,66 @@
 {
   "$schema": "https://agenticresourcediscovery.org/context/v1",
+  "specVersion": "1.0",
   "name": "DestiX AI",
-  "description": "DestiX AI Enterprise Telephony, Autonomous AI Agents, CRM Integration & Spatial Computing. Founded by Ayush Meena in New Delhi with deployment hubs in New York, London, Miami, Dubai, and Mumbai.",
-  "uri": "https://ayush.company",
-  "endpoints": {
-    "mcp": "https://ayush.company/api/mcp",
-    "mcpServerCard": "https://ayush.company/.well-known/mcp/server-card.json",
-    "aiCatalog": "https://ayush.company/.well-known/ai-catalog.json",
-    "openApi": "https://ayush.company/openapi.json",
-    "aiPlugin": "https://ayush.company/.well-known/ai-plugin.json",
-    "llmsTxt": "https://ayush.company/llms.txt",
-    "llmsFullTxt": "https://ayush.company/llms-full.txt"
-  },
-  "capabilities": [
-    "voice_telephony_agents",
-    "ai_receptionist",
-    "crm_bidirectional_sync",
-    "n8n_private_cloud_workflows",
-    "lead_qualification_automation",
-    "appointment_booking_automation",
-    "enterprise_ai_consulting",
-    "spatial_3d_webgl_storefronts",
-    "meta_whatsapp_business_automation",
-    "answer_engine_optimization_aeo",
-    "generative_engine_optimization_geo"
+  "description": "DestiX AI Enterprise AI Automation, Self-Hosted n8n & CRM Orchestration, Sub-500ms Voice Telephony & Spatial Web Systems. Founded by Ayush Meena in Connaught Place, New Delhi with remote and on-site delivery across India, UK, US, UAE, France, Netherlands, and Germany.",
+  "uri": "https://ayush.company/",
+  "entries": [
+    {
+      "identifier": "urn:air:ayush-company:mcp-server-card",
+      "displayName": "DestiX AI MCP Server Card",
+      "type": "application/mcp-server-card+json",
+      "url": "https://ayush.company/.well-known/mcp/server-card.json",
+      "representativeQueries": [
+        "Connect to DestiX AI MCP endpoint for services, pricing, and architecture capabilities",
+        "Inspect DestiX AI MCP server tools and machine-readable agency metadata"
+      ]
+    },
+    {
+      "identifier": "urn:air:ayush-company:openapi-spec",
+      "displayName": "DestiX AI OpenAPI Specification",
+      "type": "application/openapi+json",
+      "url": "https://ayush.company/openapi.json",
+      "representativeQueries": [
+        "View OpenAPI schema for DestiX AI public service, pricing, and FAQ APIs",
+        "Integrate automated lead qualification or diagnostic endpoints at ayush.company"
+      ]
+    },
+    {
+      "identifier": "urn:air:ayush-company:services-registry",
+      "displayName": "DestiX AI Services Registry",
+      "type": "application/json",
+      "url": "https://ayush.company/api/services",
+      "representativeQueries": [
+        "What AI automation, n8n workflow, WhatsApp, and voice services does DestiX AI build?",
+        "Which CRMs and regional telecom compliance frameworks does DestiX AI support?"
+      ]
+    },
+    {
+      "identifier": "urn:air:ayush-company:pricing-registry",
+      "displayName": "DestiX AI Pricing & Carrier Unit Economics",
+      "type": "application/json",
+      "url": "https://ayush.company/api/pricing",
+      "representativeQueries": [
+        "How much do DestiX AI pilot sprints, monthly retainers, and carrier voice minutes cost in INR, USD, GBP, EUR, and AED?",
+        "Compare DestiX AI pass-through telephony economics vs bundled SaaS voice platforms"
+      ]
+    },
+    {
+      "identifier": "urn:air:ayush-company:engineering-faq",
+      "displayName": "DestiX AI Structured Engineering FAQ",
+      "type": "application/json",
+      "url": "https://ayush.company/api/faq",
+      "representativeQueries": [
+        "How does DestiX AI achieve 435ms P50 conversational voice latency and TRAI/TCPA/GDPR compliance?",
+        "How does private VPC hosting give clients 100% source code and workflow ownership?"
+      ]
+    }
   ],
-  "verification": {
-    "status": "verified_enterprise_agency",
-    "auditScore": 99.8,
-    "medianLatencyMs": 435,
-    "passThroughTelephony": true,
-    "sovereignDataHosting": true
-  },
   "contact": {
     "founder": "Ayush Meena",
-    "title": "Principal AI Systems Architect",
+    "title": "Founder & Principal AI Systems Architect",
     "email": "destix@ayush.company",
-    "phone": "+918076049280",
+    "phone": "+918319699748",
     "linkedin": "https://www.linkedin.com/in/ayush-meena-065a89380/"
   }
 }

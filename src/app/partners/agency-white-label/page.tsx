@@ -112,6 +112,54 @@ export default function AgencyWhiteLabelPage() {
               </div>
             ))}
           </div>
+
+          {/* Partner Margin Economics & NDA SLA */}
+          <div className="mt-14 p-8 sm:p-12 rounded-3xl bg-[#F6F4EE] border border-[#E2DDD1]">
+            <div className="max-w-3xl mb-8">
+              <span className="text-[11px] font-mono tracking-widest uppercase text-[#B88746] font-semibold block mb-2">
+                2027 PARTNER ECONOMICS &amp; NDA FULFILLMENT
+              </span>
+              <h2 className="font-['Instrument_Serif'] text-3xl sm:text-5xl text-[#181614] mb-3">
+                Wholesale Agency Margin &amp; 14-Day Delivery SLA
+              </h2>
+              <p className="text-sm sm:text-base text-[#55514B] leading-relaxed">
+                Designed for performance marketing agencies, RevOps consultancies, and CRM integrators across India, UK, US, UAE, and Europe. Every build ships under strict mutual NDA with zero DestiX AI branding, full client VPC ownership, and direct Slack/WhatsApp engineering escalation.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+              <div className="p-6 rounded-2xl bg-white border border-[#E2DDD1]">
+                <div className="text-[10px] font-mono uppercase text-[#B88746] font-bold mb-1">TIER 01 • PILOT SPRINT</div>
+                <h3 className="font-['Instrument_Serif'] text-2xl text-[#181614] mb-2">Single-Channel Pilot</h3>
+                <p className="text-xs sm:text-sm text-[#55514B] leading-relaxed mb-3">
+                  1 AI Voice Agent or WhatsApp RAG + CRM webhook delivered in 14 days. Wholesale partner rate from ₹20,000 / $1,100; typical agency retail ₹35,000–₹60,000 / $2,000–$3,500.
+                </p>
+                <div className="text-xs font-mono font-bold text-[#181614]">Margin: 30–40%</div>
+              </div>
+              <div className="p-6 rounded-2xl bg-white border border-[#E2DDD1]">
+                <div className="text-[10px] font-mono uppercase text-[#B88746] font-bold mb-1">TIER 02 • GROWTH RETAINER</div>
+                <h3 className="font-['Instrument_Serif'] text-2xl text-[#181614] mb-2">n8n + Voice + WhatsApp</h3>
+                <p className="text-xs sm:text-sm text-[#55514B] leading-relaxed mb-3">
+                  Full inbound/outbound speed-to-lead, 14-field HubSpot/GHL/Zoho sync, and prompt optimization under your agency domain. Wholesale carrier telephony passed at raw cost.
+                </p>
+                <div className="text-xs font-mono font-bold text-[#181614]">Margin: 25–35% Recurring</div>
+              </div>
+              <div className="p-6 rounded-2xl bg-white border border-[#E2DDD1]">
+                <div className="text-[10px] font-mono uppercase text-[#B88746] font-bold mb-1">TIER 03 • ENTERPRISE VPC</div>
+                <h3 className="font-['Instrument_Serif'] text-2xl text-[#181614] mb-2">Sovereign Multi-Agent Stack</h3>
+                <p className="text-xs sm:text-sm text-[#55514B] leading-relaxed mb-3">
+                  Custom AWS/GCP VPC clusters, TRAI/Ofcom/TCPA/GDPR compliance engineering, and 3D Next.js conversion sites delivered in 21–30 days with full source handover.
+                </p>
+                <div className="text-xs font-mono font-bold text-[#181614]">Margin: 25–35% + Upsell</div>
+              </div>
+            </div>
+
+            <div className="flex flex-wrap gap-4 text-xs font-mono text-[#181614]">
+              <Link href="/studio" className="underline hover:text-[#B88746]">Test Live White-Label Voice Quality →</Link>
+              <Link href="/pricing" className="underline hover:text-[#B88746]">Compare Published Retail Tiers →</Link>
+              <Link href="/case-studies" className="underline hover:text-[#B88746]">Inspect Client Proof →</Link>
+            </div>
+          </div>
         </div>
       </section>
 

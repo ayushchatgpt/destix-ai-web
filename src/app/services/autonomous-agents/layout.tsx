@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Autonomous AI Agents & Multi-Agent Systems for Enterprise | DestiX AI",
+  title: "Autonomous AI Agents & Multi-Agent Systems | DestiX AI",
   description:
-    "Production-grade autonomous AI agents built with LangGraph, multi-agent swarms, and deterministic tool execution. Automated lead research, competitor monitoring, document analysis, and operations. Principal: Ayush Meena.",
+    "Production autonomous AI agents built on LangGraph with deterministic CRM tool execution, human escalation, and full audit logging inside your VPC.",
   keywords: [
     "autonomous ai agents",
     "multi agent systems enterprise",

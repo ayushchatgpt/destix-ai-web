@@ -206,18 +206,20 @@ export function FinalDeploymentFooter({ onOpenBooking }: FinalDeploymentFooterPr
           </div>
         </div>
 
-        {/* Layer 4: Dedicated AI Crawler & Discovery Endpoints Bar */}
+        {/* Layer 4: Dedicated AI Crawler, Solutions & Multilingual Discovery Bar */}
         <div className="pt-6 pb-4 border-b border-[#25221F] flex flex-wrap items-center justify-between gap-4 text-[11px] font-['JetBrains_Mono'] text-[#888277]">
           <div className="flex flex-wrap items-center gap-3">
-            <span className="text-[#B88746] font-semibold uppercase">For AI Agents &amp; Crawlers:</span>
+            <span className="text-[#B88746] font-semibold uppercase">Discovery &amp; Guides:</span>
             <Link href="/ai" className="text-[#F6EFE2] hover:text-[#B88746] transition-colors">Facts (/ai)</Link>
             <a href="/llms.txt" className="hover:text-[#F6EFE2] transition-colors">llms.txt</a>
-            <a href="/api/services" className="hover:text-[#F6EFE2] transition-colors">/api/services</a>
-            <a href="/api/pricing" className="hover:text-[#F6EFE2] transition-colors">/api/pricing</a>
-            <a href="/api/faq" className="hover:text-[#F6EFE2] transition-colors">/api/faq</a>
-            <a href="/openapi.json" className="hover:text-[#F6EFE2] transition-colors">openapi.json</a>
+            <Link href="/services/ai-chatbots" className="hover:text-[#F6EFE2] transition-colors">AI Chatbots</Link>
+            <Link href="/services/autonomous-agents" className="hover:text-[#F6EFE2] transition-colors">Autonomous Agents</Link>
+            <Link href="/blog" className="hover:text-[#F6EFE2] transition-colors">Blog</Link>
             <Link href="/guides" className="hover:text-[#F6EFE2] transition-colors">Technical Guides</Link>
             <Link href="/rankings" className="hover:text-[#F6EFE2] transition-colors">Vendor Comparisons</Link>
+            <Link href="/uk" className="hover:text-[#F6EFE2] transition-colors">UK Hub</Link>
+            <Link href="/france" className="hover:text-[#F6EFE2] transition-colors">France</Link>
+            <Link href="/fr/agent-vocal-ia" className="hover:text-[#F6EFE2] transition-colors">France (FR)</Link>
           </div>
           <div className="text-[#A89F93]">
             <span>WhatsApp Desk: +91 83196 99748</span>

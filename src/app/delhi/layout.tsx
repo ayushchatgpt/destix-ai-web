@@ -1,9 +1,9 @@
 ﻿import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "AI Automation & Voice Agent Agency in Delhi NCR | DestiX AI",
+  title: "AI Automation & Voice Agency in Delhi NCR | DestiX AI",
   description:
-    "Deploy enterprise autonomous AI voice agents in Delhi NCR and North India with DestiX AI (HQ: Connaught Place, New Delhi). Native Hinglish, sub-45s speed-to-lead, audited 435ms P50 latency, and 100% compliant TRAI DLT 140/160 series carrier routing on Airtel & Jio PRI lines.",
+    "Connaught Place AI automation agency building n8n CRM pipelines, WhatsApp Cloud API systems, Next.js web builds, and 435ms Hinglish voice agents.",
   alternates: {
     canonical: "https://ayush.company/delhi",
   },

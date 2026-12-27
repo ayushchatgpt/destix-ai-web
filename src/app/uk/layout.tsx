@@ -1,19 +1,20 @@
 ﻿import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "AI Automation & Voice Agent Agency in the United Kingdom | DestiX AI",
+  title: "AI Automation & Voice Agency in the UK | DestiX AI",
   description:
-    "Deploy the UK's leading enterprise autonomous AI voice agents with DestiX AI. Carrier-grade British RP voice telephony, +44 geographic DIDs, BT & Gamma SIP interconnects, TPS scrubbing, and sovereign UK data residency.",
+    "UK AI automation and voice engineering with sovereign AWS London hosting, BT/Gamma SIP telephony, TPS compliance, and n8n/CRM workflows.",
   alternates: {
     canonical: "https://ayush.company/uk",
   },
   openGraph: {
-    title: "AI Automation & Voice Agent Agency in the United Kingdom | DestiX AI",
+    title: "AI Automation & Voice Agency in the UK | DestiX AI",
     description:
-      "Deploy the UK's leading enterprise autonomous AI voice agents with DestiX AI. Carrier-grade British RP voice telephony, +44 geographic DIDs, BT & Gamma SIP interconnects, TPS scrubbing, and sovereign UK data residency.",
+      "UK AI automation and voice engineering with sovereign AWS London hosting, BT/Gamma SIP telephony, TPS compliance, and n8n/CRM workflows.",
     url: "https://ayush.company/uk",
     siteName: "DestiX AI",
     type: "website",
+    images: [{ url: "https://ayush.company/og-image.png", width: 1200, height: 630, alt: "DestiX AI United Kingdom" }],
   },
 };
 

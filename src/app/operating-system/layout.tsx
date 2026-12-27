@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "DestiX Operating System | Full-Stack Enterprise Voice & CRM Automation",
+  title: "DestiX Operating System | AI & CRM Core | DestiX AI",
   description:
-    "Explore the DestiX Autonomous Operating System: Telephony Carrier Layer, Realtime Conversational Engine, Deterministic CRM Synchronization, and Autonomous WhatsApp Dispatch.",
+    "Unified enterprise AI architecture linking private n8n orchestration, 435ms voice telephony, WhatsApp Cloud API, and bi-directional CRM pipelines.",
   keywords: [
     "destix operating system",
     "ai voice operating system",

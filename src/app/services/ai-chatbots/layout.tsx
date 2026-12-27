@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Enterprise AI Chatbots & Multilingual RAG Systems | DestiX AI",
+  title: "Enterprise AI Chatbots & RAG Systems | DestiX AI",
   description:
-    "Grounded, hallucination-free enterprise AI chatbots deployed across Meta WhatsApp Business API, Web embeds, and mobile apps. Hybrid vector search (Pinecone/pgvector), sub-800ms response time, 100% data privacy. Principal: Ayush Meena.",
+    "Deploy grounded, hallucination-free enterprise AI chatbots across Meta WhatsApp Business API and Web using Pinecone/pgvector hybrid RAG pipelines.",
   keywords: [
     "enterprise ai chatbot",
     "custom ai chatbot development",

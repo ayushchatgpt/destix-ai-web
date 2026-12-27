@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "AI CRM Integration & Automated Telephony Pipelines | DestiX AI",
+  title: "AI CRM Integration & Telephony Sync | DestiX AI",
   description:
-    "Enterprise AI CRM automation connecting HubSpot, Salesforce, Zoho, LeadSquared, and GoHighLevel to sub-500ms voice agents and WhatsApp pipelines. Zero manual lead entry, sub-2s sync. Principal: Ayush Meena.",
+    "Bi-directional 14-field CRM automation syncing HubSpot, Salesforce, Zoho CRM, LeadSquared, and GoHighLevel with voice and WhatsApp events.",
   keywords: [
     "ai crm automation",
     "ai crm integration",

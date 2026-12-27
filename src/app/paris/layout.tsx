@@ -1,19 +1,25 @@
 ﻿import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "AI Automation & Voice Agent Agency in Paris | DestiX AI",
+  title: "AI Automation & Voice Agency in Paris | DestiX AI",
   description:
-    "Déployez des services d automatisation IA et agents vocaux souverain à Paris et en France. Téléphonie autonome pour maisons de luxe, cabinets médicaux et entreprises B2B. Latence acoustique 435ms P50 (sub-500ms), conformité intégrale RGPD & ARCEP, interconnects SIP Orange & Twilio EU.",
+    "Paris enterprise AI automation, private EU VPC n8n/CRM pipelines, French/English 435ms voice agents, and CNIL/GDPR compliance across Ile-de-France.",
   alternates: {
     canonical: "https://ayush.company/paris",
+    languages: {
+      en: "https://ayush.company/paris",
+      "fr-FR": "https://ayush.company/fr/agent-vocal-ia",
+      "x-default": "https://ayush.company/paris",
+    },
   },
   openGraph: {
-    title: "AI Automation & Voice Agent Agency in Paris | DestiX AI",
+    title: "AI Automation & Voice Agency in Paris | DestiX AI",
     description:
-      "Déployez des services d automatisation IA et agents vocaux souverain à Paris et en France. Téléphonie autonome pour maisons de luxe, cabinets médicaux et entreprises B2B. Latence acoustique 435ms P50 (sub-500ms), conformité intégrale RGPD & ARCEP, interconnects SIP Orange & Twilio EU.",
+      "Paris enterprise AI automation, private EU VPC n8n/CRM pipelines, French/English 435ms voice agents, and CNIL/GDPR compliance across Ile-de-France.",
     url: "https://ayush.company/paris",
     siteName: "DestiX AI",
     type: "website",
+    images: [{ url: "https://ayush.company/og-image.png", width: 1200, height: 630, alt: "DestiX AI Paris" }],
   },
 };
 

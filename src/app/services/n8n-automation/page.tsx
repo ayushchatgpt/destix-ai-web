@@ -168,6 +168,60 @@ export default function N8nAutomationPage() {
           </div>
         </section>
 
+        {/* VPC Architecture, Retry Engineering & FAQs */}
+        <section className="mb-20 p-8 sm:p-12 rounded-3xl bg-white border border-[#E2DDD1] shadow-xs">
+          <div className="max-w-3xl mb-10">
+            <span className="text-[11px] font-mono tracking-widest uppercase text-[#B88746] font-semibold block mb-2">
+              2027 VPC DEPLOYMENT &amp; RELIABILITY SPEC
+            </span>
+            <h2 className="font-['Instrument_Serif'] text-3xl sm:text-5xl text-[#181614] mb-4">
+              Docker &amp; Kubernetes Orchestration With Zero Data Leaks
+            </h2>
+            <p className="text-sm sm:text-base text-[#55514B] font-['Plus_Jakarta_Sans'] leading-relaxed">
+              Every DestiX AI n8n deployment runs inside your own AWS (Mumbai ap-south-1, London eu-west-2, US-East, or Frankfurt eu-central-1), GCP, or bare-metal cluster. We decouple webhook ingestion from queue workers via Redis, store state in managed PostgreSQL, and version-control every workflow JSON inside your GitHub repository.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
+            <div className="p-6 rounded-2xl bg-[#F6F4EE] border border-[#E2DDD1]">
+              <div className="text-[10px] font-mono uppercase tracking-wider text-[#B88746] font-bold mb-2">SPEC 01 • RELIABILITY</div>
+              <h3 className="font-['Instrument_Serif'] text-2xl text-[#181614] mb-2">Dead-Letter Queue &amp; Backoff</h3>
+              <p className="text-xs sm:text-sm text-[#55514B] leading-relaxed">
+                When HubSpot, Salesforce, Zoho, or LeadSquared rate-limits an API burst, failed payloads route to a Postgres dead-letter queue with exponential backoff retries and instant Slack/WhatsApp alerts—ensuring zero dropped leads.
+              </p>
+            </div>
+            <div className="p-6 rounded-2xl bg-[#F6F4EE] border border-[#E2DDD1]">
+              <div className="text-[10px] font-mono uppercase tracking-wider text-[#B88746] font-bold mb-2">SPEC 02 • VOICE &amp; WHATSAPP</div>
+              <h3 className="font-['Instrument_Serif'] text-2xl text-[#181614] mb-2">Native Telephony Triggers</h3>
+              <p className="text-xs sm:text-sm text-[#55514B] leading-relaxed">
+                Connects Meta Lead Ads, Google Lead Forms, and Typeform submissions straight to our 435ms P50 SIP/WebRTC outbound dialer in under 45 seconds, then dispatches zero-markup WhatsApp Cloud API follow-ups automatically.
+              </p>
+            </div>
+            <div className="p-6 rounded-2xl bg-[#F6F4EE] border border-[#E2DDD1]">
+              <div className="text-[10px] font-mono uppercase tracking-wider text-[#B88746] font-bold mb-2">SPEC 03 • OWNERSHIP</div>
+              <h3 className="font-['Instrument_Serif'] text-2xl text-[#181614] mb-2">100% Client IP &amp; Pricing</h3>
+              <p className="text-xs sm:text-sm text-[#55514B] leading-relaxed">
+                Start with a 14-day Pilot Sprint (₹25,000 / $1,500) migrating your highest-cost Zapier/Make flows, or commission a full multi-worker VPC cluster (₹60,000 – ₹2,50,000+) with zero ongoing per-task SaaS markups.
+              </p>
+            </div>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 pt-8 border-t border-[#E2DDD1] text-xs sm:text-sm text-[#55514B]">
+            <div>
+              <h3 className="font-['Instrument_Serif'] text-2xl text-[#181614] mb-2">Can you migrate our existing Zapier or Make workflows?</h3>
+              <p className="leading-relaxed">
+                Yes. We audit your highest-volume Zaps and Scenarios, rebuild them as idempotent n8n workflows with custom TypeScript/Python nodes, and run shadow verification before cutting over live traffic.
+              </p>
+            </div>
+            <div>
+              <h3 className="font-['Instrument_Serif'] text-2xl text-[#181614] mb-2">How does this compare on cost at 500k+ tasks/month?</h3>
+              <p className="leading-relaxed">
+                Clients typically cut automation software spend by 70–85%—replacing $600–$2,000+/month Zapier/Make bills with fixed ~$50–$120/month cloud compute. See <Link href="/pricing" className="underline text-[#181614]">Published Pricing</Link> and <Link href="/case-studies" className="underline text-[#181614]">Case Studies</Link>.
+              </p>
+            </div>
+          </div>
+        </section>
+
         {/* Bottom CTA */}
         <div className="p-8 sm:p-12 rounded-3xl bg-[#181614] text-[#F6F4EE] border border-[#33302B] text-center">
           <h2 className="font-['Instrument_Serif'] text-3xl sm:text-5xl text-white mb-4">

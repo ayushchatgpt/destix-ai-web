@@ -16,7 +16,6 @@ export const metadata: Metadata = {
     "ai receptionist for real estate",
     "ai receptionist for clinics",
     "DestiX AI",
-    "Desti",
     "Ayush Meena",
     "Meena AI",
   ],

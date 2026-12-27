@@ -43,9 +43,9 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: "DestiX AI | Enterprise AI Automation Agency & Sub-500ms Voice Systems",
+  title: "DestiX AI | AI Automation & Sub-500ms Voice Agency",
   description:
-    "DestiX AI builds self-hosted n8n & CRM workflows, sub-500ms AI voice agents, zero-markup WhatsApp Cloud API systems, Next.js/3D conversion websites, and technical AEO/GEO across India, UK, US, UAE, Netherlands, Germany & France.",
+    "Enterprise AI automation agency building private n8n CRM workflows, WhatsApp Cloud API systems, 435ms P50 voice agents, and technical AEO/GEO.",
   keywords: [
     "enterprise ai automation agency",
     "ai voice services",

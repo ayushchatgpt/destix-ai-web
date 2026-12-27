@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Enterprise n8n Workflow Automation & Self-Hosted Orchestration | DestiX AI",
+  title: "Self-Hosted n8n Workflow Automation | DestiX AI",
   description:
-    "Enterprise-grade n8n automation consultant and deployment practice. Private Docker/Kubernetes clusters, deterministic webhook orchestration, Zapier/Make migrations, and zero third-party data leaks. Principal: Ayush Meena.",
+    "Deploy self-hosted Dockerized n8n clusters in your own AWS or GCP VPC, eliminating Zapier and Make per-task fees with deterministic error recovery.",
   keywords: [
     "n8n automation consultant",
     "enterprise n8n agency",

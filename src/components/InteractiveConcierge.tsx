@@ -339,11 +339,11 @@ export function InteractiveConcierge() {
 
   return (
     <>
-      {/* Discreet Passive Floating Pill (Bottom Right — Offset cleanly above Sticky Conversion Bar on /) */}
+      {/* Discreet Passive Floating Pill (Bottom Right — Hidden/Compact on mobile so Hero CTAs are never occluded) */}
       {!isOpen && (
         <div
           className={`fixed right-3 sm:right-6 z-50 flex flex-col items-end gap-2.5 ${
-            isHomeRoute ? "bottom-14 sm:bottom-16" : "bottom-5 sm:bottom-6"
+            isHomeRoute ? "bottom-3 sm:bottom-16" : "bottom-3 sm:bottom-6"
           }`}
         >
           {/* Contextual Teaser (Desktop only, never overlaps mobile hero buttons) */}

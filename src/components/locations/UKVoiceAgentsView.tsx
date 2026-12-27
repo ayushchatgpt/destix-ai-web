@@ -361,7 +361,7 @@ export default function UKVoiceAgentsPage() {
           </h1>
 
           <p className="text-base sm:text-lg text-[#55514B] font-['Plus_Jakarta_Sans'] leading-relaxed max-w-2xl mb-8">
-            Engineered for British enterprise commerce and public infrastructure. DestiX AI deploys autonomous conversational voice systems with deterministic sub-500ms acoustic parity—automating UK estate agent viewings, NHS and private clinic patient triage, Canary Wharf fintech qualification, and B2B SaaS demo scheduling with Ofcom-compliant +44 telephony.
+            DestiX AI is a full-stack AI automation and voice agency serving the United Kingdom (London, Manchester, Birmingham, Edinburgh, Bristol, and Leeds). We deploy GDPR-sovereign n8n &amp; CRM automations, official WhatsApp Business workflows, and 435ms P50 British RP voice agents over +44 BT/Openreach/Gamma SIP trunks hosted on AWS London (eu-west-2).
           </p>
 
           <div className="flex flex-col sm:flex-row items-center gap-4">

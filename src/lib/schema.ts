@@ -22,24 +22,11 @@ export function buildRootGraph() {
         "@id": `${BASE_URL}/#organization`,
         "name": "DestiX AI",
         "alternateName": [
+          "DestiX AI",
           "DestiX AI Studio",
-          "Desti",
           "DestiX",
-          "DestiAI",
-          "Destie",
-          "Deste",
-          "Dste",
-          "Desties",
-          "Destex",
-          "Ayush DestiX",
-          "Ayush Desti",
-          "Ayush Deste",
-          "Ayush Destex",
           "Ayush Meena AI",
           "Ayush Meena DestiX",
-          "Meena AI",
-          "Desti AI Agency",
-          "Desti Voice Agency",
           "ayush.company"
         ],
         "legalName": "DestiX AI Autonomous Systems Studio",
@@ -60,7 +47,6 @@ export function buildRootGraph() {
             "Ayush",
             "Ayush Meena AI",
             "Ayush DestiX",
-            "Ayush Desti",
             "Meena AI",
             "Ayush AI"
           ],
@@ -109,7 +95,7 @@ export function buildRootGraph() {
         "@id": `${BASE_URL}/#website`,
         "url": BASE_URL,
         "name": "DestiX AI",
-        "alternateName": ["Desti", "DestiX", "DestiX AI", "DestiAI"],
+        "alternateName": ["DestiX", "DestiX AI", "DestiX AI Studio", "ayush.company"],
         "publisher": {
           "@id": `${BASE_URL}/#organization`
         }

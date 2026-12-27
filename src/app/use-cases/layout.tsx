@@ -12,7 +12,6 @@ export const metadata: Metadata = {
     "Premier UAE Luxury Real Estate Advisory",
     "UAE Luxury Real Estate Advisory",
     "DestiX AI",
-    "Desti",
     "Ayush Meena",
     "high-ticket real estate marketing",
   ],

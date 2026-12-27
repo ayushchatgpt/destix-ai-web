@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "3D Websites & WebGL Digital Architecture | DestiX AI — Ayush Meena",
+  title: "3D WebGL & Next.js Digital Architecture | DestiX AI",
   description:
-    "Award-winning 3D websites, WebGL spatial environments, and bespoke luxury real estate digital storefronts. Engineered in Next.js & Three.js by Ayush Meena at DestiX AI (Desti).",
+    "Bespoke 60 FPS Next.js websites and Three.js WebGL spatial experiences engineered by Ayush Meena at DestiX AI for high-ticket real estate and B2B.",
   keywords: [
     "3D website",
     "3D websites",
@@ -14,7 +14,6 @@ export const metadata: Metadata = {
     "real estate agency website",
     "luxury real estate web design",
     "DestiX AI",
-    "Desti",
     "Ayush Meena",
     "Ayush",
     "creative technologist",

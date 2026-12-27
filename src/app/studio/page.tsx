@@ -61,6 +61,44 @@ function StudioContent() {
         />
       </div>
 
+      {/* SSR-Readable Voice Latency Methodology & Scenarios */}
+      <section className="border-t border-[#2D2824] bg-[#131210] py-16 px-5 sm:px-6">
+        <div className="max-w-6xl mx-auto">
+          <div className="max-w-3xl mb-10">
+            <span className="text-[11px] font-mono uppercase tracking-widest text-[#B88746] block mb-2">
+              LIVE WEBRTC VOICE BENCHMARK // 435MS P50 LATENCY
+            </span>
+            <h1 className="font-['Instrument_Serif'] text-3xl sm:text-5xl text-[#F6EFE2] mb-4">
+              DestiX AI Live Voice Demo Studio (2027 Production Engine)
+            </h1>
+            <p className="text-sm sm:text-base text-[#C5BDB1] leading-relaxed">
+              Audition DestiX AI&apos;s sub-500ms conversational voice agents directly in your browser over encrypted WebRTC audio. Each preset mirrors a live enterprise deployment across luxury real estate, private clinics, D2C order confirmation, and B2B reception—complete with sub-200ms barge-in interruption handling and multilingual code-switching.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-xs sm:text-sm text-[#A89F93]">
+            <div className="p-6 rounded-2xl bg-[#1A1815] border border-[#2D2824]">
+              <h2 className="font-['Instrument_Serif'] text-2xl text-[#F6EFE2] mb-2">1. Real Estate Speed-to-Lead</h2>
+              <p className="leading-relaxed">
+                Qualifies Meta/Google property leads in under 45 seconds across Delhi NCR, Mumbai, Dubai, and London—capturing budget, configuration, and booking site visits directly into HubSpot, Salesforce, or LeadSquared.
+              </p>
+            </div>
+            <div className="p-6 rounded-2xl bg-[#1A1815] border border-[#2D2824]">
+              <h2 className="font-['Instrument_Serif'] text-2xl text-[#F6EFE2] mb-2">2. Clinic &amp; Patient Triage</h2>
+              <p className="leading-relaxed">
+                Answers inbound patient calls 24/7 with zero hold music, handles appointment rescheduling, backfills cancellations, and dispatches instant WhatsApp calendar passes.
+              </p>
+            </div>
+            <div className="p-6 rounded-2xl bg-[#1A1815] border border-[#2D2824]">
+              <h2 className="font-['Instrument_Serif'] text-2xl text-[#F6EFE2] mb-2">3. 435ms P50 Telephony Physics</h2>
+              <p className="leading-relaxed">
+                Measured across 524,000 synthetic calls (CERN Zenodo DOI 10.5281/zenodo.24435851), direct SIP/WebRTC streaming eliminates the 1,500ms+ wrapper lag common on third-party SaaS voice platforms.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <BookingModal isOpen={bookingOpen} onClose={() => setBookingOpen(false)} />
     </div>
   );

@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Live AI Voice Demo Studio (Test Sub-500ms Agents) | DestiX AI",
+  title: "Live AI Voice Demo Studio | Sub-500ms Agents | DestiX AI",
   description:
-    "Test DestiX AI's live conversational voice agents directly in your browser across Real Estate, Clinics, D2C E-Commerce, and Enterprise Receptionist workflows with sub-500ms latency.",
+    "Test DestiX AI sub-500ms conversational voice agents live in your browser across real estate, private healthcare clinics, and enterprise reception.",
   alternates: {
     canonical: "https://ayush.company/studio",
   },

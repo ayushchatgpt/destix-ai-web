@@ -145,6 +145,7 @@ export function buildDatasetNode() {
     ],
     creator: { "@id": "https://ayush.company/#person" },
     publisher: { "@id": "https://ayush.company/#organization" },
+    license: "https://creativecommons.org/licenses/by/4.0/",
     measurementTechnique: "Automated SIP/WebRTC audio turn-taking RTT instrumentation (P50 435ms)",
   };
 }

@@ -1,13 +1,13 @@
 ﻿import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Book a Consultation with Ayush Meena | DestiX AI Private Desk",
+  title: "Book an AI Consultation | Ayush Meena | DestiX AI",
   description:
-    "Schedule a 30-minute diagnostic session directly with Ayush Meena at DestiX AI (Desti). Architecture reviews, voice agent feasibility audits, and bespoke 3D web scoping.",
+    "Schedule a 30-minute architecture and AI automation scoping session directly with Ayush Meena at DestiX AI for voice, n8n, and web engineering.",
   keywords: [
     "Contact DestiX AI",
     "Ayush Meena contact",
-    "Desti consultation",
+    "DestiX AI consultation",
     "book AI diagnostic call",
     "destix@ayush.company",
     "DestiX AI desk",

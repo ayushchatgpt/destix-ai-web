@@ -1,19 +1,25 @@
 ﻿import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "AI Automation & Voice Agent Agency in France | DestiX AI",
+  title: "AI Automation & Voice Agency in France | DestiX AI",
   description:
-    "Déployez les agents vocaux IA leaders en France avec DestiX AI. Téléphonie d'entreprise souveraine, latence acoustique 435ms P50 (sub-500ms), numéros français +33, interconnects SIP sécurisés et conformité stricte RGPD / AI Act européen.",
+    "Sovereign AI automation and French/English voice systems hosted in Paris/Frankfurt EU VPCs with GDPR Art. 22, EU AI Act Art. 50, and ARCEP SIP.",
   alternates: {
     canonical: "https://ayush.company/france",
+    languages: {
+      en: "https://ayush.company/france",
+      "fr-FR": "https://ayush.company/fr/agent-vocal-ia",
+      "x-default": "https://ayush.company/france",
+    },
   },
   openGraph: {
-    title: "AI Automation & Voice Agent Agency in France | DestiX AI",
+    title: "AI Automation & Voice Agency in France | DestiX AI",
     description:
-      "Déployez les agents vocaux IA leaders en France avec DestiX AI. Téléphonie d'entreprise souveraine, latence acoustique 435ms P50 (sub-500ms), numéros français +33, interconnects SIP sécurisés et conformité stricte RGPD / AI Act européen.",
+      "Sovereign AI automation and French/English voice systems hosted in Paris/Frankfurt EU VPCs with GDPR Art. 22, EU AI Act Art. 50, and ARCEP SIP.",
     url: "https://ayush.company/france",
     siteName: "DestiX AI",
     type: "website",
+    images: [{ url: "https://ayush.company/og-image.png", width: 1200, height: 630, alt: "DestiX AI France" }],
   },
 };
 
