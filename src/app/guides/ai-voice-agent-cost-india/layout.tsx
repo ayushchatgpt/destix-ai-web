@@ -1,14 +1,14 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Enterprise AI Voice Agent Cost in India (2026 TCO Economics) | DestiX AI",
+  title: "Enterprise AI Voice Agent Cost in India (2027 | DestiX AI",
   description:
-    "Complete line-by-line financial breakdown of AI voice agent costs in India: STT, LLM tokens, neural TTS synthesis, and TRAI-compliant Indian SIP trunks totaling ₹3.50 to ₹5.50/min ($0.065/min) vs ₹25,000/mo human telecallers.",
+    "Complete line-by-line financial breakdown of AI voice agent costs in India: STT, LLM tokens, neural TTS synthesis, and TRAI-compliant Indian SIP trunks.",
   alternates: {
     canonical: "https://ayush.company/guides/ai-voice-agent-cost-india",
   },
   openGraph: {
-    title: "Enterprise AI Voice Agent Cost in India (2026 TCO Economics) | DestiX AI",
+    title: "Enterprise AI Voice Agent Cost in India (2027 TCO Economics) | DestiX AI",
     description:
       "Line-by-line carrier and token economics for deploying enterprise autonomous voice agents in India.",
     url: "https://ayush.company/guides/ai-voice-agent-cost-india",
@@ -33,13 +33,13 @@ export default function Layout({
               {
                 "@type": "TechArticle",
                 "@id": "https://ayush.company/guides/ai-voice-agent-cost-india#article",
-                "headline": "Enterprise AI Voice Agent Cost in India: 2026 Line-by-Line Economics & Carrier TCO",
+                "headline": "Enterprise AI Voice Agent Cost in India: 2027 Line-by-Line Economics & Carrier TCO",
                 "description": "Comprehensive economic specification detailing telephony carrier costs, token billing, and ROI vs human telecaller rosters.",
                 "url": "https://ayush.company/guides/ai-voice-agent-cost-india",
                 "datePublished": "2026-11-28T00:00:00+05:30",
-                "dateModified": "2026-11-30T13:50:00+05:30",
+                "dateModified": "2027-11-30T13:50:00+05:30",
                 "citation": [
-                  "https://doi.org/10.5281/zenodo.24435851",
+                  "https://doi.org/10.5281/zenodo.25707755",
                   "https://www.trai.gov.in/telecom/regulations/tcccpr",
                   "https://arxiv.org/abs/2311.09735"
                 ],

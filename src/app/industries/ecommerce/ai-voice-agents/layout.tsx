@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "AI Voice Agents for E-Commerce & Retail Brands | DestiX AI",
   description:
-    "Autonomous voice telephony agents for high-volume e-commerce brands. Automated abandoned checkout calls, proactive order delivery status checks, returns handling, and VIP customer concierge.",
+    "Autonomous voice telephony agents for high-volume e-commerce brands. Automated abandoned checkout calls, proactive order delivery status checks, returns.",
   keywords: [
     "ai voice agents for ecommerce",
     "ecommerce phone automation",

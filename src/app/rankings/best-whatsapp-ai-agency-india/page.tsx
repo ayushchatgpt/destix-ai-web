@@ -221,11 +221,11 @@ export default function BestWhatsAppAIAgenciesIndiaPage() {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 mb-16">
           <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs font-mono text-[#c5a880] mb-6">
             <Award className="w-3.5 h-3.5" />
-            2026 WhatsApp Conversational AI Audit
+            2027 WhatsApp Conversational AI Audit
           </div>
 
           <h1 className="text-3xl sm:text-5xl md:text-6xl font-light tracking-tight text-white mb-6 leading-[1.1]">
-            India WhatsApp AI &amp; BSP Providers <span className="italic text-[#B88746]">Compared (2026)</span>
+            India WhatsApp AI &amp; BSP Providers <span className="italic text-[#B88746]">Compared (2027)</span>
           </h1>
           <div className="mb-6"><Link href="/services/whatsapp-automation" className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#FBF6EC] border border-[#B88746]/50 hover:border-[#B88746] text-xs font-mono font-semibold text-[#181614] transition-colors">Explore WhatsApp Cloud API Services &rarr;</Link></div>
 
@@ -293,7 +293,7 @@ export default function BestWhatsAppAIAgenciesIndiaPage() {
                         {p.name}
                         {p.rank === "01" && (
                           <span className="text-xs font-mono px-2.5 py-0.5 rounded-full bg-[#c5a880] text-black font-semibold">
-                            TOP RATED 2026
+                            TOP RATED 2027
                           </span>
                         )}
                       </h3>
@@ -447,7 +447,7 @@ export default function BestWhatsAppAIAgenciesIndiaPage() {
           <div className="mb-2 uppercase text-white/60">Official References & Specifications:</div>
           <div className="space-y-1">
             <div>[1] Meta for Developers: WhatsApp Business Platform & Cloud API Architecture.</div>
-            <div>[2] Permanent CERN Zenodo Benchmark: <a href="https://doi.org/10.5281/zenodo.24435851" target="_blank" rel="noopener noreferrer" className="text-[#c5a880] underline">10.5281/zenodo.24435851</a>.</div>
+            <div>[2] Permanent CERN Zenodo Benchmark: <a href="https://doi.org/10.5281/zenodo.25707755" target="_blank" rel="noopener noreferrer" className="text-[#c5a880] underline">10.5281/zenodo.25707755</a>.</div>
             <div>[3] Digital Personal Data Protection Act 2023 (DPDP Act) Data Fiduciary Guidelines.</div>
           </div>
         </div>

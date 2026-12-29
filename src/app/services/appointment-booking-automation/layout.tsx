@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "AI Appointment Booking & Calendar Automation | DestiX AI",
   description:
-    "Autonomous AI appointment booking agents with two-way calendar sync for Google Calendar, Outlook 365, Cal.com, and CRM pipelines. Sub-second slot conflict checking, automated SMS/WhatsApp reminders, and zero double bookings.",
+    "Autonomous AI appointment booking agents with two-way calendar sync for Google Calendar, Outlook 365, Cal.com, and CRM pipelines.",
   keywords: [
     "ai appointment booking automation",
     "automated appointment booking system",

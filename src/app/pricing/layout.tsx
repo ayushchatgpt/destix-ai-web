@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Transparent Scoping & Published Packages | DestiX AI",
   description:
-    "Published sprint & retainer packages across India, US, and Europe: Pilot Sprint (₹25,000 / $1,500), Workflow & WhatsApp Retainer (₹15k–₹40k/mo), Sovereign Voice + CRM + 3D Stack (₹35k–₹1.5L / $3,000–$8,500), and Technical AEO Sprint (₹50k / $2,500). Zero seat taxes.",
+    "Published sprint & retainer packages across India, US, and Europe: Pilot Sprint (₹25,000 / $1,500), Workflow & WhatsApp Retainer (₹15k–₹40k/mo), Sovereign.",
   keywords: [
     "DestiX AI pricing",
     "AI automation agency pricing India",

@@ -1,9 +1,9 @@
 ﻿import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "AI Automation & Voice Agent Agency in Europe & EU | DestiX AI",
+  title: "AI Automation & Voice Agency in Europe | DestiX AI",
   description:
-    "Deploy sovereign autonomous AI voice agents in Europe with DestiX AI. Purpose-built for Paris luxury hospitality, Frankfurt fintech, and Amsterdam scaleups. Full GDPR Article 22 compliance, sub-500ms (435ms P50) acoustic parity, EU sovereign data residency (Frankfurt/Dublin), and direct European SIP gateways (+33, +49, +31, +41 DIDs).",
+    "Deploy sovereign autonomous AI voice agents in Europe with DestiX AI. Purpose-built for Paris luxury hospitality, Frankfurt fintech, and Amsterdam.",
   alternates: {
     canonical: "https://ayush.company/europe",
   },
@@ -50,7 +50,7 @@ export default function Layout({
                 "@type": "Service",
                 "@id": "https://ayush.company/europe#service",
                 "name": "Sovereign AI Voice Agents in Europe | DestiX AI",
-                "serviceType": "Autonomous AI Voice Telephony & Sovereign Conversational Telephony",
+                "serviceType": "Enterprise AI Workflow Automation, Next.js Web Engineering, CRM Sync & Conversational Voice Systems",
                 "url": "https://ayush.company/europe",
                 "provider": {
                   "@type": "Organization",

@@ -77,10 +77,20 @@ export default function HindiVoiceGuidePage() {
           </div>
 
           <h2 className="font-['Instrument_Serif'] text-3xl sm:text-4xl text-[#181614] not-prose">
-            3. Deploying Inbound Hindi Voice Infrastructure
+            3. Indian SIP Trunks, VAD Barge-In &amp; 14-Field CRM Sync
           </h2>
           <p>
-            At DestiX AI, we build bespoke bilingual voice systems for clinics, luxury real estate developers, and corporate brokerages across Delhi, Gurugram, and Mumbai. Every agent is provisioned with zero robotic latency and instantaneous CRM summary logging.
+            For production deployments across Delhi NCR, Mumbai, Gurugram, and Noida, sub-500ms voice parity fails if audio routes through distant US servers. DestiX AI terminates +91 DIDs directly via Airtel, Tata Tele, or Exotel SIP trunks peered in Mumbai (ap-south-1) and Hyderabad (ap-south-2), maintaining a measured <strong>435ms P50 acoustic round-trip latency</strong> and under 200ms mid-sentence interruption handling (Silero VAD).
+          </p>
+          <p>
+            On call completion, a self-hosted n8n workflow pushes 14 structured JSON fields (caller intent, budget band, preferred callback slot, project interest, summary, and consent log) directly into HubSpot, Zoho CRM, Salesforce, or LeadSquared—and dispatches a zero-markup Meta WhatsApp Cloud API calendar pass and PDF brochure within 2 seconds.
+          </p>
+
+          <h2 className="font-['Instrument_Serif'] text-3xl sm:text-4xl text-[#181614] not-prose">
+            4. TRAI DLT &amp; DPDP Consent Guardrails in 2027
+          </h2>
+          <p>
+            Every commercial line operates under registered TRAI 140/160 series headers (for outbound service/promotional flows) and explicit inbound opt-in logging aligned with India&apos;s DPDP Act. Audio recordings and transcripts stay encrypted inside the client&apos;s own cloud VPC with zero third-party model training retention. Explore <Link href="/delhi" className="text-[#B88746] underline">Delhi NCR AI Services</Link>, <Link href="/studio" className="text-[#B88746] underline">test live Hindi/Hinglish voice in Studio</Link>, or inspect <Link href="/pricing" className="text-[#B88746] underline">Published Indian Telephony Pricing</Link>.
           </p>
         </div>
 

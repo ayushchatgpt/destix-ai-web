@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "AI Solutions & Keyword Directory (100+ Enterprise Capabilities) | DestiX AI",
+  title: "AI Solutions & Keyword Directory (100+ | DestiX AI",
   description:
-    "Master capability taxonomy covering 100+ autonomous AI voice, real estate automation, Delhi NCR telephony, and CRM workflow solutions engineered by Ayush Meena at DestiX AI.",
+    "Master capability taxonomy covering 100+ autonomous AI voice, real estate automation, Delhi NCR telephony, and CRM workflow solutions engineered by Ayush.",
   keywords: [
     "real estate automation",
     "ai voice agent",

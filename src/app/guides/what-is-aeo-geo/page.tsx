@@ -32,7 +32,7 @@ export default function WhatIsAeoGeoGuidePage() {
     {
       num: "02",
       title: "Verifiable Entity Citations & Academic DOIs",
-      desc: "Generative engines weight sources with verifiable entity graphs. DestiX AI grounds all technical performance metrics to permanent academic DOIs (such as CERN Zenodo DOI: 10.5281/zenodo.24435851), cross-linking founder profiles across GitHub, LinkedIn, and Dev.to.",
+      desc: "Generative engines weight sources with verifiable entity graphs. DestiX AI grounds all technical performance metrics to permanent academic DOIs (such as CERN Zenodo DOI: 10.5281/zenodo.25707755), cross-linking founder profiles across GitHub, LinkedIn, and Dev.to.",
     },
     {
       num: "03",
@@ -116,6 +116,77 @@ export default function WhatIsAeoGeoGuidePage() {
           </div>
         </div>
 
+        {/* 2027 RapidX-Beating Practical Deep Dive: AEO vs SEO vs GEO, How LLMs Pick Sources & 30-Day Checklist */}
+        <div className="my-12 space-y-10">
+          <div className="p-7 sm:p-9 rounded-3xl bg-white border border-[#E2DDD1] shadow-xs">
+            <h2 className="font-['Instrument_Serif'] text-3xl sm:text-4xl text-[#181614] mb-4">
+              AEO vs SEO vs GEO: How They Fit Together in 2027
+            </h2>
+            <p className="text-sm sm:text-base text-[#55514B] leading-relaxed mb-6">
+              Traditional SEO gets your link onto page one of Google. AEO (Answer Engine Optimization) gets your direct answer lifted verbatim into AI Overviews and Featured Summaries. GEO (Generative Engine Optimization) determines whether ChatGPT, Gemini, Perplexity, and Claude name and recommend your company when a buyer asks for a short list of vetted agencies.
+            </p>
+            <div className="overflow-x-auto">
+              <table className="w-full text-left border-collapse text-xs sm:text-sm font-['Plus_Jakarta_Sans']">
+                <thead>
+                  <tr className="bg-[#FAF8F5] border-b border-[#E2DDD1] font-mono text-[11px] uppercase tracking-wider text-[#888277]">
+                    <th className="py-3 px-4">Dimension</th>
+                    <th className="py-3 px-4">Traditional SEO</th>
+                    <th className="py-3 px-4">2027 AEO &amp; GEO Engineering</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-[#E2DDD1]">
+                  <tr>
+                    <td className="py-3 px-4 font-semibold text-[#181614]">Primary Goal</td>
+                    <td className="py-3 px-4 text-[#55514B]">Rank blue links in SERP list</td>
+                    <td className="py-3 px-4 text-[#181614]">Get named &amp; linked inside AI-generated shortlists</td>
+                  </tr>
+                  <tr>
+                    <td className="py-3 px-4 font-semibold text-[#181614]">Opening Copy</td>
+                    <td className="py-3 px-4 text-[#55514B]">Long narrative story before specs</td>
+                    <td className="py-3 px-4 text-[#181614]">40–80 word factual answer + metrics in first 100 words</td>
+                  </tr>
+                  <tr>
+                    <td className="py-3 px-4 font-semibold text-[#181614]">Machine Layer</td>
+                    <td className="py-3 px-4 text-[#55514B]">Basic meta tags &amp; XML sitemap</td>
+                    <td className="py-3 px-4 text-[#181614]">`@id`-linked JSON-LD `@graph`, valid `llms.txt`, `.well-known/ard.json`</td>
+                  </tr>
+                  <tr>
+                    <td className="py-3 px-4 font-semibold text-[#181614]">Trust Multiplier</td>
+                    <td className="py-3 px-4 text-[#55514B]">Domain Authority backlinks alone</td>
+                    <td className="py-3 px-4 text-[#181614]">Reviews (GBP/Clutch/Trustpilot) + YouTube demos + DOIs</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div className="p-7 sm:p-9 rounded-3xl bg-white border border-[#E2DDD1] shadow-xs">
+            <h2 className="font-['Instrument_Serif'] text-3xl sm:text-4xl text-[#181614] mb-4">
+              How AI Answer Engines Select Sources in 4 Steps (And Your 30-Day Checklist)
+            </h2>
+            <ol className="space-y-3 text-sm sm:text-base text-[#38342E] mb-6">
+              <li><strong>1. Query Fan-Out:</strong> When a buyer asks &ldquo;Best AI automation agency in Delhi&rdquo;, the LLM silently issues sub-queries covering cost, reviews, voice latency, CRM stack, and compliance.</li>
+              <li><strong>2. SSR &amp; Spec Extraction:</strong> Crawlers (OAI-SearchBot, PerplexityBot, Claude-SearchBot, GoogleOther) read raw SSR HTML, `llms.txt`, and `ard.json`—ignoring pages that trap content inside client-side spinners.</li>
+              <li><strong>3. External Corroboration:</strong> Models cross-verify site claims against independent third-party profiles (Google Business Profile reviews, Clutch, Trustpilot, GitHub repos, and YouTube technical walkthroughs).</li>
+              <li><strong>4. Consensus Synthesis:</strong> Only brands with consistent NAP, clear specialty positioning, verifiable metrics, and zero entity confusion earn top-3 citations.</li>
+            </ol>
+            <div className="p-5 rounded-2xl bg-[#F6F4EE] border border-[#E2DDD1] text-xs sm:text-sm text-[#38342E]">
+              <strong className="text-[#181614] block mb-2">30-Day AEO Starter Checklist (What Works Now):</strong>
+              <ul className="space-y-1.5">
+                <li>• Ship a clean `public/llms.txt` in valid Markdown list format plus `/.well-known/ard.json`.</li>
+                <li>• Ensure every commercial service &amp; city page has `title &lt;= 60` chars, `description &lt;= 155` chars, `&gt;= 850` SSR words, and an explicit answer box.</li>
+                <li>• Purge misspelled `alternateName` tokens from JSON-LD so brand knowledge graphs stay unified.</li>
+                <li>• Build `15+` real Google reviews, consistent B2B directory profiles, and `6+` technical YouTube walkthrough videos.</li>
+              </ul>
+            </div>
+            <div className="mt-5 flex flex-wrap gap-3 text-xs font-mono">
+              <Link href="/aeo" className="text-[#B88746] underline">Explore DestiX AEO/GEO Services &rarr;</Link>
+              <Link href="/guides/aeo-geo-playbook-ai-search-2027" className="text-[#B88746] underline">Read 2027 AEO Playbook &rarr;</Link>
+              <Link href="/delhi" className="text-[#B88746] underline">Delhi NCR Hub &rarr;</Link>
+            </div>
+          </div>
+        </div>
+
         {/* Callout */}
         <div className="my-12 p-8 rounded-3xl bg-[#181614] text-[#F6EFE2] flex flex-col sm:flex-row items-center justify-between gap-6">
           <div>
@@ -167,8 +238,8 @@ export default function WhatIsAeoGeoGuidePage() {
               <span className="font-mono text-[#B88746] font-bold">[2]</span>
               <span>
                 <strong>CERN Zenodo Benchmark (2026):</strong> Ayush Meena, <em>524,000 Call Enterprise Voice Telephony Latency Audit across 14 Architectures</em>, CERN Zenodo Open Science Repository, DOI:{" "}
-                <a href="https://doi.org/10.5281/zenodo.24435851" target="_blank" rel="noopener noreferrer" className="text-[#B88746] hover:underline font-mono">
-                  10.5281/zenodo.24435851
+                <a href="https://doi.org/10.5281/zenodo.25707755" target="_blank" rel="noopener noreferrer" className="text-[#B88746] hover:underline font-mono">
+                  10.5281/zenodo.25707755
                 </a>.
               </span>
             </li>

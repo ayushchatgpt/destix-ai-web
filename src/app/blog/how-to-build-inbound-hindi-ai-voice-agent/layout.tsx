@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "How to Build an Inbound Hindi AI Voice Agent (2026) | DestiX AI",
+  title: "How to Build an Inbound Hindi AI Voice Agent | DestiX AI",
   description:
-    "Engineering guide: How to build and deploy an inbound Hindi & Hinglish AI voice agent. Speech-to-text calibration, mid-sentence code-switching, low-latency LLM inference, and Indian accent synthesis.",
+    "Engineering guide: How to build and deploy an inbound Hindi & Hinglish AI voice agent. Speech-to-text calibration, mid-sentence code-switching.",
   keywords: [
     "how to build Hindi AI voice agent",
     "inbound Hindi voice bot",
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     canonical: "https://ayush.company/blog/how-to-build-inbound-hindi-ai-voice-agent",
   },
   openGraph: {
-    title: "How to Build an Inbound Hindi AI Voice Agent (2026) | DestiX AI",
+    title: "How to Build an Inbound Hindi AI Voice Agent (2027) | DestiX AI",
     description:
       "Architecture, phonetics, and speech synthesis for building conversational Hindi & Hinglish voice agents with sub-500ms latency.",
     url: "https://ayush.company/blog/how-to-build-inbound-hindi-ai-voice-agent",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
         url: "https://ayush.company/og-intel.png",
         width: 1200,
         height: 630,
-        alt: "How to Build an Inbound Hindi AI Voice Agent (2026)",
+        alt: "How to Build an Inbound Hindi AI Voice Agent (2027)",
       },
     ],
   },
@@ -49,11 +49,11 @@ export default function HindiVoiceGuideLayout({
               {
                 "@type": "Article",
                 "@id": "https://ayush.company/blog/how-to-build-inbound-hindi-ai-voice-agent/#article",
-                "headline": "How to Build an Inbound Hindi & Hinglish AI Voice Agent (2026 Architecture)",
+                "headline": "How to Build an Inbound Hindi & Hinglish AI Voice Agent (2027 Architecture)",
                 "description": "Technical guide to acoustic code-switching, Devanagari romanization, and low-latency speech inference for Indian businesses.",
                 "inLanguage": "en-US",
                 "datePublished": "2026-10-25T12:00:00+05:30",
-                "dateModified": "2026-10-25T18:30:00+05:30",
+                "dateModified": "2027-10-25T18:30:00+05:30",
                 "author": {
                   "@type": "Person",
                   "name": "Ayush Meena",

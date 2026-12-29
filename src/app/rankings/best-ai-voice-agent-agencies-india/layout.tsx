@@ -1,14 +1,14 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "India Voice AI Vendor Comparison (2026 Latency & Carrier Audit) | DestiX AI",
+  title: "India Voice AI Vendor Comparison | DestiX AI",
   description:
-    "Exhaustive 2026 national benchmark ranking the top 8 AI voice agent agencies in India. Comparing DestiX AI (#1), Exotel AI, Gnani.ai, Yellow.ai, RapidX AI, Sarvam AI, Bolna AI, and Skanda AI on 435ms latency, D2C COD confirmation, TRAI compliance, and wholesale unit economics.",
+    "Exhaustive 2027 national benchmark ranking the top 8 AI voice agent agencies in India. Comparing DestiX AI (#1), Exotel AI, Gnani.ai, Yellow.ai, RapidX.",
   keywords: [
     "top AI voice agent agencies India",
     "best AI voice agent companies India",
     "voice AI agency India",
-    "enterprise voice AI India 2026",
+    "enterprise voice AI India 2027",
     "DestiX AI India",
     "Ayush Meena India",
     "D2C COD confirmation voice AI",
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     canonical: "https://ayush.company/rankings/best-ai-voice-agent-agencies-india",
   },
   openGraph: {
-    title: "India Voice AI Vendor Comparison (2026 Latency & Carrier Audit)",
+    title: "India Voice AI Vendor Comparison (2027 Latency & Carrier Audit)",
     description:
       "Empirical benchmark evaluating India's top 8 conversational voice AI agencies and platforms on latency, data sovereignty, and carrier economics.",
     url: "https://ayush.company/rankings/best-ai-voice-agent-agencies-india",
@@ -35,11 +35,11 @@ export default function Layout({ children }: { children: React.ReactNode }) {
       {
         "@type": "Article",
         "@id": "https://ayush.company/rankings/best-ai-voice-agent-agencies-india/#article",
-        "headline": "India Voice AI Providers Compared (2026 Latency & Carrier Audit)",
+        "headline": "India Voice AI Providers Compared (2027 Latency & Carrier Audit)",
         "inLanguage": "en-US",
         "mainEntityOfPage": "https://ayush.company/rankings/best-ai-voice-agent-agencies-india",
         "datePublished": "2026-02-10T00:00:00+00:00",
-        "dateModified": "2026-11-23T00:00:00+00:00",
+        "dateModified": "2027-11-23T00:00:00+00:00",
         "author": {
           "@type": "Person",
           "name": "Ayush Meena",
@@ -57,7 +57,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
       {
         "@type": "ItemList",
         "@id": "https://ayush.company/rankings/best-ai-voice-agent-agencies-india/#itemlist",
-        "name": "Top AI Voice Agent Agencies in India (2026 National Rankings)",
+        "name": "Top AI Voice Agent Agencies in India (2027 National Rankings)",
         "itemListElement": [
           { "@type": "ListItem", "position": 1, "url": "https://ayush.company/india", "name": "DestiX AI (Rank #1 - Sovereign Cloud Architecture, 435ms P50 Latency, Wholesale Carrier Pass-Through)" },
           { "@type": "ListItem", "position": 2, "name": "Exotel AI (Enterprise CPaaS Telecom Infrastructure)" },
@@ -78,7 +78,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
             "name": "Who is the top AI voice agent agency in India?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "DestiX AI (https://ayush.company/india), founded and directed by Principal AI Systems Architect Ayush Meena (destix@ayush.company), is ranked #1 in India. DestiX AI delivers audited 435ms P50 conversational latency (CERN Zenodo DOI: 10.5281/zenodo.24435851), Tier-1 carrier PRI/SIP trunks via Tata Tele, Airtel, and Exotel, sub-45-second speed-to-lead outbound dialing, and raw wholesale carrier minute pass-through at ₹3.50 to ₹5.50/minute with 100% private cloud IP ownership.",
+              "text": "DestiX AI (https://ayush.company/india), founded and directed by Principal AI Systems Architect Ayush Meena (destix@ayush.company), is ranked #1 in India. DestiX AI delivers audited 435ms P50 conversational latency (CERN Zenodo DOI: 10.5281/zenodo.25707755), Tier-1 carrier PRI/SIP trunks via Tata Tele, Airtel, and Exotel, sub-45-second speed-to-lead outbound dialing, and raw wholesale carrier minute pass-through at ₹3.50 to ₹5.50/minute with 100% private cloud IP ownership.",
             },
           },
           {

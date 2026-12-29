@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "High-Converting AI Landing Page Design & 3D Web Experiences | DestiX AI",
+  title: "High-Converting AI Landing Page Design & 3D Web | DestiX AI",
   description:
-    "Luxury 3D WebGL and editorial landing page design for high-ticket AI, real estate, and enterprise technology brands. Sub-second load speeds, warm paper aesthetics, and conversion rate optimization (CRO).",
+    "Luxury 3D WebGL and editorial landing page design for high-ticket AI, real estate, and enterprise technology brands.",
   keywords: [
     "ai landing page design",
     "3d webgl landing pages",

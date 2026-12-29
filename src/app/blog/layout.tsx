@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "AI Voice Intelligence & Operational Engineering Blog | DestiX AI",
+  title: "AI Voice Intelligence & Operational Engineering | DestiX AI",
   description:
-    "Engineering insights, telephony benchmark audits, pricing analyses, and deployment guides for autonomous AI voice agents and CRM automation in India and globally.",
+    "Engineering insights, telephony benchmark audits, pricing analyses, and deployment guides for autonomous AI voice agents and CRM automation in India and.",
   keywords: [
     "ai voice agent blog",
     "voice ai engineering insights",

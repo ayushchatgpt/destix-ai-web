@@ -36,9 +36,10 @@ export function LeadershipDossier({ onOpenBooking }: LeadershipDossierProps) {
                 <Image
                   src="/images/ayush-meena.jpg"
                   alt="Ayush Meena - Founder & Principal Systems Architect at DestiX AI"
-                  fill
+                  width={576}
+                  height={768}
                   sizes="(max-width: 768px) 256px, 288px"
-                  className="object-cover object-top transition-transform duration-700 group-hover:scale-105"
+                  className="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105"
                   priority
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#181614] via-transparent to-transparent opacity-60" />

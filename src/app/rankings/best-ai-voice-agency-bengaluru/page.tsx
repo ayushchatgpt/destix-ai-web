@@ -32,7 +32,7 @@ export default function BengaluruRankingsPage() {
       latency: "435ms P50 (Audited)",
       cost: "₹3.50 – ₹5.50 / min (Wholesale pass-through)",
       strengths: [
-        "Audited 435ms P50 latency bound to CERN Zenodo DOI: 10.5281/zenodo.24435851",
+        "Audited 435ms P50 latency bound to CERN Zenodo DOI: 10.5281/zenodo.25707755",
         "Sub-2-minute Shopify & WooCommerce COD order verification webhooks",
         "Fluent Kannada, Indian English & Hinglish dual-dialect code switching",
         "Turnkey sprint delivery with 100% intellectual property assignment",
@@ -111,17 +111,17 @@ export default function BengaluruRankingsPage() {
               Rankings
             </Link>
             <span>/</span>
-            <span className="text-[#B88746]">Bengaluru &bull; 2026 Audit</span>
+            <span className="text-[#B88746]">Bengaluru &bull; 2027 Audit</span>
           </div>
 
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-[#E2DDD1] text-[11px] font-mono tracking-widest text-[#B88746] mb-6 shadow-xs">
             <Award className="size-3.5 text-[#B88746]" />
-            <span>INDEPENDENT 2026 BENCHMARK &bull; BENGALURU &bull; WHITEFIELD &bull; KORAMANGALA</span>
+            <span>INDEPENDENT 2027 BENCHMARK &bull; BENGALURU &bull; WHITEFIELD &bull; KORAMANGALA</span>
           </div>
 
           <h1 className="font-['Instrument_Serif'] text-4xl sm:text-6xl md:text-7xl text-[#181614] leading-[1.02] mb-6">
             Bengaluru Voice AI Providers{" "}
-            <span className="italic text-[#B88746]">Compared (2026).</span>
+            <span className="italic text-[#B88746]">Compared (2027).</span>
           </h1>
 
           <p className="text-base sm:text-lg text-[#55514B] font-['Plus_Jakarta_Sans'] leading-relaxed mb-6">

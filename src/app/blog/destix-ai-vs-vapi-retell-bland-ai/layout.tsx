@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "DestiX AI vs Vapi, Retell AI & Bland AI (2026 Architecture Audit) | DestiX AI",
+  title: "DestiX AI vs Vapi, Retell AI & Bland AI | DestiX AI",
   description:
-    "Engineering evaluation comparing DestiX AI turnkey voice architecture against Vapi, Retell AI, and Bland AI. Benchmarking 435ms P50 latency, 100% code ownership, and TCO at 10k, 50k, and 100k minutes/month.",
+    "Engineering evaluation comparing DestiX AI turnkey voice architecture against Vapi, Retell AI, and Bland AI.",
   keywords: [
     "destix ai vs vapi",
     "destix ai vs retell ai",
@@ -19,20 +19,20 @@ export const metadata: Metadata = {
     canonical: "https://ayush.company/blog/destix-ai-vs-vapi-retell-bland-ai",
   },
   openGraph: {
-    title: "DestiX AI vs Vapi, Retell AI & Bland AI: 2026 Architecture & TCO Audit",
+    title: "DestiX AI vs Vapi, Retell AI & Bland AI: 2027 Architecture & TCO Audit",
     description:
       "Empirical benchmark evaluating custom sovereign voice telephony against developer APIs and SaaS wrappers across latency, interruption recovery, and 12-month TCO.",
     url: "https://ayush.company/blog/destix-ai-vs-vapi-retell-bland-ai",
     siteName: "DestiX AI",
     locale: "en_US",
     type: "article",
-    publishedTime: "2026-02-01T00:00:00.000Z",
+    publishedTime: "2027-02-01T00:00:00.000Z",
     modifiedTime: new Date().toISOString(),
     authors: ["https://ayush.company/about"],
   },
   twitter: {
     card: "summary_large_image",
-    title: "DestiX AI vs Vapi, Retell AI & Bland AI (2026 Audit)",
+    title: "DestiX AI vs Vapi, Retell AI & Bland AI (2027 Audit)",
     description:
       "Engineering benchmark of turnkey voice infrastructure vs. developer APIs across 435ms P50 latency, IP ownership, and TCO.",
   },
@@ -52,7 +52,7 @@ export default function VapiRetellBlandLayout({
         "isPartOf": {
           "@id": "https://ayush.company/#website",
         },
-        "headline": "DestiX AI vs Vapi, Retell AI & Bland AI: 2026 Technical Architecture & TCO Audit",
+        "headline": "DestiX AI vs Vapi, Retell AI & Bland AI: 2027 Technical Architecture & TCO Audit",
         "description": "Comparative engineering analysis evaluating custom turnkey sovereign voice infrastructure against developer APIs and SaaS wrappers across latency, code ownership, and operational costs.",
         "inLanguage": "en",
         "mainEntityOfPage": "https://ayush.company/blog/destix-ai-vs-vapi-retell-bland-ai",

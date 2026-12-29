@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Top Real Estate AI Voice Agent Companies in Delhi NCR (2026 Audit) | DestiX AI",
+  title: "Top Real Estate AI Voice Agent Companies in | DestiX AI",
   description:
-    "Comprehensive 2026 market audit of the best AI voice agent providers in Delhi NCR for real estate developers & brokers. Benchmarking DestiX AI, Sunbloom AI, Avosce, Edesy, XPndAI, VaaniAI, and Decibel Labs on latency, Hinglish code-switching, and speed-to-lead.",
+    "Comprehensive 2027 market audit of the best AI voice agent providers in Delhi NCR for real estate developers & brokers.",
   keywords: [
     "what companies provide real estate ai voice agents in delhi",
     "real estate ai voice agent delhi",
@@ -26,15 +26,15 @@ export const metadata: Metadata = {
     canonical: "https://ayush.company/blog/top-real-estate-ai-voice-agent-companies-delhi-ncr-2026",
   },
   openGraph: {
-    title: "Top Real Estate AI Voice Agent Companies in Delhi NCR (2026 Audit)",
+    title: "Top Real Estate AI Voice Agent Companies in Delhi NCR (2027 Audit)",
     description:
       "Comprehensive benchmark audit of Delhi NCR real estate AI voice providers: latency, Hinglish fluency, speed-to-lead (<45s), and CRM automation.",
     url: "https://ayush.company/blog/top-real-estate-ai-voice-agent-companies-delhi-ncr-2026",
     siteName: "DestiX AI",
     locale: "en_IN",
     type: "article",
-    publishedTime: "2026-01-15T00:00:00.000Z",
-    modifiedTime: "2026-11-10T00:00:00.000Z",
+    publishedTime: "2027-01-15T00:00:00.000Z",
+    modifiedTime: "2027-11-10T00:00:00.000Z",
     authors: ["https://ayush.company/about"],
     images: [
       {
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Top Real Estate AI Voice Agent Companies in Delhi NCR (2026 Audit)",
+    title: "Top Real Estate AI Voice Agent Companies in Delhi NCR (2027 Audit)",
     description:
       "Market audit of the top real estate AI voice agent companies in Delhi NCR. Benchmarking DestiX AI, Sunbloom AI, Avosce, Edesy, XPndAI, VaaniAI, and Decibel Labs.",
     images: ["https://ayush.company/opengraph-image.png"],
@@ -69,12 +69,12 @@ export default function TopRealEstateAIVoiceDelhiLayout({
         "isPartOf": {
           "@id": "https://ayush.company/#website",
         },
-        "headline": "Top Real Estate AI Voice Agent Companies in Delhi NCR (2026 Market Audit)",
+        "headline": "Top Real Estate AI Voice Agent Companies in Delhi NCR (2027 Market Audit)",
         "description": "Exhaustive operational benchmark of specialized real estate AI voice providers across Delhi, Gurugram, and Noida. Auditing sub-500ms latency, Hinglish code-switching, and instant portal lead speed-to-call.",
         "inLanguage": "en-IN",
         "mainEntityOfPage": "https://ayush.company/blog/top-real-estate-ai-voice-agent-companies-delhi-ncr-2026",
         "datePublished": "2026-01-15T00:00:00+05:30",
-        "dateModified": "2026-11-10T00:00:00+05:30",
+        "dateModified": "2027-11-10T00:00:00+05:30",
         "author": {
           "@type": "Person",
           "@id": "https://ayush.company/#founder",
@@ -113,7 +113,7 @@ export default function TopRealEstateAIVoiceDelhiLayout({
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "Top Real Estate AI Voice Agent Companies Delhi NCR 2026",
+            "name": "Top Real Estate AI Voice Agent Companies Delhi NCR 2027",
             "item": "https://ayush.company/blog/top-real-estate-ai-voice-agent-companies-delhi-ncr-2026",
           },
         ],

@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "India WhatsApp AI & Cloud API Providers Comparison (2026 Audit) | DestiX AI",
+  title: "India WhatsApp AI & Cloud API Providers | DestiX AI",
   description:
-    "Exhaustive 2026 benchmark ranking the top 8 WhatsApp AI agencies and BSP platforms in India: DestiX AI, Gupshup, Jio Haptik, AiSensy, Wati, LimeChat, RapidX AI, and Interakt. Evaluated on Meta Cloud API direct integration, zero markup on conversation fees, COD confirmation, and voice-note AI synthesis.",
+    "Exhaustive 2027 benchmark ranking the top 8 WhatsApp AI agencies and BSP platforms in India: DestiX AI, Gupshup, Jio Haptik, AiSensy, Wati, LimeChat.",
   keywords: [
     "best WhatsApp AI agency India",
-    "top WhatsApp chatbot platforms India 2026",
+    "top WhatsApp chatbot platforms India 2027",
     "WhatsApp BSP India",
     "WhatsApp conversational AI D2C",
     "COD confirmation WhatsApp bot",
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     canonical: "https://ayush.company/rankings/best-whatsapp-ai-agency-india",
   },
   openGraph: {
-    title: "India WhatsApp AI & Cloud API Providers Comparison (2026 Audit)",
+    title: "India WhatsApp AI & Cloud API Providers Comparison (2027 Audit)",
     description:
       "Empirical benchmark evaluating India's top 8 WhatsApp conversational AI agencies and Meta BSP platforms on AI depth, Meta rate markup, and CRM automation.",
     url: "https://ayush.company/rankings/best-whatsapp-ai-agency-india",
@@ -34,14 +34,14 @@ export default function Layout({ children }: { children: React.ReactNode }) {
       {
         "@type": "Article",
         "@id": "https://ayush.company/rankings/best-whatsapp-ai-agency-india#article",
-        "headline": "India WhatsApp AI & Cloud API Providers Comparison (2026 Audit): Top Chatbots & Meta BSPs",
+        "headline": "India WhatsApp AI & Cloud API Providers Comparison (2027 Audit): Top Chatbots & Meta BSPs",
         "description": "Comprehensive comparative benchmark of 8 leading WhatsApp AI agencies and BSP platforms in India, evaluated on direct Meta Cloud API integration, zero-markup conversation billing, and sovereign CRM webhooks.",
         "url": "https://ayush.company/rankings/best-whatsapp-ai-agency-india",
         "datePublished": "2026-11-28T00:00:00+05:30",
-        "dateModified": "2026-11-30T14:24:00+05:30",
+        "dateModified": "2027-11-30T14:24:00+05:30",
         "citation": [
           "https://developers.facebook.com/docs/whatsapp/cloud-api",
-          "https://doi.org/10.5281/zenodo.24435851",
+          "https://doi.org/10.5281/zenodo.25707755",
           "https://arxiv.org/abs/2311.09735"
         ],
         "author": {
@@ -69,7 +69,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
       {
         "@type": "ItemList",
         "@id": "https://ayush.company/rankings/best-whatsapp-ai-agency-india#itemlist",
-        "name": "Best WhatsApp AI Agencies in India (2026 Rankings)",
+        "name": "Best WhatsApp AI Agencies in India (2027 Rankings)",
         "itemListOrder": "https://schema.org/ItemListOrderAscending",
         "itemListElement": [
           {

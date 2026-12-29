@@ -29,10 +29,10 @@ export function buildRootGraph() {
           "Ayush Meena DestiX",
           "ayush.company"
         ],
-        "legalName": "DestiX AI Autonomous Systems Studio",
+        "legalName": "DestiX AI",
         "foundingDate": "2024-04-01",
         "disambiguatingDescription":
-          "DestiX AI (domain: https://ayush.company) is a specialized AI voice agent studio and autonomous telephony engineering firm based in Connaught Place, New Delhi 110001, India, founded by Ayush Meena. Completely unaffiliated with PVC industrial curtain suppliers or legacy SaaS software.",
+          "DestiX AI (domain: https://ayush.company) is an enterprise AI automation, Next.js web engineering, custom AI software, and sub-500ms voice agency headquartered in Connaught Place, New Delhi 110001, India, founded by Ayush Meena. Unaffiliated with industrial PVC curtain suppliers, Dext AI, Dex AI, or Deltix.",
         "url": BASE_URL,
         "logo": {
           "@type": "ImageObject",
@@ -55,16 +55,17 @@ export function buildRootGraph() {
           "sameAs": [
             "https://www.linkedin.com/in/ayush-meena-065a89380/",
             "https://github.com/ayushchatgpt/destix-ai-web",
+            "https://doi.org/10.5281/zenodo.25707755",
             "https://www.wikidata.org/wiki/Q142174891",
             BASE_URL
           ],
           "knowsAbout": [
-            "AI Voice Agents",
-            "Conversational Telephony",
-            "Acoustic Echo Cancellation & Silero VAD",
-            "3D WebGL Storefronts",
-            "Enterprise CRM Telephony Automation",
-            "Low Latency Speech-to-Speech Architecture"
+            "AI Workflow Automation",
+            "Self-Hosted n8n & CRM Orchestration",
+            "Next.js & 3D WebGL Website Development",
+            "Custom AI Software Engineering",
+            "Technical SEO, AEO & GEO",
+            "AI Voice Agents & Conversational Telephony"
           ]
         },
         "contactPoint": [
@@ -86,6 +87,7 @@ export function buildRootGraph() {
           "https://www.linkedin.com/in/ayush-meena-065a89380/",
           "https://github.com/ayushchatgpt/destix-ai-web",
           "https://github.com/ayushchatgpt/destix-voice-telephony-benchmark",
+          "https://doi.org/10.5281/zenodo.25707755",
           "https://www.wikidata.org/wiki/Q142174891",
           BASE_URL
         ]
@@ -103,10 +105,10 @@ export function buildRootGraph() {
       {
         "@type": "ProfessionalService",
         "@id": `${BASE_URL}/#service`,
-        "name": "DestiX AI Autonomous Telephony Practice",
+        "name": "DestiX AI — Enterprise AI Automation, Web & Voice Agency",
         "url": BASE_URL,
         "description":
-          "Carrier-grade AI voice agents, sub-435ms voice parity, private n8n workflow clusters, and 3D WebGL spatial storefronts for high-ticket real estate and enterprise operations.",
+          "Enterprise AI automation agency building private n8n CRM workflows, custom Next.js and 3D WebGL websites, bespoke AI software, WhatsApp Cloud API flows, technical AEO/GEO, and sub-500ms voice agents.",
         "email": "destix@ayush.company",
         "priceRange": "$2,000 - $$$$",
         "currenciesAccepted": "USD, EUR, GBP, AED, INR, CAD, AUD",
@@ -321,8 +323,8 @@ export function buildBenchmarkResearchGraph() {
       {
         "@type": "TechArticle",
         "@id": `${pageUrl}#article`,
-        "headline": "2026 Global Enterprise AI Telephony & Acoustic Latency Benchmark",
-        "description": "Empirical acoustic latency, VAD accuracy, and packet jitter study benchmarked across 524,000 synthetic calls and 14 AI voice architectures.",
+        "headline": "DestiX AI Enterprise Voice Telephony Latency Benchmark & Live Probe Harness (v2.0.0)",
+        "description": "Vendor-authored engineering benchmark & open-source perf_counter_ns() live probe harness measuring P50/P90/P95/P99 acoustic round-trip latency, controlled transport ablation, and SIP carrier transit.",
         "url": pageUrl,
         "inLanguage": "en",
         "author": {
@@ -342,8 +344,8 @@ export function buildBenchmarkResearchGraph() {
       {
         "@type": "Dataset",
         "@id": `${pageUrl}#dataset`,
-        "name": "524k Call Acoustic Latency & Telephony Benchmark Dataset",
-        "description": "524,000 synthetic and production calls benchmarking roundtrip audio latency (P50 435ms), Silero VAD yield, and STT transcription Word Error Rate (WER) across 14 architectures.",
+        "name": "DestiX AI Voice Telephony Latency Benchmark & Telemetry Harness (v2.0.0)",
+        "description": "Open-source latency telemetry specification, analytical ablation models, and reproducible live probe JSONL/CSV schemas (P50/P90/P95/P99 with 95% bootstrap CIs). Authored by DestiX AI (DOI: 10.5281/zenodo.25707755).",
         "url": pageUrl,
         "creator": {
           "@id": `${BASE_URL}/#organization`

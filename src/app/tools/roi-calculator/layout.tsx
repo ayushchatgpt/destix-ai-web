@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import { buildInteractiveToolGraph } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Enterprise AI ROI & Telephony Unit Cost Calculator | DestiX AI",
+  title: "Enterprise AI ROI & Telephony Unit Cost | DestiX AI",
   description:
-    "Interactive financial modeling calculator for CTOs and COOs. Calculate operational cost reductions, pass-through telephony savings ($0.03-$0.07/min vs $35k/yr headcount), and 5x Hurdle Rate ROI for autonomous AI voice agents.",
+    "Interactive financial modeling calculator for CTOs and COOs. Calculate operational cost reductions, pass-through telephony savings ($0.03-$0.07/min vs.",
   keywords: [
     "enterprise ai roi calculator",
     "ai voice agent cost calculator",

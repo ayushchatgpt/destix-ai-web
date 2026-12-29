@@ -74,10 +74,11 @@ export default function RheaCallPage() {
 
   return (
     <main
-      className="fixed inset-0 z-[100] flex flex-col justify-between bg-[#090807] text-[#EDE8DF] select-none overflow-hidden font-sans"
+      className="min-h-screen bg-[#090807] text-[#EDE8DF] relative overflow-x-hidden font-sans"
       role="region"
       aria-label="Rhea Voice Consultation Session"
     >
+      <div className="min-h-[90vh] flex flex-col justify-between relative select-none overflow-hidden">
       {/* Ambient background glow layers */}
       <div className="absolute inset-0 pointer-events-none" aria-hidden="true">
         <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-[#B88746]/10 rounded-full blur-[140px] opacity-70 animate-pulse" />
@@ -367,6 +368,39 @@ export default function RheaCallPage() {
           DestiX AI Private Advisory • Sovereign Neural Voice • Indian English
         </p>
       </footer>
+      </div>
+
+      {/* Substantive Session Context & Technical Specs */}
+      <section className="relative z-10 border-t border-[#2D2824] bg-[#110F0D] py-14 px-6">
+        <div className="max-w-3xl mx-auto space-y-6">
+          <div>
+            <span className="text-[11px] font-mono uppercase tracking-widest text-[#B88746] block mb-2">
+              LIVE WEBRTC VOICE ADVISOR • 435MS P50 LATENCY
+            </span>
+            <h1 className="font-serif text-3xl sm:text-4xl text-[#EDE8DF] mb-3">
+              Speak Live with Rhea — DestiX AI Bilingual Real Estate &amp; Operations Voice Advisor
+            </h1>
+            <p className="text-sm text-[#A69F91] leading-relaxed">
+              This interactive WebRTC voice session demonstrates DestiX AI&apos;s sub-500ms conversational pipeline in real time. Tap start above to qualify luxury property requirements, test natural interruption handling (&lt;200ms barge-in), and experience bilingual English and Hinglish phrasing powered by sovereign real-time telephony.
+            </p>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs text-[#A69F91]">
+            <div className="p-4 rounded-2xl bg-[#181512] border border-[#2D2824]">
+              <strong className="text-[#EDE8DF] block mb-1">1. Instant Lead Capture</strong>
+              Sub-45-second outbound callback &amp; 24/7 inbound answering with zero hold time.
+            </div>
+            <div className="p-4 rounded-2xl bg-[#181512] border border-[#2D2824]">
+              <strong className="text-[#EDE8DF] block mb-1">2. 14-Field CRM Sync</strong>
+              Extracts budget, location, configuration &amp; books calendar slots into HubSpot, Zoho, or Salesforce.
+            </div>
+            <div className="p-4 rounded-2xl bg-[#181512] border border-[#2D2824]">
+              <strong className="text-[#EDE8DF] block mb-1">3. Full Voice Studio</strong>
+              Want healthcare, D2C, or B2B presets? Explore all live scenarios in the{" "}
+              <a href="/studio" className="text-[#B88746] underline">DestiX Voice Studio</a>.
+            </div>
+          </div>
+        </div>
+      </section>
     </main>
   );
 }

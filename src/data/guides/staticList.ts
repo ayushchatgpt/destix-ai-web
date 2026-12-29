@@ -20,7 +20,7 @@ export const STATIC_GUIDES = [
   {
     slug: "ai-voice-agent-cost-india",
     category: "voice-ai",
-    title: "Enterprise AI Voice Agent Cost in India: 2026 Line-by-Line Economics",
+    title: "Enterprise AI Voice Agent Cost in India: 2027 Line-by-Line Economics",
     desc: "Transparent marginal carrier and compute costs: STT, LLM tokens, neural TTS, and TRAI SIP trunks totaling ₹3.50 to ₹5.50/min.",
     tag: "INDIA WHOLESALE TCO",
     readTime: "11 min read",
@@ -29,7 +29,7 @@ export const STATIC_GUIDES = [
   {
     slug: "ai-voice-agent-cost-usa",
     category: "voice-ai",
-    title: "What an AI Voice Agent Really Costs a US Business in 2026",
+    title: "What an AI Voice Agent Really Costs a US Business in 2027",
     desc: "US voice agent TCO breakdown: Deepgram, Groq LPU, Cartesia, and Twilio/Telnyx SIP at $0.065/min wholesale pass-through vs $0.25/min markups.",
     tag: "US WHOLESALE TCO",
     readTime: "10 min read",
@@ -83,7 +83,7 @@ export const STATIC_GUIDES = [
   {
     slug: "build-vs-buy-voice-ai",
     category: "voice-ai",
-    title: "Build vs. Buy Voice AI in 2026: In-House, SaaS Wrappers, or Sovereign Studio?",
+    title: "Build vs. Buy Voice AI in 2027: In-House, SaaS Wrappers, or Sovereign Studio?",
     desc: "CTO decision framework comparing in-house LiveKit builds, SaaS APIs (Vapi/Retell/Bland), and sovereign VPC sprints.",
     tag: "CTO ARCHITECTURE",
     readTime: "12 min read",

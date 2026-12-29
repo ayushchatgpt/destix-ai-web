@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Real Estate AI Calling System for Builders in Gurgaon & Noida | DestiX AI",
+  title: "Real Estate AI Calling System for Builders in | DestiX AI",
   description:
-    "Autonomous real estate voice AI for builders and channel partners in Gurgaon (Golf Course Rd, Cyber City) and Noida (Sector 150). Instant 99acres & MagicBricks callback, Hinglish voice qualification, and site visit booking.",
+    "Autonomous real estate voice AI for builders and channel partners in Gurgaon (Golf Course Rd, Cyber City) and Noida (Sector 150).",
   keywords: [
     "real estate voice ai gurgaon",
     "ai telecaller for builders noida",

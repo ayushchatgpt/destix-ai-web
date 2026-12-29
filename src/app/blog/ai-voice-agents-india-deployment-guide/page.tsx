@@ -38,7 +38,7 @@ export default function VoiceAgentsIndiaGuidePage() {
 
         <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-[#E2DDD1] text-[11px] font-mono tracking-widest text-[#B88746] mb-6 shadow-xs">
           <BookOpen className="size-3.5 text-[#B88746]" />
-          <span className="font-semibold text-[#181614]">2026 ARCHITECTURAL GUIDE</span>
+          <span className="font-semibold text-[#181614]">2027 ARCHITECTURAL GUIDE</span>
         </div>
 
         <h1 className="font-['Instrument_Serif'] text-4xl sm:text-6xl md:text-7xl text-[#181614] leading-[1.0] mb-8">

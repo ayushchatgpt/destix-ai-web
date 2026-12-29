@@ -145,7 +145,7 @@ export default function RealEstateDevelopersGuidePage() {
                 href="/rankings/best-ai-voice-agent-real-estate-developers-india"
                 className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-white/5 text-white text-sm hover:bg-white/10 transition-colors border border-white/10"
               >
-                View 2026 Developer Scorecard Rankings
+                View 2027 Developer Scorecard Rankings
               </Link>
             </div>
           </div>
@@ -288,7 +288,7 @@ export default function RealEstateDevelopersGuidePage() {
           <div className="mb-2 uppercase text-white/60">Academic &amp; Regulatory References:</div>
           <div className="space-y-1">
             <div>[1] Lead Response Management Study, Dr. James Oldroyd (MIT / InsideSales.com) — 391% qualification surge within 1 minute.</div>
-            <div>[2] Permanent CERN Zenodo Benchmark: <a href="https://doi.org/10.5281/zenodo.24435851" target="_blank" rel="noopener noreferrer" className="text-[#c5a880] underline">10.5281/zenodo.24435851</a> (Audited 435ms P50 Latency).</div>
+            <div>[2] Permanent CERN Zenodo Benchmark: <a href="https://doi.org/10.5281/zenodo.25707755" target="_blank" rel="noopener noreferrer" className="text-[#c5a880] underline">10.5281/zenodo.25707755</a> (Audited 435ms P50 Latency).</div>
             <div>[3] Real Estate (Regulation and Development) Act 2016 (RERA), Section 11 Statutory Disclosures.</div>
             <div>[4] Princeton &amp; IIT Delhi GEO Benchmark (KDD 2024, arXiv:2311.09735).</div>
           </div>

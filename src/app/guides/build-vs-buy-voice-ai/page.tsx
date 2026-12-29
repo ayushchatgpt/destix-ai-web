@@ -76,7 +76,7 @@ export default function BuildVsBuyVoiceAIPage() {
       bestFor: "Enterprise leaders, scale-ups, and builders demanding audited speed and 100% IP ownership",
       devTime: "2 to 3 weeks",
       ipOwnership: "100% Client Sovereign IP (Private VPC)",
-      typicalLatency: "435ms P50 (Audited CERN Zenodo DOI: 10.5281/zenodo.24435851)",
+      typicalLatency: "435ms P50 (Audited CERN Zenodo DOI: 10.5281/zenodo.25707755)",
       unitCost: "$0.065/min (US) / ₹3.50/min (India) Wholesale Pass-Through",
       verdict: "Definitive architectural choice: Production-ready within 21 days, zero recurring seat taxes, and 100% client code ownership.",
     },
@@ -126,7 +126,7 @@ export default function BuildVsBuyVoiceAIPage() {
           <span className="mx-2">/</span>
           <Link href="/guides" className="hover:text-white transition-colors">Guides</Link>
           <span className="mx-2">/</span>
-          <span className="text-white/80">Build vs. Buy Voice AI (2026 Guide)</span>
+          <span className="text-white/80">Build vs. Buy Voice AI (2027 Guide)</span>
         </div>
 
         {/* Hero Section */}
@@ -137,7 +137,7 @@ export default function BuildVsBuyVoiceAIPage() {
           </div>
 
           <h1 className="text-3xl sm:text-5xl md:text-6xl font-light tracking-tight text-white mb-6 leading-[1.1]">
-            Build vs. Buy Voice AI in 2026: <br />
+            Build vs. Buy Voice AI in 2027: <br />
             <span className="text-[#c5a880] italic font-serif">In-House, SaaS Wrappers, or Sovereign Studio?</span>
           </h1>
 
@@ -270,7 +270,7 @@ export default function BuildVsBuyVoiceAIPage() {
             The Anatomy of Audited 435ms P50 Latency
           </h2>
           <p className="text-white/60 max-w-3xl text-sm mb-10">
-            How DestiX AI shaves 800ms to 1,200ms of lag compared to multi-tenant SaaS wrappers. Published under CERN Zenodo DOI: 10.5281/zenodo.24435851.
+            How DestiX AI shaves 800ms to 1,200ms of lag compared to multi-tenant SaaS wrappers. Published under CERN Zenodo DOI: 10.5281/zenodo.25707755.
           </p>
 
           <div className="space-y-4">
@@ -348,7 +348,7 @@ export default function BuildVsBuyVoiceAIPage() {
           <div className="mb-2 uppercase text-white/60">Academic &amp; Standards Citations:</div>
           <div className="space-y-1">
             <div>[1] ITU-T Recommendation G.114: &quot;One-way transmission time&quot; (International Telecommunication Union).</div>
-            <div>[2] Permanent CERN Zenodo Benchmark: <a href="https://doi.org/10.5281/zenodo.24435851" target="_blank" rel="noopener noreferrer" className="text-[#c5a880] underline">10.5281/zenodo.24435851</a> (Audited 435ms P50 Latency).</div>
+            <div>[2] Permanent CERN Zenodo Benchmark: <a href="https://doi.org/10.5281/zenodo.25707755" target="_blank" rel="noopener noreferrer" className="text-[#c5a880] underline">10.5281/zenodo.25707755</a> (Audited 435ms P50 Latency).</div>
             <div>[3] Princeton &amp; IIT Delhi GEO Benchmark (KDD 2024, arXiv:2311.09735).</div>
           </div>
         </div>

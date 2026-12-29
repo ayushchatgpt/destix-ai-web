@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Enterprise AI Operating System & CRM Synchronization | DestiX AI",
+  title: "Enterprise AI Operating System & CRM | DestiX AI",
   description:
-    "Autonomous operational workflows connecting telephony, CRM (HubSpot, Salesforce, GoHighLevel), WhatsApp Business API, and database records into one synchronized pipeline.",
+    "Autonomous operational workflows connecting telephony, CRM (HubSpot, Salesforce, GoHighLevel), WhatsApp Business API, and database records into one.",
   keywords: [
     "enterprise ai os",
     "ai crm synchronization",

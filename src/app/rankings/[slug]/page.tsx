@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import RankingDetailView from "@/components/RankingDetailView";
 import { getAllDynamicRankingSlugs, getRankingBySlug } from "@/data/rankings/catalog";
+import { clampDescription, clampTitle } from "@/lib/seo-meta";
 
 export const dynamicParams = false;
 
@@ -25,18 +26,20 @@ export async function generateMetadata({
   }
 
   const canonical = `https://ayush.company/rankings/${data.slug}`;
-  const pageTitle = data.title.includes("DestiX AI") ? data.title : `${data.title} | DestiX AI`;
+  const rawTitle = data.title.includes("DestiX AI") ? data.title : `${data.title} | DestiX AI`;
+  const pageTitle = clampTitle(rawTitle, 60);
+  const pageDescription = clampDescription(data.metaDescription, 155);
 
   return {
     title: pageTitle,
-    description: data.metaDescription,
+    description: pageDescription,
     keywords: data.keywords,
     alternates: {
       canonical,
     },
     openGraph: {
       title: pageTitle,
-      description: data.metaDescription,
+      description: pageDescription,
       url: canonical,
       siteName: "DestiX AI",
       locale: data.geo.locale,
@@ -70,7 +73,7 @@ export default async function DynamicRankingPage({
         "inLanguage": data.geo.locale === "en_IN" ? "en-IN" : "en-US",
         "mainEntityOfPage": canonical,
         "datePublished": "2026-11-29T00:00:00+00:00",
-        "dateModified": "2026-11-30T00:00:00+00:00",
+        "dateModified": "2027-11-30T00:00:00+00:00",
         "author": {
           "@type": "Person",
           "name": "Ayush Meena",

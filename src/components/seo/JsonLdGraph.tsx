@@ -34,7 +34,7 @@ export const DESTIX_SAME_AS = [
   "https://www.linkedin.com/in/ayush-meena-065a89380/",
   "https://github.com/ayushchatgpt/destix-voice-telephony-benchmark",
   "https://github.com/ayushchatgpt/destix-ai-web",
-  "https://doi.org/10.5281/zenodo.24435851",
+  "https://doi.org/10.5281/zenodo.25707755",
   "https://dev.to/ayushchatgpt",
   "https://clutch.co/profile/destix-ai",
   "https://www.wikidata.org/wiki/Q142174891",
@@ -94,7 +94,7 @@ export function buildOrganizationNode() {
       sameAs: [
         "https://www.linkedin.com/in/ayush-meena-065a89380/",
         "https://github.com/ayushchatgpt",
-        "https://doi.org/10.5281/zenodo.24435851",
+        "https://doi.org/10.5281/zenodo.25707755",
         "https://dev.to/ayushchatgpt",
         "https://www.wikidata.org/wiki/Q142174891",
       ],
@@ -135,18 +135,19 @@ export function buildDatasetNode() {
   return {
     "@type": "Dataset",
     "@id": "https://ayush.company/#zenododataset",
-    name: "DestiX AI 524,000-Call Sub-500ms Telephony Latency Benchmark (2026)",
+    name: "DestiX AI Voice Telephony Latency Benchmark & Live Probe Dataset (v2.0.0)",
     description:
-      "Open-source empirical latency telemetry evaluating voice activity detection, streaming STT, LPU inference TTFT, TTS synthesis, and SIP carrier roundtrip across 524,000 synthetic calls.",
+      "Vendor-authored voice telephony latency benchmark, open-source perf_counter_ns() probe harness (live_probe_harness.py), controlled transport ablation, and P50/P90/P95/P99 telemetry schemas under CC BY 4.0.",
     url: "https://ayush.company/research/2026-enterprise-ai-telephony-benchmark",
     sameAs: [
-      "https://doi.org/10.5281/zenodo.24435851",
+      "https://doi.org/10.5281/zenodo.25707755",
+      "https://doi.org/10.5281/zenodo.24435850",
       "https://github.com/ayushchatgpt/destix-voice-telephony-benchmark",
     ],
     creator: { "@id": "https://ayush.company/#person" },
     publisher: { "@id": "https://ayush.company/#organization" },
     license: "https://creativecommons.org/licenses/by/4.0/",
-    measurementTechnique: "Automated SIP/WebRTC audio turn-taking RTT instrumentation (P50 435ms)",
+    measurementTechnique: "Single-clock monotonic aRTT instrumentation (t_first_audio_rx - t_eos), P50/P90/P95/P99 + 95% bootstrap CIs",
   };
 }
 

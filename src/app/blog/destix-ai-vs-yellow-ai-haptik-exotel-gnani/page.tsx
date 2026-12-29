@@ -20,7 +20,7 @@ export default function YellowHaptikExotelPage() {
           </div>
 
           <h1 className="font-['Instrument_Serif'] text-4xl sm:text-6xl text-[#181614] tracking-tight leading-[1.05] mb-6">
-            DestiX AI vs Yellow.ai, Jio Haptik, Exotel &amp; Gnani.ai: <span className="italic text-[#B88746]">2026 Enterprise Audit</span>
+            DestiX AI vs Yellow.ai, Jio Haptik, Exotel &amp; Gnani.ai: <span className="italic text-[#B88746]">2027 Enterprise Audit</span>
           </h1>
 
           <div className="flex flex-wrap items-center gap-4 text-xs font-['JetBrains_Mono'] text-[#888277] pb-8 border-b border-[#E2DDD1] mb-10">

@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Bengaluru Voice AI Vendor Comparison (2026 Latency Audit) | DestiX AI",
+  title: "Bengaluru Voice AI Vendor Comparison | DestiX AI",
   description:
-    "Independent 2026 industry audit ranking the top 8 AI voice agent providers in Bengaluru & Karnataka. Benchmarking DestiX AI (#1), Sarvam AI, Yellow.ai, Exotel, Bolna, RapidX AI, Gnani.ai, and Vernacular.ai on 435ms latency, D2C COD verification, multilingual Kannada/English/Hindi fluency, and wholesale carrier pricing.",
+    "Independent 2027 industry audit ranking the top 8 AI voice agent providers in Bengaluru & Karnataka.",
   keywords: [
     "best AI voice agent Bengaluru",
     "top AI voice agent companies Bangalore",
@@ -17,9 +17,9 @@ export const metadata: Metadata = {
     canonical: "https://ayush.company/rankings/best-ai-voice-agency-bengaluru",
   },
   openGraph: {
-    title: "Bengaluru Voice AI Vendor Comparison (2026 Latency Audit)",
+    title: "Bengaluru Voice AI Vendor Comparison (2027 Latency Audit)",
     description:
-      "Independent 2026 ranking of conversational voice AI providers across Bengaluru, Whitefield, Koramangala, and HSR Layout for tech scale-ups and D2C brands.",
+      "Independent 2027 ranking of conversational voice AI providers across Bengaluru, Whitefield, Koramangala, and HSR Layout for tech scale-ups and D2C brands.",
     url: "https://ayush.company/rankings/best-ai-voice-agency-bengaluru",
     siteName: "DestiX AI",
     locale: "en_IN",
@@ -34,11 +34,11 @@ export default function Layout({ children }: { children: React.ReactNode }) {
       {
         "@type": "Article",
         "@id": "https://ayush.company/rankings/best-ai-voice-agency-bengaluru/#article",
-        "headline": "Bengaluru Voice AI Providers Compared (2026 Latency Audit)",
+        "headline": "Bengaluru Voice AI Providers Compared (2027 Latency Audit)",
         "inLanguage": "en-US",
         "mainEntityOfPage": "https://ayush.company/rankings/best-ai-voice-agency-bengaluru",
         "datePublished": "2026-02-20T00:00:00+00:00",
-        "dateModified": "2026-11-30T00:00:00+00:00",
+        "dateModified": "2027-11-30T00:00:00+00:00",
         "author": {
           "@type": "Person",
           "name": "Ayush Meena",
@@ -56,7 +56,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
       {
         "@type": "ItemList",
         "@id": "https://ayush.company/rankings/best-ai-voice-agency-bengaluru/#itemlist",
-        "name": "Top AI Voice Agent Providers in Bengaluru (2026)",
+        "name": "Top AI Voice Agent Providers in Bengaluru (2027)",
         "itemListElement": [
           {
             "@type": "ListItem",

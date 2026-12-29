@@ -2,8 +2,9 @@
 
 import React from "react";
 import Link from "next/link";
-import { ArrowUpRight, Workflow, PhoneCall, Globe, SearchCheck, Layers } from "lucide-react";
+import { ArrowUpRight, Workflow, PhoneCall, Globe, SearchCheck, Layers, Code2 } from "lucide-react";
 import { CANONICAL_LOCATIONS_REGISTRY } from "@/data/locations";
+import { getLocationAutomationPath, getLocationWebPath } from "@/data/locationSpokes";
 
 interface LocationServiceBridgeProps {
   locationKey: string;
@@ -12,13 +13,15 @@ interface LocationServiceBridgeProps {
 
 export function LocationServiceBridge({ locationKey, onOpenBooking }: LocationServiceBridgeProps) {
   const loc = CANONICAL_LOCATIONS_REGISTRY[locationKey] || CANONICAL_LOCATIONS_REGISTRY.india;
+  const autoPath = getLocationAutomationPath(locationKey);
+  const webPath = getLocationWebPath(locationKey);
 
   const pillars = [
     {
       num: "01",
-      title: "AI Workflow & n8n/CRM Automation",
+      title: `AI Automation in ${loc.locationName}`,
       desc: "Self-hosted n8n pipelines, lead enrichment, HubSpot/Salesforce/Zoho syncing, and automated back-office workflows without per-task SaaS bloat.",
-      href: "/services/n8n-automation",
+      href: autoPath,
       icon: Workflow,
     },
     {
@@ -30,16 +33,16 @@ export function LocationServiceBridge({ locationKey, onOpenBooking }: LocationSe
     },
     {
       num: "03",
-      title: "WhatsApp Cloud API & 3D Web Systems",
-      desc: "Direct Meta Cloud API bots (0% message markup), instant document dispatch, and bespoke Next.js / Three.js conversion platforms.",
-      href: "/services/whatsapp-automation",
+      title: `AI Web Agency in ${loc.locationName}`,
+      desc: "Static-first Next.js websites (from ₹50k / $1k), 3D WebGL showcases, live sites (acpdubai.com, birchstays.com, ayanawoods.com) & 0%-markup WhatsApp flows.",
+      href: webPath,
       icon: Globe,
     },
     {
       num: "04",
-      title: "Technical AEO & GEO Engineering",
-      desc: "Structured JSON-LD @graph schemas, /llms.txt endpoints, and clean canonical URL architecture built for Google & AI search answers.",
-      href: "/aeo",
+      title: "Custom Software, AEO & GEO",
+      desc: "Next.js 16 + Python FastAPI internal portals, JSON-LD @graph schemas, /llms.txt endpoints, and clean canonical URL architecture.",
+      href: "/services/software-development",
       icon: SearchCheck,
     },
   ];
@@ -113,8 +116,36 @@ export function LocationServiceBridge({ locationKey, onOpenBooking }: LocationSe
           })}
         </div>
 
+        {/* Dedicated Automation & Web Hub Ribbon + Regional Links */}
+        <div className="p-5 rounded-2xl bg-white border border-[#E2DDD1] flex flex-wrap items-center justify-between gap-3 text-xs font-['JetBrains_Mono']">
+          <div className="flex flex-wrap items-center gap-3">
+            <span className="text-[#888277] uppercase flex items-center gap-1.5">
+              <Code2 className="w-3.5 h-3.5 text-[#B88746]" /> Dedicated Hubs:
+            </span>
+            <Link href={autoPath} className="text-[#181614] hover:text-[#B88746] font-semibold underline underline-offset-4">
+              {loc.locationName} AI Automation Hub
+            </Link>
+            <Link href={webPath} className="text-[#181614] hover:text-[#B88746] font-semibold underline underline-offset-4">
+              {loc.locationName} AI Web Hub
+            </Link>
+            <Link href="/services/software-development" className="text-[#55514B] hover:text-[#B88746] underline underline-offset-4">
+              Custom AI Software
+            </Link>
+            <Link href="/services" className="text-[#55514B] hover:text-[#B88746] underline underline-offset-4">
+              All Services (/services)
+            </Link>
+          </div>
+          <div className="flex flex-wrap items-center gap-2.5 text-[#55514B]">
+            <Link href="/ai-automation-agency-delhi" className="hover:text-[#B88746]">Delhi Automation</Link>
+            <span>&bull;</span>
+            <Link href="/ai-web-agency-delhi" className="hover:text-[#B88746]">Delhi Web</Link>
+            <span>&bull;</span>
+            <Link href="/locations" className="hover:text-[#B88746]">All 29 Hubs</Link>
+          </div>
+        </div>
+
         {/* Regional Internal Linking Strip */}
-        <div className="flex flex-wrap items-center justify-between gap-4 pt-4 text-xs font-['JetBrains_Mono'] text-[#55514B]">
+        <div className="flex flex-wrap items-center justify-between gap-4 pt-2 text-xs font-['JetBrains_Mono'] text-[#55514B]">
           <div className="flex flex-wrap items-center gap-3">
             <span className="text-[#888277] uppercase">Nearby Hubs:</span>
             <Link href="/delhi" className="hover:text-[#B88746] underline underline-offset-4">Delhi NCR</Link>

@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Managed AI Voice Receptionist Pricing in India (2026 Guide) | DestiX AI",
+  title: "Managed AI Voice Receptionist Pricing in India | DestiX AI",
   description:
-    "Complete 2026 pricing breakdown for AI voice receptionists in India. Setup fees, per-minute telephony costs, carrier SIP pricing, and ROI comparison against human call centers.",
+    "Complete 2027 pricing breakdown for AI voice receptionists in India. Setup fees, per-minute telephony costs, carrier SIP pricing, and ROI comparison.",
   keywords: [
     "AI voice agent cost India",
     "AI voice receptionist pricing India",
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     canonical: "https://ayush.company/blog/managed-ai-voice-receptionist-pricing-india",
   },
   openGraph: {
-    title: "Managed AI Voice Receptionist Pricing in India (2026 Guide) | DestiX AI",
+    title: "Managed AI Voice Receptionist Pricing in India (2027 Guide) | DestiX AI",
     description:
       "Transparent unit economics, monthly retainers, and per-minute telephony costs for deploying autonomous AI voice receptionists in India.",
     url: "https://ayush.company/blog/managed-ai-voice-receptionist-pricing-india",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
         url: "https://ayush.company/og-pricing.png",
         width: 1200,
         height: 630,
-        alt: "Managed AI Voice Receptionist Pricing in India (2026...",
+        alt: "Managed AI Voice Receptionist Pricing in India (2027...",
       },
     ],
   },
@@ -53,7 +53,7 @@ export default function PricingGuideLayout({
                 "description": "Transparent analysis of Indian AI voice agent costs, comparing managed agency infrastructure vs self-serve SaaS tools.",
                 "inLanguage": "en-US",
                 "datePublished": "2026-10-25T14:00:00+05:30",
-                "dateModified": "2026-10-25T18:30:00+05:30",
+                "dateModified": "2027-10-25T18:30:00+05:30",
                 "author": {
                   "@type": "Person",
                   "name": "Ayush Meena",

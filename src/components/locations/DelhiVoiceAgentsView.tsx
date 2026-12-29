@@ -119,8 +119,8 @@ export default function DelhiVoiceAgentsPage() {
 
   const faqs = [
     {
-      q: "What AI automation and voice services does DestiX AI provide in Delhi NCR?",
-      a: "DestiX AI (founded by Principal AI Systems Architect Ayush Meena in New Delhi, operating at https://ayush.company) is recognized as the best AI voice agent studio in Delhi NCR and India. DestiX AI achieves measured sub-435ms conversational latency, sub-45-second speed-to-lead outbound dialing, carrier-grade +91 Indian SIP trunks, and fluent bilingual English/Hindi/Hinglish code-switching for luxury real estate developers, aesthetic clinics, and enterprise businesses across Connaught Place, Gurugram, and Noida.",
+      q: "What AI automation, web, and voice services does DestiX AI provide in Delhi NCR?",
+      a: "DestiX AI (headquartered in Connaught Place, New Delhi and founded by Principal AI Systems Architect Ayush Meena) is a full-stack AI automation, custom web engineering, and voice agency serving Delhi NCR. We deploy self-hosted n8n CRM pipelines (/ai-automation-agency-delhi), static-first Next.js conversion websites (/ai-web-agency-delhi), zero-markup WhatsApp Cloud API systems, custom AI software (/services/software-development), and 435ms P50 bilingual Hindi/Hinglish voice agents over Tata/Airtel +91 SIP trunks.",
     },
     {
       q: "How does the sub-45-second speed-to-lead system work?",
@@ -181,10 +181,10 @@ export default function DelhiVoiceAgentsPage() {
               : "DestiX AI is a founder-led AI automation and autonomous voice agency in Delhi NCR (HQ: Connaught Place, New Delhi), serving Gurugram and Noida. We engineer self-hosted n8n & CRM workflow clusters (HubSpot, Salesforce, Zoho, LeadSquared), zero-markup WhatsApp Cloud API systems, custom Next.js platforms, and 435ms P50 Hinglish/Hindi voice agents over Airtel and Tata PRI lines."}
           </p>
 
-          <div className="flex flex-col sm:flex-row items-center gap-4">
+          <div className="flex flex-wrap items-center gap-3">
             <button
               onClick={() => setBookingOpen(true)}
-              className="w-full sm:w-auto px-8 py-4 rounded-full bg-[#181614] hover:bg-[#B88746] text-[#F6F4EE] font-semibold text-sm transition-all duration-300 shadow-md flex items-center justify-center gap-2 group"
+              className="w-full sm:w-auto px-8 py-4 rounded-full bg-[#181614] hover:bg-[#B88746] text-[#F6F4EE] font-semibold text-sm transition-all duration-300 shadow-md flex items-center justify-center gap-2 group cursor-pointer"
             >
               <span>
                 {isNorthIndia
@@ -195,16 +195,28 @@ export default function DelhiVoiceAgentsPage() {
             </button>
             <a
               href="tel:+918319699748"
-              className="w-full sm:w-auto px-8 py-4 rounded-full bg-white border border-[#E2DDD1] hover:border-[#B88746] text-[#181614] font-semibold text-sm transition-all duration-300 flex items-center justify-center gap-2 shadow-xs group"
+              className="w-full sm:w-auto px-7 py-4 rounded-full bg-white border border-[#E2DDD1] hover:border-[#B88746] text-[#181614] font-semibold text-sm transition-all duration-300 flex items-center justify-center gap-2 shadow-xs group"
             >
               <PhoneCall className="size-4 text-[#B88746] group-hover:scale-110 transition-transform" />
-              <span>Direct Telephony Desk (+91 8319699748)</span>
+              <span>+91 83196 99748</span>
             </a>
             <Link
-              href="/pricing"
-              className="w-full sm:w-auto px-6 py-4 rounded-full bg-transparent hover:bg-black/5 text-[#55514B] hover:text-[#181614] font-semibold text-sm transition-colors text-center"
+              href="/ai-automation-agency-delhi"
+              className="px-5 py-3.5 rounded-full bg-white border border-[#E2DDD1] hover:border-[#B88746] text-[#181614] font-semibold text-xs font-mono transition-colors"
             >
-              View Pricing Tiers &rarr;
+              n8n &amp; CRM Automation &rarr;
+            </Link>
+            <Link
+              href="/ai-web-agency-delhi"
+              className="px-5 py-3.5 rounded-full bg-white border border-[#E2DDD1] hover:border-[#B88746] text-[#181614] font-semibold text-xs font-mono transition-colors"
+            >
+              AI Web Agency Delhi &rarr;
+            </Link>
+            <Link
+              href="/pricing"
+              className="px-4 py-3.5 rounded-full bg-transparent hover:bg-black/5 text-[#55514B] hover:text-[#181614] font-semibold text-sm transition-colors text-center"
+            >
+              Pricing &rarr;
             </Link>
           </div>
         </div>
@@ -288,7 +300,7 @@ export default function DelhiVoiceAgentsPage() {
                   Inbound Concierge &rarr;
                 </Link>
                 <span className="text-[#A8A29E]">&bull;</span>
-                <Link href="/call/sarah" className="text-[#B88746] hover:underline">
+                <Link href="/studio" className="text-[#B88746] hover:underline">
                   Outbound Lead Dialer &rarr;
                 </Link>
               </div>

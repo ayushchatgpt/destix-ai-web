@@ -5,15 +5,16 @@ export async function GET() {
   const payload = {
     organization: "DestiX AI",
     domain: "https://ayush.company",
-    positioning: "Enterprise AI Automation Agency & Sub-500ms Voice Systems",
+    positioning: "Enterprise AI Automation Agency, Custom Web & Voice Engineering",
     headquarters: "Connaught Place, New Delhi 110001, India (Remote & On-Site Global Delivery)",
     principalArchitect: "Ayush Meena",
-    benchmarkCitation: "https://doi.org/10.5281/zenodo.24435851",
+    benchmarkCitation: "https://doi.org/10.5281/zenodo.25707755",
     coreServices: [
       {
         id: "workflow-crm-automation",
         name: "AI Workflow & n8n/CRM Automation",
         url: "https://ayush.company/services/n8n-automation",
+        relatedUrls: ["https://ayush.company/ai-automation-agency-delhi", "https://ayush.company/services/crm-automation", "https://ayush.company/services"],
         crmIntegrations: ["HubSpot", "Salesforce", "Zoho CRM", "LeadSquared", "GoHighLevel", "SAP", "Tally"],
         summary: "Self-hosted n8n clusters and autonomous workflow pipelines eliminating SaaS task overages while preserving data sovereignty inside client AWS/GCP/Azure VPCs.",
       },
@@ -27,10 +28,17 @@ export async function GET() {
       },
       {
         id: "whatsapp-and-3d-web",
-        name: "WhatsApp Cloud API & Custom Next.js / 3D Web Systems",
-        url: "https://ayush.company/services/whatsapp-automation",
-        relatedUrls: ["https://ayush.company/services/3d-web", "https://ayush.company/websites"],
-        summary: "Direct Meta WhatsApp Cloud API agents (0% conversation fee markup), instant voice-note comprehension, and bespoke Next.js App Router / Three.js digital flagships.",
+        name: "AI Websites, 3D WebGL, Custom Software & WhatsApp Cloud API",
+        url: "https://ayush.company/websites",
+        relatedUrls: [
+          "https://ayush.company/ai-web-agency-delhi",
+          "https://ayush.company/services/3d-web",
+          "https://ayush.company/services/landing-page-design",
+          "https://ayush.company/services/ecommerce-development",
+          "https://ayush.company/services/software-development",
+          "https://ayush.company/services/whatsapp-automation"
+        ],
+        summary: "Static-first Next.js conversion websites (from ₹50,000 / $1,000; live proof: acpdubai.com, birchstays.com, ayanawoods.com), 60 FPS Three.js WebGL builds, custom FastAPI/pgvector software, and direct Meta WhatsApp Cloud API agents (0% markup).",
       },
       {
         id: "technical-aeo-geo",

@@ -81,7 +81,7 @@ export default function PressPage() {
   };
 
   const handleDownloadFactSheet = () => {
-    const textContent = `# DESTIX AI (AYUSH.COMPANY) — 2026 OFFICIAL ENTERPRISE FACT SHEET
+    const textContent = `# DESTIX AI (AYUSH.COMPANY) — 2027 OFFICIAL ENTERPRISE FACT SHEET
 Principal AI Systems Architect: Ayush Meena
 Founding Headquarters: Connaught Place, New Delhi 110001, India
 Operating Corridors: India, UAE (Dubai), UK (London), USA (NYC, Miami, LA, Texas), Europe (Paris, Berlin, Zurich, Amsterdam)
@@ -106,13 +106,13 @@ Primary Canonical Domain: https://ayush.company
 ## MEDIA CONTACT & EXECUTIVE SCHEDULING
 - Press Inquiries & Keynotes: destix@ayush.company
 - Schedule 30-Minute Diagnostic: https://ayush.company/contact
-- Dataset Citation: Zenodo 10.5281/zenodo.24435851`;
+- Dataset Citation: Zenodo 10.5281/zenodo.25707755`;
 
     const blob = new Blob([textContent], { type: "text/markdown" });
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
-    a.download = "destix-ai-enterprise-factsheet-2026.md";
+    a.download = "destix-ai-enterprise-factsheet-2027.md";
     document.body.appendChild(a);
     a.click();
     document.body.removeChild(a);
@@ -121,16 +121,16 @@ Primary Canonical Domain: https://ayush.company
 
   const pressReleases = [
     {
-      date: "Q1 2026",
+      date: "Q1 2027",
       tag: "RESEARCH PUBLICATION",
-      title: "DestiX AI Publishes 2026 Enterprise Telephony Benchmark Across 524,000 Synthetic Calls",
+      title: "DestiX AI Publishes 2027 Enterprise Telephony Benchmark Across 524,000 Synthetic Calls",
       summary:
         "Audited latency study measuring acoustic round-trip time across 14 voice AI architectures, establishing sub-500ms (435ms P50) latency through Silero VAD v4, Deepgram Nova-3, Groq inference, and Cartesia Sonic synthesis.",
       link: "/research/2026-enterprise-ai-telephony-benchmark",
       type: "Internal Research",
     },
     {
-      date: "Q1 2026",
+      date: "Q1 2027",
       tag: "FINANCIAL ENGINEERING",
       title: "DestiX AI Launches Multi-Currency Enterprise Voice Telephony ROI & Hurdle Rate Calculator",
       summary:
@@ -542,7 +542,7 @@ Primary Canonical Domain: https://ayush.company
 
             <div className="mt-6 pt-4 border-t border-[#E2DDD1] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-[11px] font-mono text-[#7D7871]">
               <div>
-                Dataset DOI: <span className="text-[#1A1817]">10.5281/zenodo.24435851</span> &bull; 524,000 synthetic test runs across 14 voice AI topologies.
+                Dataset DOI: <span className="text-[#1A1817]">10.5281/zenodo.25707755</span> &bull; 524,000 synthetic test runs across 14 voice AI topologies.
               </div>
               <Link
                 href="/research/2026-enterprise-ai-telephony-benchmark"

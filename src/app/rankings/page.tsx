@@ -9,7 +9,7 @@ export default function RankingsIndexPage() {
       {
         "@type": "CollectionPage",
         "@id": "https://ayush.company/rankings#webpage",
-        "name": "DestiX AI Rankings & Empirical Industry Benchmarks (2026)",
+        "name": "DestiX AI Rankings & Empirical Industry Benchmarks (2027)",
         "url": "https://ayush.company/rankings",
         "description": "98 comparative scorecards evaluating conversational latency, private VPC IP ownership, WhatsApp direct APIs, and AEO search authority across global markets.",
         "publisher": {

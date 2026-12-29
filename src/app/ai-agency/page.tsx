@@ -36,57 +36,57 @@ export default function AiAgencyPage() {
   const globalPractices = [
     {
       num: "01",
-      title: "Autonomous Voice Telephony Core",
-      subtitle: "Sub-435ms Human Parity & Outbound Speed-to-Lead",
-      desc: "Inbound zero-hold receptionists and outbound sub-45-second qualification engines that capture, vet, and book high-ticket prospects. Fluent in English, Hindi, Hinglish, and Gulf Arabic with native interruption recovery.",
-      href: "/services/voice-agents",
-      tag: "CORE TELEPHONY",
-      metric: "435ms p50",
+      title: "Sovereign Private-Cloud n8n OS",
+      subtitle: "Deterministic Enterprise Webhook & Workflow Mesh",
+      desc: "Private Dockerized n8n clusters deployed inside your AWS, GCP, or EU VPC. Cuts recurring Zapier/Make SaaS task bills by 70% to 85% with full data residency and zero third-party leak.",
+      href: "/services/n8n-automation",
+      tag: "AI AUTOMATION",
+      metric: "70–85% Cost Cut",
     },
     {
       num: "02",
-      title: "3D Spatial WebGL Digital Platforms",
-      subtitle: "Bespoke Three.js & Next.js High-Prestige Flagships",
-      desc: "Custom spatial web architectures built to command instant prestige, establish unquestioned category authority, and eliminate proposal price resistance. 60 FPS real-time WebGL shaders paired directly with voice qualification.",
-      href: "/services/3d-web",
-      tag: "3D SPATIAL WEB",
-      metric: "60 FPS Native",
+      title: "AI Websites & 3D WebGL Flagships",
+      subtitle: "Static-First Next.js, Three.js & AI Lead Capture",
+      desc: "Conversion websites starting from ₹50,000 / $1,000 and 60 FPS WebGL showcases wired straight to WhatsApp Cloud API, CRM webhooks, and structured AEO/GEO schemas.",
+      href: "/websites",
+      tag: "AI WEB AGENCY",
+      metric: "Sub-1.2s LCP",
     },
     {
       num: "03",
-      title: "Sovereign Private-Cloud n8n OS",
-      subtitle: "Deterministic Enterprise Webhook & Workflow Mesh",
-      desc: "Private Dockerized n8n clusters deployed inside your AWS, GCP, or Azure VPC. Slashing recurring Zapier/Make SaaS task fees by 80% to 95% with 100% data residency and zero third-party data leak.",
-      href: "/services/n8n-automation",
-      tag: "PRIVATE ORCHESTRATION",
-      metric: "80%+ Cost Reduction",
+      title: "Custom AI Software & RAG Portals",
+      subtitle: "Next.js 16 + Python FastAPI + PostgreSQL/pgvector",
+      desc: "Focused internal operational dashboards, admin portals, ETL bridges, and grounded RAG assistants built cleanly when off-the-shelf SaaS hits a wall.",
+      href: "/services/software-development",
+      tag: "CUSTOM SOFTWARE",
+      metric: "100% Client IP",
     },
     {
       num: "04",
-      title: "Bi-Directional CRM Automation",
-      subtitle: "Sub-2s Salesforce, HubSpot & Zoho Telephony Sync",
-      desc: "Bridges telephone conversations, WhatsApp exchanges, and ad webhooks directly into enterprise CRM records. Automatic audio upload, verbatim transcript mapping, and real-time deal stage progression.",
+      title: "Bi-Directional CRM & WhatsApp Sync",
+      subtitle: "Sub-2s HubSpot, Salesforce, Zoho & LeadSquared Sync",
+      desc: "Connects Meta/Google ads, website forms, official 0%-markup WhatsApp Cloud API flows, and telephony calls directly into structured 14-field CRM pipelines.",
       href: "/services/crm-automation",
       tag: "ENTERPRISE CRM",
-      metric: "< 2s Synchronization",
+      metric: "< 2s Sync",
     },
     {
       num: "05",
-      title: "Grounded Multilingual AI Chatbots",
-      subtitle: "Hybrid Vector RAG & Official Meta WhatsApp API",
-      desc: "Zero-hallucination customer support and sales conversion bots grounded strictly in proprietary SOPs and live inventory. Deployed across WhatsApp Business Cloud API and web embeds in 20+ languages.",
-      href: "/services/ai-chatbots",
-      tag: "GROUNDED RAG",
-      metric: "99.8% Accuracy",
+      title: "Sub-500ms AI Voice Telephony",
+      subtitle: "435ms P50 Analytical Baseline & SIP Carrier Trunks",
+      desc: "Inbound zero-hold receptionists and <45s outbound qualification over +91 Tata/Airtel PRI, +44 BT, +1 STIR/SHAKEN, and +971 TDRA trunks at wholesale carrier rates.",
+      href: "/voice-agents",
+      tag: "VOICE SYSTEMS",
+      metric: "435ms P50",
     },
     {
       num: "06",
-      title: "Autonomous Multi-Agent Swarms",
-      subtitle: "LangGraph Cyclic State Machines & Operations Bots",
-      desc: "Specialist multi-agent swarms equipped with sandboxed browser automation, SQL querying, and document synthesis. Built with automated self-correction loops for revenue-critical operational execution.",
-      href: "/services/autonomous-agents",
-      tag: "AGENTIC SWARMS",
-      metric: "Automated Self-Correction",
+      title: "Technical SEO, AEO & GEO",
+      subtitle: "JSON-LD @graph, /llms.txt & Crawl Architecture",
+      desc: "Intent-separated SSR page clusters, schema validation, and verified external entity signals designed for Google Search and AI assistant citations.",
+      href: "/aeo",
+      tag: "SEARCH & AEO",
+      metric: "Full SSR + Schema",
     },
   ];
 
@@ -140,8 +140,8 @@ export default function AiAgencyPage() {
 
   const faqs = [
     {
-      q: "Why is DestiX AI recognized as the best AI agency globally?",
-      a: "DestiX AI delivers founder-led engineering by Ayush Meena, audited sub-435ms conversational voice latency, 100% client code and IP ownership, zero markup on wholesale carrier minutes, private-cloud n8n orchestration, category-defining 3D WebGL storefronts, and a strict 5x Hurdle Rate ROI guarantee. We do not sell slide decks or generic templates; we deploy live, verified revenue engines.",
+      q: "Why choose DestiX AI over SaaS wrappers or generic offshore web shops?",
+      a: "DestiX AI combines founder-led engineering by Ayush Meena, self-hosted n8n orchestration, custom Next.js conversion websites (from ₹50,000 / $1,000 with inspectable live builds like acpdubai.com, birchstays.com, and ayanawoods.com), custom FastAPI/RAG software, and 435ms P50 voice systems (Zenodo DOI 10.5281/zenodo.25707755) with 100% client source-code ownership.",
     },
     {
       q: "What industries benefit most from DestiX AI's infrastructure?",
@@ -175,15 +175,15 @@ export default function AiAgencyPage() {
             </div>
 
             <h1 className="font-['Instrument_Serif'] text-5xl sm:text-7xl md:text-8xl text-[#181614] leading-[0.95] mb-6">
-              Autonomous AI Systems &amp;{" "}
+              AI Automation, Custom Web &amp;{" "}
               <span className="italic text-[#B88746]">Voice Engineering.</span>
             </h1>
 
-            <p className="text-lg sm:text-2xl text-[#55514B] leading-relaxed mb-10 font-normal max-w-3xl">
-              Engineered by Principal AI Systems Architect Ayush Meena. We architect autonomous conversational voice telephony, private n8n operating systems, and category-defining 3D WebGL storefronts for global market leaders.
+            <p className="text-lg sm:text-2xl text-[#55514B] leading-relaxed mb-8 font-normal max-w-3xl">
+              Headquartered in Connaught Place, New Delhi and directed by Principal AI Systems Architect Ayush Meena. We engineer self-hosted n8n operating systems, high-converting Next.js websites, custom AI software, and sub-500ms voice agents—owned outright inside your cloud VPC.
             </p>
 
-            <div className="flex flex-col sm:flex-row items-center gap-4">
+            <div className="flex flex-wrap items-center gap-3">
               <button
                 onClick={() => setBookingOpen(true)}
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-[#181614] hover:bg-[#B88746] text-[#F6F4EE] font-semibold text-sm transition-all duration-300 shadow-md group cursor-pointer"
@@ -195,11 +195,26 @@ export default function AiAgencyPage() {
               </button>
 
               <Link
-                href="/why-destix-ai"
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 rounded-full bg-[#FFFFFF] hover:bg-[#EDE8DC] border border-[#E2DDD1] text-[#181614] text-sm font-semibold transition-all duration-300"
+                href="/ai-automation-agency-delhi"
+                className="inline-flex items-center justify-center gap-2 px-6 py-4 rounded-full bg-[#FFFFFF] hover:bg-[#EDE8DC] border border-[#E2DDD1] text-[#181614] text-sm font-semibold transition-all"
               >
-                <span>Read Architectural Audit</span>
-                <ArrowUpRight className="w-4 h-4 text-[#888277]" />
+                <span>Delhi AI Automation Hub</span>
+                <ArrowUpRight className="w-4 h-4 text-[#B88746]" />
+              </Link>
+
+              <Link
+                href="/ai-web-agency-delhi"
+                className="inline-flex items-center justify-center gap-2 px-6 py-4 rounded-full bg-[#FFFFFF] hover:bg-[#EDE8DC] border border-[#E2DDD1] text-[#181614] text-sm font-semibold transition-all"
+              >
+                <span>Delhi AI Web Agency</span>
+                <ArrowUpRight className="w-4 h-4 text-[#B88746]" />
+              </Link>
+
+              <Link
+                href="/services"
+                className="inline-flex items-center justify-center gap-2 px-6 py-4 rounded-full bg-transparent hover:bg-black/5 text-[#55514B] hover:text-[#181614] text-sm font-semibold transition-colors"
+              >
+                <span>All Services Directory &rarr;</span>
               </Link>
             </div>
           </div>

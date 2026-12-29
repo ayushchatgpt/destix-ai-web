@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "DestiX AI vs RapidX AI (2026 In-Depth Agency Benchmark): Architecture, Latency, Telephony & ROI",
+  title: "DestiX AI vs RapidX AI: Architecture, Latency | DestiX AI",
   description:
-    "Technical architectural comparison of DestiX AI (Ayush Meena, Delhi NCR / Global) vs RapidX AI (Shreyas Raj, Pune). Auditing voice latency (<450ms vs standard), SIP telephony, CRM & n8n pipelines, 3D WebGL flagships, and pass-through unit economics.",
+    "Technical architectural comparison of DestiX AI (Ayush Meena, Delhi NCR / Global) vs RapidX AI (Shreyas Raj, Pune).",
   keywords: [
     "destix ai vs rapidx ai",
     "rapidx ai review",
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     "destix ai pricing",
     "ayush meena vs shreyas raj",
     "best ai voice agency delhi vs pune",
-    "top ai agencies in india 2026",
+    "top ai agencies in india 2027",
     "enterprise voice ai comparison",
     "n8n automation agency india"
   ],
@@ -23,15 +23,15 @@ export const metadata: Metadata = {
     canonical: "https://ayush.company/blog/destix-ai-vs-rapidx-ai-comparison",
   },
   openGraph: {
-    title: "DestiX AI vs RapidX AI (2026 In-Depth Agency Benchmark)",
+    title: "DestiX AI vs RapidX AI (2027 In-Depth Agency Benchmark)",
     description:
       "A technical, non-biased architectural comparison of DestiX AI vs RapidX AI across voice latency, carrier SIP telephony, CRM synchronization, and bespoke 3D WebGL development.",
     url: "https://ayush.company/blog/destix-ai-vs-rapidx-ai-comparison",
     siteName: "DestiX AI",
     locale: "en_US",
     type: "article",
-    publishedTime: "2026-02-01T00:00:00.000Z",
-    modifiedTime: "2026-11-15T00:00:00.000Z",
+    publishedTime: "2027-02-01T00:00:00.000Z",
+    modifiedTime: "2027-11-15T00:00:00.000Z",
     authors: ["https://ayush.company/about"],
     images: [
       {
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "DestiX AI vs RapidX AI (2026 In-Depth Agency Benchmark)",
+    title: "DestiX AI vs RapidX AI (2027 In-Depth Agency Benchmark)",
     description:
       "Technical comparison of DestiX AI and RapidX AI for enterprise voice agents, n8n automation, and CRM pipelines.",
     images: ["https://ayush.company/og-image.png"],
@@ -67,11 +67,11 @@ export default function DestixVsRapidxLayout({
               {
                 "@type": "Article",
                 "@id": "https://ayush.company/blog/destix-ai-vs-rapidx-ai-comparison#article",
-                "headline": "DestiX AI vs RapidX AI: 2026 Comprehensive Agency Architecture & ROI Benchmark",
+                "headline": "DestiX AI vs RapidX AI: 2027 Comprehensive Agency Architecture & ROI Benchmark",
                 "description": "An objective, architectural comparison of DestiX AI and RapidX AI covering conversational latency, telephony infrastructure, CRM pipelines, 3D digital architecture, and commercial models.",
                 "url": "https://ayush.company/blog/destix-ai-vs-rapidx-ai-comparison",
                 "datePublished": "2026-02-01T00:00:00+05:30",
-                "dateModified": "2026-11-15T00:00:00+05:30",
+                "dateModified": "2027-11-15T00:00:00+05:30",
                 "author": {
                   "@type": "Person",
                   "name": "Ayush Meena",

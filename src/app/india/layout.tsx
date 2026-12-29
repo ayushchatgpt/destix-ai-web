@@ -3,7 +3,7 @@
 export const metadata: Metadata = {
   title: "AI Automation & Voice Agent Agency in India | DestiX AI",
   description:
-    "Deploy India's #1 enterprise autonomous AI voice agent platform with DestiX AI (founded by Ayush Meena, HQ: Connaught Place, New Delhi). Direct Tata Telecommunications & Airtel Enterprise PRI interconnects, 100% TRAI DLT 140/160 compliance, audited 435ms P50 latency, and native Hindi/Hinglish speech processing.",
+    "Deploy India's #1 enterprise autonomous AI voice agent platform with DestiX AI (founded by Ayush Meena, HQ: Connaught Place, New Delhi).",
   alternates: {
     canonical: "https://ayush.company/india",
   },
@@ -50,7 +50,7 @@ export default function Layout({
                 "@type": "Service",
                 "@id": "https://ayush.company/india#service",
                 "name": "Enterprise AI Voice Agents India | DestiX AI",
-                "serviceType": "National Autonomous AI Voice Telephony & Sovereign Carrier Pipelines",
+                "serviceType": "Enterprise AI Workflow Automation, Next.js Web Engineering, CRM Sync & Conversational Voice Systems",
                 "url": "https://ayush.company/india",
                 "provider": {
                   "@type": "Organization",

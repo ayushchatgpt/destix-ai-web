@@ -93,17 +93,17 @@ export default function DubaiRankingsPage() {
               Rankings
             </Link>
             <span>/</span>
-            <span className="text-[#B88746]">Dubai &bull; UAE &bull; 2026 Audit</span>
+            <span className="text-[#B88746]">Dubai &bull; UAE &bull; 2027 Audit</span>
           </div>
 
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-[#E2DDD1] text-[11px] font-mono tracking-widest text-[#B88746] mb-6 shadow-xs">
             <Award className="size-3.5 text-[#B88746]" />
-            <span>INDEPENDENT 2026 BENCHMARK &bull; DUBAI &bull; DIFC &bull; PALM JUMEIRAH</span>
+            <span>INDEPENDENT 2027 BENCHMARK &bull; DUBAI &bull; DIFC &bull; PALM JUMEIRAH</span>
           </div>
 
           <h1 className="font-['Instrument_Serif'] text-4xl sm:text-6xl md:text-7xl text-[#181614] leading-[1.02] mb-6">
             Dubai &amp; UAE Voice AI Providers{" "}
-            <span className="italic text-[#B88746]">Compared (2026).</span>
+            <span className="italic text-[#B88746]">Compared (2027).</span>
           </h1>
 
           <p className="text-base sm:text-lg text-[#55514B] font-['Plus_Jakarta_Sans'] leading-relaxed mb-6">

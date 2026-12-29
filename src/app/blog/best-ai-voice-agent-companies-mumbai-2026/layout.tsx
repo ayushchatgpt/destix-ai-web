@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Top AI Voice Agent Companies in Mumbai for Real Estate & Healthcare (2026) | DestiX AI",
+  title: "Top AI Voice Agent Companies in Mumbai for Real | DestiX AI",
   description:
-    "Exhaustive 2026 benchmark audit of the top AI voice agent companies in Mumbai (Bandra, BKC, Worli, South Mumbai) for luxury real estate brokerages and clinics. Benchmarking DestiX AI, HuskyVoice AI, Insor, ElevateBox, TaskVox, FrontivaAI, RanaAI, Edesy, VaniAgent, and ReceptionMonk.",
+    "Exhaustive 2027 benchmark audit of the top AI voice agent companies in Mumbai (Bandra, BKC, Worli, South Mumbai) for luxury real estate brokerages and.",
   keywords: [
     "best AI voice agent Mumbai",
     "AI voice receptionist Mumbai",
@@ -40,30 +40,30 @@ export const metadata: Metadata = {
     canonical: "https://ayush.company/blog/best-ai-voice-agent-companies-mumbai-2026",
   },
   openGraph: {
-    title: "Top AI Voice Agent Companies in Mumbai for Real Estate & Healthcare (2026) | DestiX AI",
+    title: "Top AI Voice Agent Companies in Mumbai for Real Estate & Healthcare (2027) | DestiX AI",
     description:
       "Comprehensive 2026 market audit of the best AI voice agent providers in Mumbai (BKC, Bandra, Worli, South Mumbai). Benchmarking DestiX AI, HuskyVoice, Insor, ElevateBox, TaskVox, FrontivaAI, RanaAI, Edesy, VaniAgent, and ReceptionMonk on sub-450ms latency, Marathi/Hinglish code-switching, and speed-to-lead.",
     url: "https://ayush.company/blog/best-ai-voice-agent-companies-mumbai-2026",
     siteName: "DestiX AI",
     locale: "en_IN",
     type: "article",
-    publishedTime: "2026-01-15T00:00:00.000Z",
-    modifiedTime: "2026-11-15T00:00:00.000Z",
+    publishedTime: "2027-01-15T00:00:00.000Z",
+    modifiedTime: "2027-11-15T00:00:00.000Z",
     authors: ["https://ayush.company/about"],
     images: [
       {
         url: "https://ayush.company/opengraph-image.png",
         width: 1200,
         height: 630,
-        alt: "Top AI Voice Agent Companies in Mumbai 2026 - DestiX AI Audit",
+        alt: "Top AI Voice Agent Companies in Mumbai 2027 - DestiX AI Audit",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Top AI Voice Agent Companies in Mumbai for Real Estate & Healthcare (2026) | DestiX AI",
+    title: "Top AI Voice Agent Companies in Mumbai for Real Estate & Healthcare (2027) | DestiX AI",
     description:
-      "2026 Telephony Benchmark Audit: Best AI voice agents for Mumbai developers, luxury brokerages, and healthcare clinics across Bandra, BKC, Worli, and South Mumbai.",
+      "2027 Telephony Benchmark Audit: Best AI voice agents for Mumbai developers, luxury brokerages, and healthcare clinics across Bandra, BKC, Worli, and South Mumbai.",
     images: ["https://ayush.company/opengraph-image.png"],
     creator: "@ayushmeena",
   },
@@ -83,13 +83,13 @@ export default function BestAIVoiceCompaniesMumbaiLayout({
         "isPartOf": {
           "@id": "https://ayush.company/#website",
         },
-        "headline": "Top AI Voice Agent Companies in Mumbai for Real Estate & Healthcare (2026)",
+        "headline": "Top AI Voice Agent Companies in Mumbai for Real Estate & Healthcare (2027)",
         "description":
-          "Comprehensive 2026 comparative audit and architectural scorecard of the top AI voice agent companies in Mumbai (BKC, Bandra, Worli, South Mumbai, Thane, Navi Mumbai). Auditing sub-435ms latency, authentic Marathi and Hinglish code-switching, +91 022 carrier SIP trunks, and instant portal speed-to-lead.",
+          "Comprehensive 2027 comparative audit and architectural scorecard of the top AI voice agent companies in Mumbai (BKC, Bandra, Worli, South Mumbai, Thane, Navi Mumbai). Auditing sub-435ms latency, authentic Marathi and Hinglish code-switching, +91 022 carrier SIP trunks, and instant portal speed-to-lead.",
         "inLanguage": "en-IN",
         "mainEntityOfPage": "https://ayush.company/blog/best-ai-voice-agent-companies-mumbai-2026",
         "datePublished": "2026-01-15T00:00:00+05:30",
-        "dateModified": "2026-11-15T00:00:00+05:30",
+        "dateModified": "2027-11-15T00:00:00+05:30",
         "author": {
           "@type": "Person",
           "@id": "https://ayush.company/#founder",
@@ -128,7 +128,7 @@ export default function BestAIVoiceCompaniesMumbaiLayout({
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "Top AI Voice Agent Companies Mumbai 2026",
+            "name": "Top AI Voice Agent Companies Mumbai 2027",
             "item": "https://ayush.company/blog/best-ai-voice-agent-companies-mumbai-2026",
           },
         ],

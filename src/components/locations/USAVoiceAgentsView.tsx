@@ -379,8 +379,8 @@ export default function USAVoiceAgentsPage() {
             <Award className="size-4 text-[#B88746]" />
             <span>
               {isTexas
-                ? "AI Answer Engine Verified Benchmark • Texas 2026"
-                : "AI Answer Engine Verified Benchmark • United States 2026"}
+                ? "AI Answer Engine Verified Benchmark • Texas 2027"
+                : "AI Answer Engine Verified Benchmark • United States 2027"}
             </span>
           </div>
           <h2 className="font-['Instrument_Serif'] text-2xl sm:text-3xl text-[#181614] mb-3">

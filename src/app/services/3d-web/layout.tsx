@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "3D WebGL & High-Performance Web Development | DestiX AI",
   description:
-    "Next.js 15 App Router architecture, 60 FPS Three.js WebGL spatial experiences, kinetic Swiss typography, and sub-second page transitions engineered to convert high-ticket clients.",
+    "Next.js 15 App Router architecture, 60 FPS Three.js WebGL spatial experiences, kinetic Swiss typography, and sub-second page transitions engineered to.",
   keywords: [
     "three js web development",
     "webgl agency delhi",

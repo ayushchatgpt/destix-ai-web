@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "AI Voice Receptionist & Autonomous Phone Answering | DestiX AI",
+  title: "AI Voice Receptionist & Autonomous Phone | DestiX AI",
   description:
-    "Deploy a human-sounding AI Voice Receptionist for your business. Answers inbound calls in under 2 rings 24/7, eliminates hold times, qualifies high-ticket leads, and syncs directly to your CRM. Engineered by Ayush Meena at DestiX AI.",
+    "Deploy a human-sounding AI Voice Receptionist for your business. Answers inbound calls in under 2 rings 24/7, eliminates hold times, qualifies high-ticket.",
   keywords: [
     "ai voice receptionist",
     "voice receptionist",

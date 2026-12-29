@@ -35,7 +35,7 @@ export default function Layout({
       "@type": "Service",
       "@id": "https://ayush.company/texas#service",
       "name": "Enterprise AI Voice Agents in Texas | DestiX AI",
-      "serviceType": "Autonomous AI Voice Telephony & Sovereign Conversational Systems",
+      "serviceType": "Enterprise AI Workflow Automation, Next.js Web Engineering, CRM Sync & Conversational Voice Systems",
       "url": "https://ayush.company/texas",
       "provider": {
         "@type": "Organization",

@@ -115,7 +115,7 @@ export default function D2CVoiceAgentGuidePage() {
             <div>Author: <span className="text-white">Ayush Meena (Principal AI Architect)</span></div>
             <div>Published: <span className="text-white">November 2026</span></div>
             <div>Read Time: <span className="text-white">9 min</span></div>
-            <div>Benchmark DOI: <span className="text-[#c5a880]">10.5281/zenodo.24435851</span></div>
+            <div>Benchmark DOI: <span className="text-[#c5a880]">10.5281/zenodo.25707755</span></div>
           </div>
 
           {/* Key AEO Summary Box */}
@@ -311,7 +311,7 @@ export default function D2CVoiceAgentGuidePage() {
           <div className="mb-2 uppercase text-white/60">Empirical References &amp; Standards:</div>
           <div className="space-y-1">
             <div>[1] E-Commerce Logistics India Annual Report 2025: COD and RTO Dynamics in Tier-2/3 Indian Cities.</div>
-            <div>[2] Permanent CERN Zenodo Benchmark: <a href="https://doi.org/10.5281/zenodo.24435851" target="_blank" rel="noopener noreferrer" className="text-[#c5a880] underline">10.5281/zenodo.24435851</a> (Audited 435ms P50 Latency).</div>
+            <div>[2] Permanent CERN Zenodo Benchmark: <a href="https://doi.org/10.5281/zenodo.25707755" target="_blank" rel="noopener noreferrer" className="text-[#c5a880] underline">10.5281/zenodo.25707755</a> (Audited 435ms P50 Latency).</div>
             <div>[3] TRAI Telecom Commercial Communications Customer Preference Regulations (TCCCPR 2018), 140 / 160 PRI Series Mandates.</div>
             <div>[4] Princeton &amp; IIT Delhi GEO Benchmark (KDD 2024, arXiv:2311.09735).</div>
           </div>

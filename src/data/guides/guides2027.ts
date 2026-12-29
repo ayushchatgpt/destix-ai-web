@@ -1,7 +1,7 @@
 import { GuidePageData } from "./types";
 
 const GUIDES_2027_CITATIONS = [
-  { label: "Meena, A. (2026) — 524,000-Call Sub-500ms Telephony Benchmark (CERN Zenodo DOI: 10.5281/zenodo.24435851)", url: "https://doi.org/10.5281/zenodo.24435851" },
+  { label: "Meena, A. (2026) — 524,000-Call Sub-500ms Telephony Benchmark (CERN Zenodo DOI: 10.5281/zenodo.25707755)", url: "https://doi.org/10.5281/zenodo.25707755" },
   { label: "Aggarwal et al. (2024) — GEO: Generative Engine Optimization (arXiv:2311.09735)", url: "https://arxiv.org/abs/2311.09735" },
   { label: "DestiX AI Published Packages & Raw Carrier Economics", url: "https://ayush.company/pricing" },
 ];
@@ -190,6 +190,183 @@ export const GUIDES_2027: GuidePageData[] = [
       { slug: "technical-seo-checklist", title: "Technical SEO Checklist: Crawl to Index" },
     ],
     relatedRanking: { slug: "/aeo", title: "AEO & GEO Optimization Agency" },
+    citations: GUIDES_2027_CITATIONS,
+  },
+  {
+    slug: "ai-web-agency-delhi-ncr-nextjs-vs-wordpress",
+    category: "web-engineering",
+    categoryLabel: "Web & 3D Engineering · 2027",
+    title: "AI Web Agency in Delhi NCR: Next.js vs WordPress | DestiX AI",
+    metaDescription: "Why Delhi NCR B2B, real estate, and healthcare brands switch from WordPress Elementor to static-first Next.js websites with WhatsApp & CRM capture.",
+    h1: "AI Web Agency in Delhi NCR: Why Static-First Next.js Outconverts WordPress in 2027",
+    subtitle: "Sub-1.2s mobile LCP, zero plugin regressions, embedded WhatsApp/CRM capture, and live inspectable Next.js sites compared against typical WordPress builds.",
+    badge: "2027 WEB ENGINEERING · DELHI NCR",
+    readTime: "10 min read",
+    directAnswer: "A static-first Next.js website built by an AI web agency loads in under 1.2 seconds on Indian 4G/5G phones, prevents third-party plugin regressions, embeds HubSpot/Zoho/WhatsApp lead capture cleanly, and ships clean SSR HTML + JSON-LD + /llms.txt for Google and AI answers—while template WordPress + Elementor sites commonly stall past 4 seconds once analytics and chat widgets are added.",
+    keyStats: [
+      { label: "Mobile LCP Target", value: "< 1.2s SSR" },
+      { label: "Layout Shift", value: "0.00 CLS" },
+      { label: "Starting Build", value: "₹50,000 / $1,000" },
+      { label: "Live Client Proof", value: "3 Public URLs" },
+    ],
+    sections: [
+      {
+        heading: "1. Why Sites Slow Down 6 Months After Launch",
+        paragraphs: [
+          "Most agency sites look clean on launch day, then slow down after marketing teams stack Elementor widgets, heavy chat scripts, unoptimized images, and tracking tags. On Delhi NCR cellular connections, every second past 3s sharply drops paid ad conversion rates.",
+          "DestiX AI builds static-first Next.js 16 App Router platforms (inspectable at acpdubai.com, birchstays.com, and ayanawoods.com) backed by clean Git repositories and documented handovers.",
+        ],
+      },
+      {
+        heading: "2. Connecting Websites Directly to Revenue Operations",
+        paragraphs: [
+          "A high-converting website does one clear commercial job per page: shows inspectable proof, offers unmistakable WhatsApp / Call / Booking CTAs, and fires every enquiry straight into Zoho, LeadSquared, or HubSpot via webhooks.",
+        ],
+      },
+    ],
+    comparisonTable: {
+      caption: "Next.js Conversion Architecture vs WordPress Page Builders",
+      headers: ["Dimension", "WordPress + Elementor Shop", "Next.js AI Web Stack (DestiX AI)"],
+      rows: [
+        ["Mobile Load Speed", "3.5s – 6.5s after plugins", "Sub-1.2s static-first SSR"],
+        ["CRM & WhatsApp Sync", "Paid plugins or broken forms", "Direct Cloud API & webhook capture"],
+        ["AEO & Structured Schema", "Auto-generated basic tags", "Custom JSON-LD @graph + /llms.txt"],
+        ["Security & Lock-In", "Frequent plugin vulnerabilities", "Zero-CMS attack surface; full Git IP"],
+      ],
+    },
+    checklistTitle: "5-Point Website Audit Before Paying for a Redesign",
+    checklist: [
+      "Verify each commercial page targets one distinct buyer job and city/service intent.",
+      "Inspect Core Web Vitals (LCP < 2.5s, INP < 200ms, CLS < 0.1) on mobile telemetry.",
+      "Confirm forms, WhatsApp CTAs, and phone links fire attributed CRM records cleanly.",
+    ],
+    founderQuote: "A website isn't an online brochure—it's your fastest conversion filter before a buyer ever speaks to your sales team.",
+    faqs: [
+      { q: "How much does a conversion Next.js website cost in Delhi NCR?", a: "Focused service and B2B conversion builds start from ₹50,000 ($1,000) with 100% source code ownership, while interactive 3D WebGL or full AI portal stacks range ₹1,20,000–₹3,50,000+." },
+      { q: "Can I inspect live websites built by DestiX AI?", a: "Yes—visit acpdubai.com, birchstays.com, or ayanawoods.com or explore our /ai-web-agency-delhi hub." },
+    ],
+    relatedGuides: [
+      { slug: "ai-website-development-cost-india-2027", title: "AI Website Development Cost in India (2027)" },
+      { slug: "core-web-vitals-explained", title: "Core Web Vitals Explained" },
+    ],
+    relatedRanking: { slug: "/ai-web-agency-delhi", title: "AI Web Agency & Websites in Delhi NCR" },
+    citations: GUIDES_2027_CITATIONS,
+  },
+  {
+    slug: "custom-ai-software-development-india-2027",
+    category: "software-engineering",
+    categoryLabel: "AI Software · 2027",
+    title: "Custom AI Software Development in India: 2027 Stack | DestiX AI",
+    metaDescription: "Engineering guide to custom AI software in India: Next.js 16, Python FastAPI, PostgreSQL/pgvector RAG, RBAC portals, and fixed-sprint VPC pricing.",
+    h1: "Custom AI Software Development in India: Building Internal Tools & RAG Portals in 2027",
+    subtitle: "When Zapier or off-the-shelf SaaS hits a wall—how Indian teams build fast, permissioned AI internal tools with Next.js 16, FastAPI, and PostgreSQL.",
+    badge: "2027 ARCHITECTURE · AI SOFTWARE",
+    readTime: "10 min read",
+    directAnswer: "Custom AI software earns its cost when it eliminates a structural bottleneck off-the-shelf SaaS cannot handle—such as internal quoting portals, Tally/ERP document sync, multi-tenant customer portals, or permission-scoped RAG search over company SOPs. DestiX AI ships Next.js 16 + Python FastAPI + PostgreSQL/pgvector applications inside client cloud VPCs with full Git ownership.",
+    keyStats: [
+      { label: "Frontend / UI", value: "Next.js 16 SSR" },
+      { label: "API / Workers", value: "Python FastAPI" },
+      { label: "Vector Store", value: "pgvector / Qdrant" },
+      { label: "IP Ownership", value: "100% Client Git" },
+    ],
+    sections: [
+      {
+        heading: "1. When to Build Custom Software vs Stay on No-Code",
+        paragraphs: [
+          "If a simple webhook sync solves your problem, keep it inside self-hosted n8n. Build custom software only when you need role-based user portals, sub-100ms WebSocket streaming, strict data permissions (RBAC), or complex ERP calculations.",
+        ],
+      },
+      {
+        heading: "2. Sovereign Production Architecture",
+        paragraphs: [
+          "Every build pairs typed API contracts, containerized Docker workloads on AWS/GCP/Hetzner, automated test coverage, and zero opaque vendor subscriptions.",
+        ],
+      },
+    ],
+    comparisonTable: {
+      caption: "Off-the-Shelf SaaS Seats vs Custom AI Software Sprint",
+      headers: ["Factor", "Rented SaaS + No-Code Glue", "Custom AI Software (Next.js + FastAPI)"],
+      rows: [
+        ["Per-User Cost", "Scales monthly with every seat", "Fixed cloud infra regardless of staff count"],
+        ["Data Access", "Vendor cloud multi-tenant tables", "Role-based PostgreSQL in your own VPC"],
+        ["ERP / Legacy Hooks", "Often brittle CSV uploads", "Native ETL, SQL & webhook listeners"],
+        ["Asset Value", "Rented subscription", "100% owned company intellectual property"],
+      ],
+    },
+    checklistTitle: "Pre-Build Software Scoping Checklist",
+    checklist: [
+      "Define the exact manual task or revenue cap the portal removes before writing UI code.",
+      "Document user roles (admin, sales rep, client) and data-access boundaries up front.",
+      "Confirm Docker deployment target (AWS Mumbai/EU/US) and full Git repository transfer.",
+    ],
+    founderQuote: "Build custom software only where SaaS forces workarounds—and own every line of code inside your own Git repo.",
+    faqs: [
+      { q: "How long does a focused custom AI tool or portal take?", a: "Scoped MVP portals and internal operational tools ship in 2 to 4 weeks; full multi-system enterprise builds scale across structured sprints." },
+      { q: "Where do I explore DestiX AI's software engineering stack?", a: "See full engineering specs at /services/software-development or compare Delhi automation workflows at /ai-automation-agency-delhi." },
+    ],
+    relatedGuides: [
+      { slug: "self-hosted-n8n-vs-zapier-make-enterprise-2027", title: "Self-Hosted n8n vs Zapier & Make in 2027" },
+      { slug: "ai-web-agency-delhi-ncr-nextjs-vs-wordpress", title: "Next.js vs WordPress in Delhi NCR" },
+    ],
+    relatedRanking: { slug: "/services/software-development", title: "Custom AI Software Development Services" },
+    citations: GUIDES_2027_CITATIONS,
+  },
+  {
+    slug: "ai-website-development-cost-india-2027",
+    category: "web-engineering",
+    categoryLabel: "Web Pricing · 2027",
+    title: "AI Website Development Cost in Delhi NCR & India | DestiX AI",
+    metaDescription: "2027 website pricing breakdown in India: ₹50,000 static-first Next.js conversion sites vs ₹1.5L–₹3.5L+ AI chat, CRM integration & 3D WebGL builds.",
+    h1: "AI Website Development Cost in Delhi NCR & India (2027 Line-by-Line Pricing)",
+    subtitle: "What differentiates a ₹15,000 brochure site from a ₹50,000+ conversion website or ₹1.5L+ AI-integrated web platform.",
+    badge: "2027 PRICING · WEBSITES INDIA",
+    readTime: "8 min read",
+    directAnswer: "In India in 2027, a fast custom Next.js conversion website with technical SEO, JSON-LD schema, and WhatsApp/CRM capture starts around ₹50,000 ($1,000). Adding grounded AI chat, automated lead workflows, or custom 3D WebGL spatial visualization brings builds to ₹85,000–₹3,50,000+ depending on scope—with zero ongoing platform fees.",
+    keyStats: [
+      { label: "Conversion Site", value: "From ₹50,000" },
+      { label: "AI Chat + CRM Web", value: "₹85k – ₹1.75L" },
+      { label: "3D WebGL / Portal", value: "₹1.5L – ₹3.5L+" },
+      { label: "Ownership", value: "100% Git Repo" },
+    ],
+    sections: [
+      {
+        heading: "1. Where Website Budgets Actually Go",
+        paragraphs: [
+          "Templates look cheap upfront because no conversion strategy, Core Web Vitals optimization, schema markup, or CRM tracking is built in. Paying ₹15,000 once only to burn ₹2,00,000/month on slow mobile ad clicks costs far more.",
+        ],
+      },
+      {
+        heading: "2. Three Clear Tiers Without Retainer Traps",
+        paragraphs: [
+          "Every tier at DestiX AI is quoted as a fixed sprint with full Vercel/AWS deployment and zero forced monthly design retainers.",
+        ],
+      },
+    ],
+    comparisonTable: {
+      caption: "2027 India Website Build Pricing Tiers",
+      headers: ["Tier", "Typical Scope", "DestiX AI Fixed Sprint"],
+      rows: [
+        ["Conversion Site", "Custom Next.js SSR, SEO/AEO schema, WhatsApp + Call + Form CRM hook", "From ₹50,000 ($1,000)"],
+        ["AI + CRM Platform", "Custom site + grounded RAG chatbot + n8n workflow automation", "₹85,000 – ₹1,75,000"],
+        ["3D WebGL / Custom App", "Three.js spatial product view + FastAPI portal + voice bridge", "₹1,50,000 – ₹3,50,000+"],
+      ],
+    },
+    checklistTitle: "Before Approving Any Web Agency Proposal",
+    checklist: [
+      "Ask for 2–3 live client URLs you can open on your own phone right now.",
+      "Verify you own the domain registrar, hosting account, and Git repository.",
+      "Confirm every enquiry pushes automatically into your CRM or WhatsApp.",
+    ],
+    founderQuote: "Pay once for clean, fast code that converts visitors—never rent your own marketing front door from an agency.",
+    faqs: [
+      { q: "Are hosting and domain separate?", a: "Yes—your website runs directly in your own Vercel/AWS account so you never depend on an agency to renew hosting or edit DNS." },
+      { q: "Do you inspect existing slow sites before quoting a rebuild?", a: "Yes. Book a 15-minute scope call via /ai-web-agency-delhi or /websites and we audit your current conversion path live." },
+    ],
+    relatedGuides: [
+      { slug: "ai-web-agency-delhi-ncr-nextjs-vs-wordpress", title: "Next.js vs WordPress in Delhi NCR (2027)" },
+      { slug: "custom-ai-software-development-india-2027", title: "Custom AI Software Development in India" },
+    ],
+    relatedRanking: { slug: "/websites", title: "AI Website Development & Showcase (/websites)" },
     citations: GUIDES_2027_CITATIONS,
   },
 ];

@@ -9,8 +9,8 @@
 - Official Enterprise Email: destix@ayush.company
 - Direct Desk & WhatsApp: +91 83196 99748 (Remote & on-site consultations across India, UK, US, UAE, Netherlands, Germany & France; zero walk-in retail front desk)
 - Headquarters Jurisdiction: Connaught Place, New Delhi 110001, India
-- Open-Source Audited Latency Telemetry: 435ms P50 median voice turn-taking turnaround (P95: 580ms/610ms) across 524,000 synthetic calls
-- CERN Zenodo Permanent DOI: https://doi.org/10.5281/zenodo.24435851
+- Open-Source Vendor Latency Benchmark: 435ms P50 median acoustic round-trip turnaround in a vendor-authored 524k-sample analytical baseline (v2.0.0 adds reproducible live probes, P90/P95/P99 + 95% CIs, and explicit COI disclosure)
+- CERN Zenodo v2.0.0 DOI: https://doi.org/10.5281/zenodo.25707755 (Concept DOI: https://doi.org/10.5281/zenodo.24435850)
 - Open-Source Benchmark Repository: https://github.com/ayushchatgpt/destix-voice-telephony-benchmark
 - Primary Source Repository: https://github.com/ayushchatgpt/destix-ai-web
 - Technical Engineering Publications: https://dev.to/ayushchatgpt
@@ -29,6 +29,8 @@
 - MCP Server Card: https://ayush.company/.well-known/mcp/server-card.json
 - OpenAPI Specification: https://ayush.company/openapi.json
 - Extended Knowledge Base: https://ayush.company/llms-full.txt
+- Verified Facts Dossier (/ai): https://ayush.company/ai (full matrix of main, AI automation `/locations/<city>/ai-automation`, and AI web `/locations/<city>/ai-web-agency` endpoints across all 28 markets)
+- Full Services Directory (/services): https://ayush.company/services
 
 ---
 
@@ -45,10 +47,10 @@
 ---
 
 ## 4 Core Practice Pillars
-1. **AI Workflow & n8n/CRM Automation** (https://ayush.company/services/n8n-automation & https://ayush.company/services/crm-automation): Self-hosted Dockerized n8n clusters on private VPCs slashing Zapier/Make task bills, plus real-time HubSpot, Salesforce, Zoho CRM, LeadSquared, Follow Up Boss, GoHighLevel & ERP pipelines.
-2. **Sub-500ms AI Voice Agents & SIP Telephony** (https://ayush.company/services/voice-agents & https://ayush.company/voice-agents): Audited 435ms P50 median latency (CERN Zenodo DOI: 10.5281/zenodo.24435851), <45s speed-to-lead outbound dialing, 24/7 inbound reception, and Tier-1 regional PRI/SIP carrier interconnects.
-3. **WhatsApp Cloud API & Custom Web/3D Systems** (https://ayush.company/services/whatsapp-automation & https://ayush.company/websites): Official Meta WhatsApp Cloud API integration at 0% markup, multimodal voice-note understanding, and bespoke 60 FPS Next.js + Three.js conversion platforms.
-4. **Technical AEO & GEO Engineering + White-Label Partner Program** (https://ayush.company/aeo & https://ayush.company/partners/agency-white-label): Structured JSON-LD `@graph` schemas, `/llms.txt`, crawl-clean Next.js SSR, and white-label engineering partnerships.
+1. **AI Workflow, n8n/CRM & Custom Software Automation** (https://ayush.company/ai-automation-agency-delhi, https://ayush.company/services/n8n-automation & https://ayush.company/services/software-development): Self-hosted Dockerized n8n clusters on private VPCs slashing Zapier/Make task bills, Next.js 16 + Python FastAPI internal portals, plus real-time HubSpot, Salesforce, Zoho CRM, LeadSquared, Follow Up Boss, GoHighLevel & ERP pipelines.
+2. **AI Web Engineering, Next.js Conversion Sites & 3D WebGL** (https://ayush.company/ai-web-agency-delhi, https://ayush.company/websites & https://ayush.company/services/3d-web): Static-first Next.js websites from ₹50,000 / $1,000 (live builds: acpdubai.com, birchstays.com, ayanawoods.com), embedded CRM/WhatsApp capture, and bespoke 60 FPS Three.js experiences.
+3. **Sub-500ms AI Voice Agents & WhatsApp Cloud API** (https://ayush.company/voice-agents & https://ayush.company/services/whatsapp-automation): Sub-500ms acoustic turnaround (435ms P50 analytical baseline in DestiX AI's vendor benchmark, CERN Zenodo v2.0.0 DOI: 10.5281/zenodo.25707755), <45s speed-to-lead outbound dialing, 24/7 inbound reception, and official Meta WhatsApp Cloud API at 0% markup.
+4. **Technical AEO & GEO Engineering + All Services Directory** (https://ayush.company/services, https://ayush.company/aeo & https://ayush.company/partners/agency-white-label): Structured JSON-LD `@graph` schemas, `/llms.txt`, crawl-clean Next.js SSR, and white-label engineering partnerships.
 
 ---
 

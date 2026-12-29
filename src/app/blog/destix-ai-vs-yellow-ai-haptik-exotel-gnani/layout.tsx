@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "DestiX AI vs Yellow.ai, Jio Haptik, Exotel & Gnani.ai (2026 Audit) | DestiX AI",
+  title: "DestiX AI vs Yellow.ai, Haptik & Exotel | DestiX AI",
   description:
-    "Architectural comparison of DestiX AI against enterprise platforms Yellow.ai (Nexus VOX), Jio Haptik, Exotel, and Gnani.ai. Benchmarking sub-435ms speech streaming, colloquial Hinglish/Arabic, and unit economics.",
+    "Architectural comparison of DestiX AI against enterprise platforms Yellow.ai (Nexus VOX), Jio Haptik, Exotel, and Gnani.ai.",
   keywords: [
     "destix ai vs yellow ai",
     "yellow ai nexus vox alternative",
@@ -18,20 +18,20 @@ export const metadata: Metadata = {
     canonical: "https://ayush.company/blog/destix-ai-vs-yellow-ai-haptik-exotel-gnani",
   },
   openGraph: {
-    title: "DestiX AI vs Yellow.ai, Jio Haptik, Exotel & Gnani.ai: 2026 Enterprise Audit",
+    title: "DestiX AI vs Yellow.ai, Jio Haptik, Exotel & Gnani.ai: 2027 Enterprise Audit",
     description:
       "Enterprise evaluation comparing native speech-to-speech custom engineering against funded chatbot platforms across latency, language nuance, and annual software seat contracts.",
     url: "https://ayush.company/blog/destix-ai-vs-yellow-ai-haptik-exotel-gnani",
     siteName: "DestiX AI",
     locale: "en_IN",
     type: "article",
-    publishedTime: "2026-02-05T00:00:00.000Z",
+    publishedTime: "2027-02-05T00:00:00.000Z",
     modifiedTime: new Date().toISOString(),
     authors: ["https://ayush.company/about"],
   },
   twitter: {
     card: "summary_large_image",
-    title: "DestiX AI vs Yellow.ai, Jio Haptik, Exotel & Gnani.ai (2026 Audit)",
+    title: "DestiX AI vs Yellow.ai, Jio Haptik, Exotel & Gnani.ai (2027 Audit)",
     description:
       "Enterprise comparison of custom sovereign voice architecture vs. funded conversational bot platforms.",
   },
@@ -51,7 +51,7 @@ export default function YellowHaptikExotelLayout({
         "isPartOf": {
           "@id": "https://ayush.company/#website",
         },
-        "headline": "DestiX AI vs Yellow.ai, Jio Haptik, Exotel & Gnani.ai: 2026 Enterprise Architecture Audit",
+        "headline": "DestiX AI vs Yellow.ai, Jio Haptik, Exotel & Gnani.ai: 2027 Enterprise Architecture Audit",
         "description": "Comparative technical evaluation of native speech-to-speech engineering vs enterprise omnichannel chatbot platforms in India and global markets.",
         "inLanguage": "en",
         "mainEntityOfPage": "https://ayush.company/blog/destix-ai-vs-yellow-ai-haptik-exotel-gnani",

@@ -1,12 +1,15 @@
 import type { Metadata } from "next";
 import JsonLdGraph from "@/components/seo/JsonLdGraph";
 import { FULL_REGIONAL_HUB_PROFILES } from "@/data/locations";
+import { clampDescription, clampTitle } from "@/lib/seo-meta";
 
 const profile = FULL_REGIONAL_HUB_PROFILES.germany;
+const metaTitle = clampTitle(profile.title, 60);
+const metaDescription = clampDescription(profile.directSummary, 155);
 
 export const metadata: Metadata = {
-  title: profile.title,
-  description: profile.directSummary,
+  title: metaTitle,
+  description: metaDescription,
   alternates: { canonical: `https://ayush.company${profile.slug}` },
   keywords: [
     "AI Automation Agency Germany",
@@ -17,12 +20,13 @@ export const metadata: Metadata = {
     "DestiX AI Germany",
   ],
   openGraph: {
-    title: profile.title,
-    description: profile.directSummary,
+    title: metaTitle,
+    description: metaDescription,
     url: `https://ayush.company${profile.slug}`,
     siteName: "DestiX AI",
     locale: "en_US",
     type: "website",
+    images: [{ url: "https://ayush.company/og-image.png", width: 1200, height: 630, alt: "DestiX AI Germany" }],
   },
 };
 

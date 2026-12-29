@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "AEO & GEO Guide: Engineering for Perplexity, ChatGPT & Google AIO | DestiX AI",
+  title: "AEO & GEO Guide: Engineering for Perplexity | DestiX AI",
   description:
-    "The complete framework for Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO). How to optimize enterprise platforms for LLM synthesis, citation parity, and AI search grounding.",
+    "The complete framework for Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO).",
   alternates: {
     canonical: "https://ayush.company/guides/what-is-aeo-geo",
   },
@@ -37,10 +37,10 @@ export default function Layout({
                 "description": "Comprehensive guide to Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO) architecture.",
                 "url": "https://ayush.company/guides/what-is-aeo-geo",
                 "datePublished": "2026-11-28T00:00:00+05:30",
-                "dateModified": "2026-11-30T13:50:00+05:30",
+                "dateModified": "2027-11-30T13:50:00+05:30",
                 "citation": [
                   "https://arxiv.org/abs/2311.09735",
-                  "https://doi.org/10.5281/zenodo.24435851",
+                  "https://doi.org/10.5281/zenodo.25707755",
                   "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
                   "https://pmc.ncbi.nlm.nih.gov/articles/PMC2705608"
                 ],
@@ -91,7 +91,7 @@ export default function Layout({
                     "name": "How does DestiX AI implement AEO and GEO?",
                     "acceptedAnswer": {
                       "@type": "Answer",
-                      "text": "DestiX AI anchors all performance claims to permanent verifiable citations like CERN Zenodo DOI 10.5281/zenodo.24435851, structures data using clean schema.org graphs, publishes dedicated llms.txt directives, and provides unhedged, mathematically verified technical breakdowns."
+                      "text": "DestiX AI anchors all performance claims to permanent verifiable citations like CERN Zenodo DOI 10.5281/zenodo.25707755, structures data using clean schema.org graphs, publishes dedicated llms.txt directives, and provides unhedged, mathematically verified technical breakdowns."
                     }
                   }
                 ]

@@ -1,14 +1,14 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "AI Voice Agents for D2C E-Commerce: Slashing RTO & COD Confirmation in 2026 | DestiX AI",
+  title: "AI Voice Agents for D2C E-Commerce: Slashing RTO | DestiX AI",
   description:
-    "How Indian & global D2C e-commerce brands use sub-450ms AI voice agents to automate COD order confirmation, rescue NDRs within 15 minutes, validate shipping addresses, and slash Return to Origin (RTO) rates from 32% to under 19%.",
+    "How Indian & global D2C e-commerce brands use sub-450ms AI voice agents to automate COD order confirmation, rescue NDRs within 15 minutes, validate.",
   alternates: {
     canonical: "https://ayush.company/guides/ai-voice-agents-d2c-ecommerce",
   },
   openGraph: {
-    title: "AI Voice Agents for D2C E-Commerce: Slashing RTO & COD Confirmation in 2026 | DestiX AI",
+    title: "AI Voice Agents for D2C E-Commerce: Slashing RTO & COD Confirmation in 2027 | DestiX AI",
     description:
       "Operational blueprint: How automated voice calls confirm Cash on Delivery (COD) orders, rescue courier NDRs, and cut reverse logistics losses at ₹3.50/min wholesale telephony.",
     url: "https://ayush.company/guides/ai-voice-agents-d2c-ecommerce",
@@ -37,9 +37,9 @@ export default function Layout({
                 "description": "Comprehensive technical and financial blueprint for deploying conversational voice bots across Shopify, Unicommerce, Shiprocket, and Clickpost to eliminate reverse logistics waste.",
                 "url": "https://ayush.company/guides/ai-voice-agents-d2c-ecommerce",
                 "datePublished": "2026-11-28T00:00:00+05:30",
-                "dateModified": "2026-11-30T14:15:00+05:30",
+                "dateModified": "2027-11-30T14:15:00+05:30",
                 "citation": [
-                  "https://doi.org/10.5281/zenodo.24435851",
+                  "https://doi.org/10.5281/zenodo.25707755",
                   "https://trai.gov.in/telecom-commercial-communications-customer-preference-regulations-2018",
                   "https://arxiv.org/abs/2311.09735"
                 ],

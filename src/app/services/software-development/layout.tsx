@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Custom AI Software Development & Full-Stack Systems | DestiX AI",
+  title: "Custom AI Software Development & Full-Stack | DestiX AI",
   description:
-    "Full-stack custom AI application development. Next.js 16, Python FastAPI, streaming WebSockets, LLM vector search (pgvector/Pinecone), and private containerized cloud deployments. Engineered by Ayush Meena.",
+    "Full-stack custom AI application development. Next.js 16, Python FastAPI, streaming WebSockets, LLM vector search (pgvector/Pinecone), and private.",
   keywords: [
     "ai software development agency",
     "custom ai application development",

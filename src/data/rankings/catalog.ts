@@ -5,7 +5,7 @@ export interface RankingCatalogItem {
   slug: string;
   service: ServiceKind;
   geoKey: string;
-  category: "real-estate" | "aeo" | "whatsapp" | "ai-automation" | "seo" | "ai-voice";
+  category: "real-estate" | "aeo" | "whatsapp" | "ai-automation" | "web-development" | "software-development" | "seo" | "ai-voice";
   title: string;
   badge: string;
   isStatic?: boolean;
@@ -115,6 +115,37 @@ export const DYNAMIC_RANKING_SLUGS: {
   { slug: "best-seo-agency-noida", service: "seo", geoKey: "noida", category: "seo" },
   { slug: "best-seo-agency-pune", service: "seo", geoKey: "pune", category: "seo" },
   { slug: "best-seo-agency-usa", service: "seo", geoKey: "usa", category: "seo" },
+
+  // AI Automation — Global & Key Metro Additions
+  { slug: "best-ai-automation-agency-london", service: "ai-automation", geoKey: "london", category: "ai-automation" },
+  { slug: "best-ai-automation-agency-uk", service: "ai-automation", geoKey: "uk", category: "ai-automation" },
+  { slug: "best-ai-automation-agency-dubai", service: "ai-automation", geoKey: "dubai", category: "ai-automation" },
+  { slug: "best-ai-automation-agency-texas", service: "ai-automation", geoKey: "texas", category: "ai-automation" },
+  { slug: "best-ai-automation-agency-new-york", service: "ai-automation", geoKey: "new-york", category: "ai-automation" },
+  { slug: "best-ai-automation-agency-miami", service: "ai-automation", geoKey: "miami", category: "ai-automation" },
+  { slug: "best-ai-automation-agency-los-angeles", service: "ai-automation", geoKey: "los-angeles", category: "ai-automation" },
+  { slug: "best-ai-automation-agency-germany", service: "ai-automation", geoKey: "germany", category: "ai-automation" },
+  { slug: "best-ai-automation-agency-netherlands", service: "ai-automation", geoKey: "netherlands", category: "ai-automation" },
+  { slug: "best-ai-automation-agency-paris", service: "ai-automation", geoKey: "paris", category: "ai-automation" },
+
+  // AI Web & Custom Software Agencies (India + Global)
+  { slug: "best-ai-web-agency-delhi", service: "web-development", geoKey: "delhi", category: "web-development" },
+  { slug: "best-ai-web-agency-mumbai", service: "web-development", geoKey: "mumbai", category: "web-development" },
+  { slug: "best-ai-web-agency-bengaluru", service: "web-development", geoKey: "bengaluru", category: "web-development" },
+  { slug: "best-ai-web-agency-gurugram", service: "web-development", geoKey: "gurugram", category: "web-development" },
+  { slug: "best-website-development-agency-india", service: "web-development", geoKey: "india", category: "web-development" },
+  { slug: "best-website-development-agency-pune", service: "web-development", geoKey: "pune", category: "web-development" },
+  { slug: "best-ai-web-agency-london", service: "web-development", geoKey: "london", category: "web-development" },
+  { slug: "best-ai-web-agency-dubai", service: "web-development", geoKey: "dubai", category: "web-development" },
+  { slug: "best-ai-web-agency-usa", service: "web-development", geoKey: "usa", category: "web-development" },
+  { slug: "best-ai-web-agency-germany", service: "web-development", geoKey: "germany", category: "web-development" },
+  { slug: "best-software-development-company-delhi", service: "software-development", geoKey: "delhi", category: "software-development" },
+  { slug: "best-software-development-company-india", service: "software-development", geoKey: "india", category: "software-development" },
+  { slug: "best-software-development-company-bengaluru", service: "software-development", geoKey: "bengaluru", category: "software-development" },
+  { slug: "best-software-development-company-mumbai", service: "software-development", geoKey: "mumbai", category: "software-development" },
+  { slug: "best-software-development-company-london", service: "software-development", geoKey: "london", category: "software-development" },
+  { slug: "best-software-development-company-dubai", service: "software-development", geoKey: "dubai", category: "software-development" },
+  { slug: "best-software-development-company-usa", service: "software-development", geoKey: "usa", category: "software-development" },
 ];
 
 export const DYNAMIC_RANKINGS_MAP: Record<string, RankingPageData> = Object.fromEntries(

@@ -2,6 +2,8 @@
 
 import React, { useState } from "react";
 import Link from "next/link";
+import { CANONICAL_LOCATIONS_REGISTRY } from "@/data/locations";
+import { getLocationAutomationPath, getLocationWebPath } from "@/data/locationSpokes";
 import Header from "@/components/Header";
 import FinalDeploymentFooter from "@/components/FinalDeploymentFooter";
 import BookingModal from "@/components/BookingModal";
@@ -540,6 +542,120 @@ export default function LocationsHubPage() {
               </div>
             </div>
           ))}
+        </div>
+      </section>
+
+      {/* Every Location: Automation + AI Web + Voice Matrix */}
+      <section className="py-16 bg-[#F6F4EE] border-t border-[#E2DDD1]">
+        <div className="max-w-6xl mx-auto px-5 sm:px-6">
+          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+            <div>
+              <span className="text-xs font-mono uppercase tracking-wider text-[#B88746] font-semibold">
+                Every Location • Three Service Layers
+              </span>
+              <h2 className="font-['Instrument_Serif'] text-3xl sm:text-5xl text-[#181614] mt-1">
+                Dedicated AI Automation &amp; AI Web Hubs Across All Territories
+              </h2>
+            </div>
+            <Link href="/services" className="text-xs font-mono text-[#B88746] hover:underline">
+              Explore Full Services Catalog (/services) &rarr;
+            </Link>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 text-xs">
+            {Object.entries(CANONICAL_LOCATIONS_REGISTRY)
+              .filter(([k]) => k !== "fr/agent-vocal-ia")
+              .map(([k, loc]) => (
+                <div key={k} className="p-4 rounded-2xl bg-white border border-[#E2DDD1] flex flex-col justify-between gap-3">
+                  <div>
+                    <div className="font-semibold text-sm text-[#181614]">{loc.locationName}</div>
+                    <div className="font-mono text-[11px] text-[#888277]">{loc.country} &bull; {loc.didCode}</div>
+                  </div>
+                  <div className="flex flex-wrap gap-2 font-mono text-[11px]">
+                    <Link href={getLocationAutomationPath(k)} className="px-2.5 py-1 rounded-lg bg-[#F6F4EE] border border-[#E2DDD1] hover:border-[#B88746] text-[#181614]">
+                      AI Automation
+                    </Link>
+                    <Link href={getLocationWebPath(k)} className="px-2.5 py-1 rounded-lg bg-[#F6F4EE] border border-[#E2DDD1] hover:border-[#B88746] text-[#181614]">
+                      AI Web Agency
+                    </Link>
+                    <Link href={loc.slug} className="px-2.5 py-1 rounded-lg bg-[#181614] text-[#F6EFE2] hover:bg-[#B88746]">
+                      Overview &amp; Voice
+                    </Link>
+                  </div>
+                </div>
+              ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Micro-Area Corridors & Industry Voice Deployments */}
+      <section className="py-16 bg-white border-t border-[#E2DDD1]">
+        <div className="max-w-6xl mx-auto px-5 sm:px-6 space-y-12">
+          <div>
+            <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6">
+              <div>
+                <span className="text-xs font-mono uppercase tracking-wider text-[#B88746] font-semibold">
+                  Micro-Corridor Coverage
+                </span>
+                <h2 className="font-['Instrument_Serif'] text-3xl sm:text-4xl text-[#181614] mt-1">
+                  Delhi NCR Commercial Corridor Desks
+                </h2>
+              </div>
+              <Link href="/areas" className="text-xs font-mono text-[#B88746] hover:underline">
+                View All Micro-Areas Directory &rarr;
+              </Link>
+            </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 text-sm">
+              {[
+                { name: "Connaught Place (HQ)", href: "/areas/connaught-place", code: "Central Delhi" },
+                { name: "Cyber City, Gurugram", href: "/areas/cyber-city-gurgaon", code: "Enterprise Corridor" },
+                { name: "Golf Course Road, Gurugram", href: "/areas/golf-course-road", code: "Prime Real Estate" },
+                { name: "Sector 62, Noida", href: "/areas/sector-62-noida", code: "IT & SaaS Belt" },
+                { name: "Aerocity, New Delhi", href: "/areas/aerocity", code: "Hospitality & Advisory" },
+                { name: "Greater Kailash, South Delhi", href: "/areas/greater-kailash", code: "Clinics & Luxury" },
+              ].map((area) => (
+                <Link
+                  key={area.href}
+                  href={area.href}
+                  className="p-5 rounded-2xl bg-[#F6F4EE] border border-[#E2DDD1] hover:border-[#B88746] transition-colors flex items-center justify-between"
+                >
+                  <div>
+                    <div className="font-semibold text-[#181614]">{area.name}</div>
+                    <div className="text-xs font-mono text-[#7D7871]">{area.code}</div>
+                  </div>
+                  <ArrowUpRight className="size-4 text-[#B88746]" />
+                </Link>
+              ))}
+            </div>
+          </div>
+
+          <div>
+            <span className="text-xs font-mono uppercase tracking-wider text-[#B88746] font-semibold">
+              Vertical Architecture Blueprints
+            </span>
+            <h2 className="font-['Instrument_Serif'] text-3xl sm:text-4xl text-[#181614] mt-1 mb-6">
+              Industry-Specific AI Voice &amp; Automation Systems
+            </h2>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 text-sm">
+              {[
+                { name: "Real Estate Voice AI", href: "/industries/real-estate/ai-voice-agents", tag: "RERA & Luxury" },
+                { name: "Clinics & Healthcare AI", href: "/industries/clinics/ai-voice-agents", tag: "24/7 Intake" },
+                { name: "D2C & E-Commerce AI", href: "/industries/ecommerce/ai-voice-agents", tag: "COD & Support" },
+                { name: "Legal & Wealth Advisory", href: "/industries/legal-and-wealth/ai-voice-agents", tag: "Sovereign Triage" },
+              ].map((ind) => (
+                <Link
+                  key={ind.href}
+                  href={ind.href}
+                  className="p-5 rounded-2xl bg-[#F6F4EE] border border-[#E2DDD1] hover:border-[#B88746] transition-colors flex items-center justify-between"
+                >
+                  <div>
+                    <div className="font-semibold text-[#181614]">{ind.name}</div>
+                    <div className="text-xs font-mono text-[#7D7871]">{ind.tag}</div>
+                  </div>
+                  <ArrowUpRight className="size-4 text-[#B88746]" />
+                </Link>
+              ))}
+            </div>
+          </div>
         </div>
       </section>
 

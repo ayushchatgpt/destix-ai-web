@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Agency White-Label AI Voice Partner Program | DestiX AI",
   description:
-    "Resell enterprise AI voice agents and 3D websites under your agency's brand. DestiX AI engineers and manages the telephony infrastructure while you retain 100% of the client relationship and 25-35% monthly margins.",
+    "Resell enterprise AI voice agents and 3D websites under your agency's brand. DestiX AI engineers and manages the telephony infrastructure while you retain.",
   keywords: [
     "white label AI voice agents",
     "agency white label AI",

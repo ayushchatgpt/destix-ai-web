@@ -68,9 +68,10 @@ export function HowWeBuild() {
               <Image
                 src="/images/vintage-telephone.jpg"
                 alt="DestiX AI precision voice and enterprise automation craftsmanship"
-                fill
+                width={960}
+                height={640}
                 sizes="(max-width: 1024px) 100vw, 480px"
-                className="object-cover"
+                className="w-full h-full object-cover"
               />
             </div>
           </div>

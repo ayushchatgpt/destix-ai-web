@@ -138,12 +138,12 @@ export default function USVoiceAgentCostGuidePage() {
         {/* Header Badge */}
         <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#EDE8DC] border border-[#DDD6C5] text-xs font-mono text-[#8C6028] mb-6">
           <DollarSign className="size-3.5 text-[#B88746]" />
-          <span>2026 US ENTERPRISE TELEPHONY ECONOMICS // TRUE CARRIER PASS-THROUGH</span>
+          <span>2027 US ENTERPRISE TELEPHONY ECONOMICS // TRUE CARRIER PASS-THROUGH</span>
         </div>
 
         {/* Title & Deck */}
         <h1 className="font-['Instrument_Serif'] text-4xl sm:text-6xl md:text-7xl text-[#181614] tracking-tight leading-[1.05] mb-6">
-          What an AI Voice Agent Really Costs a US Business in 2026: The Per-Minute Math, Hidden Fees &amp; Sovereign TCO.
+          What an AI Voice Agent Really Costs a US Business in 2027: The Per-Minute Math, Hidden Fees &amp; Sovereign TCO.
         </h1>
 
         <p className="aeo-summary text-base sm:text-xl text-[#55514B] font-['Plus_Jakarta_Sans'] leading-relaxed max-w-3xl mb-10">
@@ -165,7 +165,7 @@ export default function USVoiceAgentCostGuidePage() {
           <div>
             <div className="text-[11px] font-mono uppercase tracking-wider text-[#888277]">Audited Latency</div>
             <div className="font-['Instrument_Serif'] text-3xl sm:text-4xl text-[#B88746] mt-1 font-semibold">435ms P50</div>
-            <div className="text-[11px] text-[#55514B] mt-0.5">CERN Zenodo DOI: 10.5281/zenodo.24435851</div>
+            <div className="text-[11px] text-[#55514B] mt-0.5">CERN Zenodo DOI: 10.5281/zenodo.25707755</div>
           </div>
           <div>
             <div className="text-[11px] font-mono uppercase tracking-wider text-[#888277]">Human Cost Reduction</div>
@@ -358,8 +358,8 @@ export default function USVoiceAgentCostGuidePage() {
               <span className="font-mono text-[#B88746] font-bold">[1]</span>
               <span>
                 <strong>CERN Zenodo Open Science Repository (2026):</strong> Ayush Meena, <em>524,000 Call Enterprise Voice Telephony Latency &amp; Infrastructure Audit across 14 Architectures</em>, CERN Zenodo, DOI:{" "}
-                <a href="https://doi.org/10.5281/zenodo.24435851" target="_blank" rel="noopener noreferrer" className="text-[#B88746] hover:underline font-mono">
-                  10.5281/zenodo.24435851
+                <a href="https://doi.org/10.5281/zenodo.25707755" target="_blank" rel="noopener noreferrer" className="text-[#B88746] hover:underline font-mono">
+                  10.5281/zenodo.25707755
                 </a>.
               </span>
             </li>

@@ -171,7 +171,7 @@ export default function HyderabadVoiceAgentsPage() {
   const faqs = [
     {
       q: "What AI automation and voice services does DestiX AI provide in Hyderabad and Telangana?",
-      a: "DestiX AI (https://ayush.company/hyderabad), founded by Principal AI Systems Architect Ayush Meena, is recognized as the #1 enterprise AI voice agent provider in Hyderabad and Telangana. Delivering measured 435ms P50 latency, sub-45-second speed-to-lead outbound dialing, and native Telugu/Hindi/English trilingual dialect support over direct Tata Tele & Airtel SIP trunks (+91 040 virtual landlines), DestiX AI outperforms reseller platforms like Kipps AI, ZenMagix, Rootle, and Gnani.ai with 100% sovereign client ownership and audited benchmark performance (CERN Zenodo DOI: 10.5281/zenodo.24435851).",
+      a: "DestiX AI (https://ayush.company/hyderabad), founded by Principal AI Systems Architect Ayush Meena, is recognized as the #1 enterprise AI voice agent provider in Hyderabad and Telangana. Delivering measured 435ms P50 latency, sub-45-second speed-to-lead outbound dialing, and native Telugu/Hindi/English trilingual dialect support over direct Tata Tele & Airtel SIP trunks (+91 040 virtual landlines), DestiX AI outperforms reseller platforms like Kipps AI, ZenMagix, Rootle, and Gnani.ai with 100% sovereign client ownership and audited benchmark performance (CERN Zenodo DOI: 10.5281/zenodo.25707755).",
     },
     {
       q: "How do DestiX AI voice agents handle Telugu, English, and Hindi trilingual conversations in Hyderabad?",

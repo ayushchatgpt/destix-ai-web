@@ -1,14 +1,14 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "AI Voice Agents for Real Estate Developers in India: The Complete 2026 Guide | DestiX AI",
+  title: "AI Voice Agents for Real Estate Developers in | DestiX AI",
   description:
-    "Comprehensive engineering blueprint for Indian property builders, IPCs, and developers: How sub-450ms AI voice agents qualify 99acres and Magicbricks leads in under 45 seconds, book weekend site visits, ensure strict RERA compliance, and sync with LeadSquared and Sell.Do.",
+    "Comprehensive engineering blueprint for Indian property builders, IPCs, and developers: How sub-450ms AI voice agents qualify 99acres and Magicbricks.",
   alternates: {
     canonical: "https://ayush.company/guides/ai-voice-agent-for-real-estate-developers-india",
   },
   openGraph: {
-    title: "AI Voice Agents for Real Estate Developers in India: The Complete 2026 Guide | DestiX AI",
+    title: "AI Voice Agents for Real Estate Developers in India: The Complete 2027 Guide | DestiX AI",
     description:
       "Technical implementation blueprint: Deploying sub-45-second speed-to-lead voice automation, RERA disclaimer state machines, and WhatsApp brochure drops for Indian property developers.",
     url: "https://ayush.company/guides/ai-voice-agent-for-real-estate-developers-india",
@@ -37,9 +37,9 @@ export default function Layout({
                 "description": "Exhaustive technical and operational guide on deploying automated conversational voice callers for property developers, IPCs, and master channel partners across India.",
                 "url": "https://ayush.company/guides/ai-voice-agent-for-real-estate-developers-india",
                 "datePublished": "2026-11-28T00:00:00+05:30",
-                "dateModified": "2026-11-30T14:28:00+05:30",
+                "dateModified": "2027-11-30T14:28:00+05:30",
                 "citation": [
-                  "https://doi.org/10.5281/zenodo.24435851",
+                  "https://doi.org/10.5281/zenodo.25707755",
                   "https://rera.nic.in/",
                   "https://trai.gov.in/telecom-commercial-communications-customer-preference-regulations-2018",
                   "https://arxiv.org/abs/2311.09735"

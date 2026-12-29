@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "AI Lead Qualification & Sub-45s Speed-to-Lead Telephony | DestiX AI",
+  title: "AI Lead Qualification & Sub-45s Speed-to-Lead | DestiX AI",
   description:
-    "Autonomous AI inbound lead qualification agents. Trigger sub-45-second phone callbacks upon Meta/Google ad form submission. BANT qualification, CRM scoring, and live call transfers to sales reps.",
+    "Autonomous AI inbound lead qualification agents. Trigger sub-45-second phone callbacks upon Meta/Google ad form submission.",
   keywords: [
     "ai lead qualification",
     "speed to lead automation",

@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "AI Voice Agents in India: Enterprise Deployment Guide (2026) | DestiX AI",
+  title: "AI Voice Agents in India: Enterprise Deployment | DestiX AI",
   description:
-    "The complete 2026 enterprise deployment guide for AI voice agents in India. Telecom regulations (TRAI/DLT), sub-500ms latency, Indian SIP carrier routing, and bilingual Hinglish code-switching.",
+    "The complete 2027 enterprise deployment guide for AI voice agents in India. Telecom regulations (TRAI/DLT), sub-500ms latency, Indian SIP carrier routing.",
   keywords: [
     "AI voice agents in India",
     "deploy AI voice agent India",
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     canonical: "https://ayush.company/blog/ai-voice-agents-india-deployment-guide",
   },
   openGraph: {
-    title: "AI Voice Agents in India: Enterprise Deployment Guide (2026) | DestiX AI",
+    title: "AI Voice Agents in India: Enterprise Deployment Guide (2027) | DestiX AI",
     description:
       "Architecture, telecom compliance, Indian SIP trunks, and latency optimization for deploying production AI voice agents in India.",
     url: "https://ayush.company/blog/ai-voice-agents-india-deployment-guide",
@@ -50,11 +50,11 @@ export default function VoiceAgentsIndiaGuideLayout({
               {
                 "@type": "Article",
                 "@id": "https://ayush.company/blog/ai-voice-agents-india-deployment-guide/#article",
-                "headline": "AI Voice Agents in India: The Complete 2026 Enterprise Deployment Guide",
+                "headline": "AI Voice Agents in India: The Complete 2027 Enterprise Deployment Guide",
                 "description": "Production architecture, carrier-grade SIP routing, TRAI telecom guidelines, and sub-500ms voice parity for Indian commercial enterprises.",
                 "inLanguage": "en-US",
                 "datePublished": "2026-10-25T10:00:00+05:30",
-                "dateModified": "2026-10-25T18:30:00+05:30",
+                "dateModified": "2027-10-25T18:30:00+05:30",
                 "author": {
                   "@type": "Person",
                   "name": "Ayush Meena",

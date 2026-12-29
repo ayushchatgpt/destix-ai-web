@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Client Builds & Verified Systems Proof | DestiX AI",
   description:
-    "Inspect live production websites built by DestiX AI — ACP Dubai (acpdubai.com), Birch Stays (birchstays.com), and Ayana Woods (ayanawoods.com) — alongside NDA voice AI & CERN Zenodo (435ms P50) benchmarks.",
+    "Inspect live production websites built by DestiX AI — ACP Dubai (acpdubai.com), Birch Stays (birchstays.com), and Ayana Woods (ayanawoods.com) — alongside.",
   keywords: [
     "destix ai case studies",
     "acpdubai.com build",

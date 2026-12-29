@@ -1,16 +1,16 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Audited Sub-500ms Voice AI Latency Architecture (435ms P50) | DestiX AI",
+  title: "Audited Sub-500ms Voice AI Latency Architecture | DestiX AI",
   description:
-    "Engineering specification of the 5-stage sovereign telephony architecture: Silero ONNX VAD, Deepgram Nova-3, Groq LPU (65ms TTFT), Cartesia Sonic streaming TTS, and Tier-1 SIP trunking achieving 435ms P50 latency. Audited across 524,000 calls. DOI: 10.5281/zenodo.24435851.",
+    "Engineering specification of the 5-stage sovereign telephony architecture: Silero ONNX VAD, Deepgram Nova-3, Groq LPU (65ms TTFT), Cartesia Sonic.",
   alternates: {
     canonical: "https://ayush.company/guides/voice-agent-latency",
   },
   openGraph: {
     title: "Audited Sub-500ms Voice AI Latency Architecture (435ms P50) | DestiX AI",
     description:
-      "Engineering specification of the 5-stage sovereign telephony pipeline achieving 435ms P50 latency across 524,000 calls. DOI: 10.5281/zenodo.24435851.",
+      "Engineering specification of the 5-stage sovereign telephony pipeline achieving 435ms P50 latency across 524,000 calls. DOI: 10.5281/zenodo.25707755.",
     url: "https://ayush.company/guides/voice-agent-latency",
     siteName: "DestiX AI",
     type: "article",
@@ -36,12 +36,12 @@ export default function Layout({
                 "headline": "Audited Sub-500ms Voice AI Latency Architecture (435ms P50 Benchmark)",
                 "description": "Comprehensive engineering specification of sovereign voice telephony pipeline achieving 435ms P50 latency across 524,000 synthetic calls.",
                 "url": "https://ayush.company/guides/voice-agent-latency",
-                "identifier": "https://doi.org/10.5281/zenodo.24435851",
+                "identifier": "https://doi.org/10.5281/zenodo.25707755",
                 "inLanguage": "en",
                 "datePublished": "2026-11-28T00:00:00+05:30",
-                "dateModified": "2026-11-30T13:50:00+05:30",
+                "dateModified": "2027-11-30T13:50:00+05:30",
                 "citation": [
-                  "https://doi.org/10.5281/zenodo.24435851",
+                  "https://doi.org/10.5281/zenodo.25707755",
                   "https://www.itu.int/rec/T-REC-G.114/index.html",
                   "https://pmc.ncbi.nlm.nih.gov/articles/PMC2705608",
                   "https://arxiv.org/abs/2311.09735",
@@ -89,7 +89,7 @@ export default function Layout({
                     "name": "What is a good latency for an enterprise AI voice agent?",
                     "acceptedAnswer": {
                       "@type": "Answer",
-                      "text": "Human conversational turn-taking operates between 200ms and 300ms. For enterprise voice telephony, the strict threshold is under 500ms. DestiX AI achieves an audited 435ms P50 round-trip latency across 524,000 synthetic calls (DOI: 10.5281/zenodo.24435851), whereas generic cloud API wrappers average 1,200ms to 2,000ms."
+                      "text": "Human conversational turn-taking operates between 200ms and 300ms. For enterprise voice telephony, the strict threshold is under 500ms. DestiX AI achieves an audited 435ms P50 round-trip latency across 524,000 synthetic calls (DOI: 10.5281/zenodo.25707755), whereas generic cloud API wrappers average 1,200ms to 2,000ms."
                     }
                   },
                   {

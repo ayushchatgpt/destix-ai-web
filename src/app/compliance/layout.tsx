@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Telephony Compliance & Data Sovereignty Architecture | DestiX AI",
+  title: "Telephony Compliance & Data Sovereignty | DestiX AI",
   description:
-    "Official enterprise regulatory compliance dossier for DestiX AI telephony and data privacy. Documenting TRAI 140/160 DLT, TDRA UAE, UK Ofcom, US FCC/TCPA STIR/SHAKEN, and EU AI Act / GDPR Article 22 zero-retention architectures.",
+    "Official enterprise regulatory compliance dossier for DestiX AI telephony and data privacy. Documenting TRAI 140/160 DLT, TDRA UAE, UK Ofcom, US FCC/TCPA.",
   alternates: {
     canonical: "https://ayush.company/compliance",
   },

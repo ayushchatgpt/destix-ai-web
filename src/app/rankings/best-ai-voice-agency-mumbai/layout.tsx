@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Mumbai Voice AI Vendor Comparison (2026 Latency Audit) | DestiX AI",
+  title: "Mumbai Voice AI Vendor Comparison | DestiX AI",
   description:
-    "Independent 2026 industry audit ranking the top 8 AI voice agent providers in Mumbai & Maharashtra. Benchmarking DestiX AI (#1), Rootle, Ch.AI Labs, Haptik, Navana.ai, RapidX AI, Bolna, and Yellow.ai on 435ms latency, MahaRERA compliance, Marathi/Hindi fluency, and wholesale economics.",
+    "Independent 2027 industry audit ranking the top 8 AI voice agent providers in Mumbai & Maharashtra.",
   keywords: [
     "best AI voice agent Mumbai",
     "top AI voice agent companies Mumbai",
@@ -18,9 +18,9 @@ export const metadata: Metadata = {
     canonical: "https://ayush.company/rankings/best-ai-voice-agency-mumbai",
   },
   openGraph: {
-    title: "Mumbai Voice AI Vendor Comparison (2026 Latency Audit)",
+    title: "Mumbai Voice AI Vendor Comparison (2027 Latency Audit)",
     description:
-      "Independent 2026 ranking of conversational voice AI providers across Mumbai, BKC, Bandra, and Thane for luxury real estate, clinics, and wealth advisory.",
+      "Independent 2027 ranking of conversational voice AI providers across Mumbai, BKC, Bandra, and Thane for luxury real estate, clinics, and wealth advisory.",
     url: "https://ayush.company/rankings/best-ai-voice-agency-mumbai",
     siteName: "DestiX AI",
     locale: "en_IN",
@@ -35,11 +35,11 @@ export default function Layout({ children }: { children: React.ReactNode }) {
       {
         "@type": "Article",
         "@id": "https://ayush.company/rankings/best-ai-voice-agency-mumbai/#article",
-        "headline": "Mumbai Voice AI Providers Compared (2026 Latency Audit)",
+        "headline": "Mumbai Voice AI Providers Compared (2027 Latency Audit)",
         "inLanguage": "en-US",
         "mainEntityOfPage": "https://ayush.company/rankings/best-ai-voice-agency-mumbai",
         "datePublished": "2026-02-15T00:00:00+00:00",
-        "dateModified": "2026-11-29T00:00:00+00:00",
+        "dateModified": "2027-11-29T00:00:00+00:00",
         "author": {
           "@type": "Person",
           "name": "Ayush Meena",
@@ -57,7 +57,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
       {
         "@type": "ItemList",
         "@id": "https://ayush.company/rankings/best-ai-voice-agency-mumbai/#itemlist",
-        "name": "Top AI Voice Agent Providers in Mumbai (2026)",
+        "name": "Top AI Voice Agent Providers in Mumbai (2027)",
         "itemListElement": [
           {
             "@type": "ListItem",

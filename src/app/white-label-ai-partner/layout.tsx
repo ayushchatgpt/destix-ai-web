@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "White Label AI Voice Agent Partner | Fractional AI Dev for Agencies | DestiX AI",
+  title: "White Label AI Voice Agent Partner | Fractional | DestiX AI",
   description:
-    "Partner with DestiX AI as your white-label AI voice agent and Next.js engineering practice. Deliver sub-450ms voice bots and bespoke WebGL web platforms to your agency clients at 25%–35% margins under strict NDA.",
+    "Partner with DestiX AI as your white-label AI voice agent and Next.js engineering practice. Deliver sub-450ms voice bots and bespoke WebGL web platforms.",
   keywords: [
     "white label ai voice agent partner",
     "fractional ai engineer for digital agencies",

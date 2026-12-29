@@ -1,14 +1,14 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "What an AI Voice Agent Really Costs a US Business in 2026 (Per Minute & TCO) | DestiX AI",
+  title: "What an AI Voice Agent Really Costs a US | DestiX AI",
   description:
-    "Complete line-by-line financial breakdown of AI voice agent costs for US businesses in 2026: STT, LLM inference, neural TTS, Twilio/Telnyx SIP trunking, FCC STIR/SHAKEN, and true wholesale pricing ($0.065/min) vs Vapi, Retell, and Bland AI platform markups.",
+    "Complete line-by-line financial breakdown of AI voice agent costs for US businesses in 2027: STT, LLM inference, neural TTS, Twilio/Telnyx SIP trunking.",
   alternates: {
     canonical: "https://ayush.company/guides/ai-voice-agent-cost-usa",
   },
   openGraph: {
-    title: "What an AI Voice Agent Really Costs a US Business in 2026 (Per Minute & TCO) | DestiX AI",
+    title: "What an AI Voice Agent Really Costs a US Business in 2027 (Per Minute & TCO) | DestiX AI",
     description:
       "Line-by-line breakdown of AI voice agent costs for US businesses: wholesale carrier pass-through ($0.065/min) vs SaaS markups, worked 5,000-min and 25,000-min monthly budgets.",
     url: "https://ayush.company/guides/ai-voice-agent-cost-usa",
@@ -33,13 +33,13 @@ export default function Layout({
               {
                 "@type": "TechArticle",
                 "@id": "https://ayush.company/guides/ai-voice-agent-cost-usa#article",
-                "headline": "What an AI Voice Agent Really Costs a US Business in 2026 (Per Minute, Per Month & True Wholesale TCO)",
+                "headline": "What an AI Voice Agent Really Costs a US Business in 2027 (Per Minute, Per Month & True Wholesale TCO)",
                 "description": "Exhaustive line-by-line economic specification detailing US telephony carrier rates, token inference billing, and 100% IP ownership vs SaaS vendor lock-in.",
                 "url": "https://ayush.company/guides/ai-voice-agent-cost-usa",
                 "datePublished": "2026-11-28T00:00:00+05:30",
-                "dateModified": "2026-11-30T14:10:00+05:30",
+                "dateModified": "2027-11-30T14:10:00+05:30",
                 "citation": [
-                  "https://doi.org/10.5281/zenodo.24435851",
+                  "https://doi.org/10.5281/zenodo.25707755",
                   "https://www.fcc.gov/call-authentication",
                   "https://arxiv.org/abs/2311.09735"
                 ],

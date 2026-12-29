@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "85 Engineering Guides: Voice AI, WhatsApp API, n8n, SEO & AEO | DestiX AI",
+  title: "85 Engineering Guides: Voice AI, WhatsApp API | DestiX AI",
   description:
-    "85 authoritative technical specifications on sub-500ms voice AI latency, wholesale carrier pricing, TRAI DLT & US TCPA compliance, WhatsApp Cloud API, self-hosted n8n automation, and Princeton/IIT Delhi AEO frameworks.",
+    "85 authoritative technical specifications on sub-500ms voice AI latency, wholesale carrier pricing, TRAI DLT & US TCPA compliance, WhatsApp Cloud API.",
   alternates: {
     canonical: "https://ayush.company/guides",
   },

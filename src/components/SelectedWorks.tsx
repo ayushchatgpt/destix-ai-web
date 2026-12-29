@@ -188,7 +188,7 @@ export function SelectedWorks() {
           </div>
           <div className="lg:col-span-4 flex flex-col gap-2.5">
             <a
-              href="https://doi.org/10.5281/zenodo.24435851"
+              href="https://doi.org/10.5281/zenodo.25707755"
               target="_blank"
               rel="noopener noreferrer"
               className="px-5 py-3 rounded-xl bg-[#1F1C18] hover:bg-[#2C2822] border border-[#3A332E] text-xs font-['JetBrains_Mono'] flex items-center justify-between transition-colors"

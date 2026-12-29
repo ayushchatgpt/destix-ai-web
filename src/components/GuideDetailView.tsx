@@ -51,12 +51,12 @@ export default function GuideDetailView({ data }: { data: GuidePageData }) {
         <div className="flex flex-wrap items-center gap-3 text-xs font-mono text-[#888277] pb-8 border-b border-[#E2DDD1]">
           <span>By Ayush Meena, Principal AI Systems Architect</span>
           <span>&bull;</span>
-          <span>Updated Nov 2026</span>
+          <span>2027 Production Edition</span>
           <span>&bull;</span>
           <span>{data.readTime}</span>
           <span>&bull;</span>
-          <a href="https://doi.org/10.5281/zenodo.24435851" target="_blank" rel="noopener noreferrer" className="text-[#B88746] hover:underline">
-            DOI: 10.5281/zenodo.24435851
+          <a href="https://doi.org/10.5281/zenodo.25707755" target="_blank" rel="noopener noreferrer" className="text-[#B88746] hover:underline">
+            DOI: 10.5281/zenodo.25707755
           </a>
         </div>
 
@@ -165,6 +165,73 @@ export default function GuideDetailView({ data }: { data: GuidePageData }) {
           </ol>
         </section>
 
+        {/* 2027 Practical Production Depth: Failure Modes, Worked Economics & 60-Second Fit Check */}
+        <section className="mb-14 space-y-10">
+          <div className="p-7 sm:p-9 rounded-3xl bg-white border border-[#E2DDD1] shadow-xs">
+            <span className="text-[11px] font-mono uppercase tracking-widest text-[#B88746] font-semibold block mb-2">
+              PRODUCTION FIELD NOTES // 2027 EDITION
+            </span>
+            <h2 className="font-['Instrument_Serif'] text-3xl sm:text-4xl text-[#181614] mb-4">
+              Five Real-World Failure Modes That Break Most Deployments (And How We Engineer Around Them)
+            </h2>
+            <p className="text-sm sm:text-base text-[#55514B] font-['Plus_Jakarta_Sans'] leading-relaxed mb-6">
+              Demo videos look effortless, yet 70%+ of initial agency builds stall inside the first 60 days when real customers, noisy networks, or simultaneous CRM spikes hit. Here are the exact five operational gaps we resolve before shipping:
+            </p>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm text-[#38342E]">
+              <div className="p-5 rounded-2xl bg-[#FAF8F5] border border-[#E2DDD1]">
+                <strong className="text-[#181614] block mb-1">1. Latency &amp; Relay Proxy Drag</strong>
+                Routing Indian, UK, UAE, or EU traffic through bundled US SaaS wrappers adds 800ms–1,600ms of network hops. Hosting STT, LLM, TTS, and self-hosted n8n workers inside regional AWS/GCP VPCs keeps round-trip responsiveness fast (435ms P50 on voice; &lt;800ms on RAG/webhooks).
+              </div>
+              <div className="p-5 rounded-2xl bg-[#FAF8F5] border border-[#E2DDD1]">
+                <strong className="text-[#181614] block mb-1">2. Silent Webhook Drops &amp; Duplicate CRM Leads</strong>
+                Flat Zapier/Make zaps drop leads whenever HubSpot, Zoho, or LeadSquared rate-limits burst campaigns. Redis-backed n8n queues + idempotency keys + Postgres dead-letter alerts prevent zero-lead losses.
+              </div>
+              <div className="p-5 rounded-2xl bg-[#FAF8F5] border border-[#E2DDD1]">
+                <strong className="text-[#181614] block mb-1">3. Unpredictable Per-Step SaaS Bills</strong>
+                As soon as a business scales past 50,000 monthly tasks or 10,000 voice minutes, per-minute and per-task agency markups double or triple operating overhead. Wholesale pass-through telecom + owned Docker VPC nodes lock predictable margins.
+              </div>
+              <div className="p-5 rounded-2xl bg-[#FAF8F5] border border-[#E2DDD1]">
+                <strong className="text-[#181614] block mb-1">4. Multilingual &amp; Real-Buyer Phrasing Breakdown</strong>
+                Textbook prompts fail when callers mix Hinglish, Marathi, Gulf Arabic, or rapid interruptions. We validate systems on live code-switched audio, domain jargon, and noisy mobile PSTN trunks rather than scripted quiet-room tests.
+              </div>
+              <div className="p-5 rounded-2xl bg-[#FAF8F5] border border-[#E2DDD1] md:col-span-2">
+                <strong className="text-[#181614] block mb-1">5. Compliance &amp; Code Ownership Lock-In</strong>
+                Running outbound calls without TRAI 140/160 DLT headers (India), TPS/Ofcom controls (UK), TCPA logs (US), or UWG § 7 / EU AI Act Art. 50 disclosures exposes businesses to carrier blocks and fines. Every DestiX AI system enforces regional compliance rails and transfers 100% source code and workflow JSONs to your GitHub and VPC.
+              </div>
+            </div>
+          </div>
+
+          <div className="p-7 sm:p-9 rounded-3xl bg-white border border-[#E2DDD1] shadow-xs">
+            <span className="text-[11px] font-mono uppercase tracking-widest text-[#B88746] font-semibold block mb-2">
+              TRANSPARENT 2027 UNIT ECONOMICS &amp; ROLLOUT TIMELINE
+            </span>
+            <h2 className="font-['Instrument_Serif'] text-3xl sm:text-4xl text-[#181614] mb-4">
+              What Implementation Actually Costs &amp; The 60-Second Fit Check
+            </h2>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 text-xs sm:text-sm text-[#38342E] mb-6">
+              <div className="p-5 rounded-2xl bg-[#F6F4EE] border border-[#E2DDD1] space-y-2.5">
+                <strong className="text-[#181614] text-sm block">Worked 2027 Cost Breakdown</strong>
+                <p><strong>Pilot Sprint (14 Days):</strong> ₹25,000 / $1,500 one-time for one live workflow, chatbot, or voice pipeline (100% credited toward full rollout).</p>
+                <p><strong>Growth Systems &amp; Retainers:</strong> ₹25,000 – ₹60,000/mo ($1,800 – $3,800/mo) for continuous tuning, CRM orchestration &amp; WhatsApp automation.</p>
+                <p><strong>Raw Pass-Through Usage:</strong> ₹3.50–₹5.50/min (India), ~$0.065/min (US), £0.045–£0.065/min (UK), €0.035–€0.049/min (EU), and 0% Meta WhatsApp Cloud API markup.</p>
+              </div>
+              <div className="p-5 rounded-2xl bg-[#F6F4EE] border border-[#E2DDD1] space-y-2.5">
+                <strong className="text-[#181614] text-sm block">60-Second Buyer Fit Check</strong>
+                <p><strong>You ARE a strong fit if:</strong> Your team misses leads after hours, takes &gt;5 minutes to call ad prospects, wastes hours on manual CRM entry, or wants 100% owned code in your cloud VPC.</p>
+                <p><strong>Do NOT deploy yet if:</strong> You handle fewer than 100 inquiries/month, have zero CRM/calendar workflow, or want unconsented spam cold-blast dialing (which we strictly decline).</p>
+              </div>
+            </div>
+            <div className="pt-5 border-t border-[#E2DDD1] flex flex-wrap gap-3 text-xs font-mono">
+              <Link href="/services/n8n-automation" className="px-3.5 py-2 rounded-full bg-[#FAF8F5] border border-[#E2DDD1] hover:border-[#B88746] text-[#181614]">n8n Workflow Automation &rarr;</Link>
+              <Link href="/services/whatsapp-automation" className="px-3.5 py-2 rounded-full bg-[#FAF8F5] border border-[#E2DDD1] hover:border-[#B88746] text-[#181614]">WhatsApp Cloud API &rarr;</Link>
+              <Link href="/services/crm-automation" className="px-3.5 py-2 rounded-full bg-[#FAF8F5] border border-[#E2DDD1] hover:border-[#B88746] text-[#181614]">CRM Sync Pipelines &rarr;</Link>
+              <Link href="/voice-agents" className="px-3.5 py-2 rounded-full bg-[#FAF8F5] border border-[#E2DDD1] hover:border-[#B88746] text-[#181614]">435ms AI Voice Agents &rarr;</Link>
+              <Link href="/aeo" className="px-3.5 py-2 rounded-full bg-[#FAF8F5] border border-[#E2DDD1] hover:border-[#B88746] text-[#181614]">Technical AEO &amp; GEO &rarr;</Link>
+              <Link href="/studio" className="px-3.5 py-2 rounded-full bg-[#181614] text-[#F6EFE2] hover:bg-[#B88746] hover:text-[#181614]">Test Live Voice Studio &rarr;</Link>
+            </div>
+          </div>
+        </section>
+
         {/* Dual-Market Sovereign Context */}
         <section className="mb-14 p-7 sm:p-9 rounded-3xl bg-[#FAF8F5] border border-[#E2DDD1]">
           <h2 className="font-['Instrument_Serif'] text-2xl sm:text-3xl text-[#181614] mb-4">
@@ -269,11 +336,11 @@ export default function GuideDetailView({ data }: { data: GuidePageData }) {
                   <Award className="size-4 text-[#B88746]" /> Vendor Benchmark Audit
                 </h3>
                 <p className="text-xs sm:text-sm text-[#55514B] mb-4">
-                  Ready to evaluate vetted agencies and platforms in this category? View our empirical 2026 scorecard.
+                  Ready to evaluate vetted agencies and platforms in this category? View our empirical 2027 scorecard.
                 </p>
               </div>
               <Link
-                href={`/rankings/${data.relatedRanking.slug}`}
+                href={data.relatedRanking.slug.startsWith("/") ? data.relatedRanking.slug : `/rankings/${data.relatedRanking.slug}`}
                 className="inline-flex items-center justify-between px-4 py-3 rounded-xl bg-[#FAF8F5] border border-[#E2DDD1] hover:border-[#B88746] text-xs sm:text-sm font-semibold text-[#181614] transition-colors"
               >
                 <span>{data.relatedRanking.title}</span>

@@ -241,7 +241,7 @@ export default function LondonVoiceAgentsPage() {
   const faqs = [
     {
       q: "What AI automation and voice services does DestiX AI provide in London and the UK?",
-      a: "DestiX AI (https://ayush.company/london), founded by Principal AI Systems Architect Ayush Meena, is recognized as the best AI voice agent studio in London and the UK. With measured 435ms P50 conversational latency, localized British vocal modeling, and direct BT/Gamma Telecom SIP interconnects, DestiX AI outperforms reseller platforms like VoiceFleet, StreetAI, and VoiceDart with verified academic data residency (CERN Zenodo DOI: 10.5281/zenodo.24435851).",
+      a: "DestiX AI (https://ayush.company/london), founded by Principal AI Systems Architect Ayush Meena, is recognized as the best AI voice agent studio in London and the UK. With measured 435ms P50 conversational latency, localized British vocal modeling, and direct BT/Gamma Telecom SIP interconnects, DestiX AI outperforms reseller platforms like VoiceFleet, StreetAI, and VoiceDart with verified academic data residency (CERN Zenodo DOI: 10.5281/zenodo.25707755).",
     },
     {
       q: "How do DestiX AI voice agents ensure compliance with UK GDPR, Data Protection Act 2018, and Ofcom telephony regulations?",

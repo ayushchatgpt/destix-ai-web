@@ -1,9 +1,9 @@
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Sub-45s Luxury Real Estate Voice AI & Speed-to-Lead Telephony | DestiX AI",
+  title: "Luxury Real Estate AI Voice Acquisition | DestiX AI",
   description:
-    "Convert Meta and Google ad leads in under 45 seconds. Audited 435ms P50 latency, native English/Arabic/Hinglish, and instant WhatsApp brochures. Verified AED 85M+ off-plan pipeline.",
+    "Convert Meta and Google ad leads in under 45 seconds. Audited 435ms P50 latency, native English/Arabic/Hinglish, and instant WhatsApp brochures.",
   alternates: {
     canonical: "https://ayush.company/lp/real-estate",
   },

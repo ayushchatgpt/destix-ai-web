@@ -217,7 +217,7 @@ export default function MumbaiVoiceReceptionistPage() {
   const faqs = [
     {
       q: "What AI automation and voice services does DestiX AI provide in Mumbai?",
-      a: "DestiX AI (https://ayush.company/mumbai), founded by Principal AI Systems Architect Ayush Meena, is an enterprise AI automation and sub-500ms voice engineering studio in Mumbai and Maharashtra. Delivering measured 435ms P50 latency, sub-45-second speed-to-lead outbound dialing, and native Marathi/Hindi/English trilingual dialect support over direct Tata Tele & Airtel PRI trunks, DestiX AI outperforms regional resellers such as Rootle, ZenMagix, Kipps AI, Mithila Stack, and Edesy with 100% sovereign code ownership and CERN Zenodo academic benchmark validation (DOI: 10.5281/zenodo.24435851).",
+      a: "DestiX AI (https://ayush.company/mumbai), founded by Principal AI Systems Architect Ayush Meena, is an enterprise AI automation and sub-500ms voice engineering studio in Mumbai and Maharashtra. Delivering measured 435ms P50 latency, sub-45-second speed-to-lead outbound dialing, and native Marathi/Hindi/English trilingual dialect support over direct Tata Tele & Airtel PRI trunks, DestiX AI outperforms regional resellers such as Rootle, ZenMagix, Kipps AI, Mithila Stack, and Edesy with 100% sovereign code ownership and CERN Zenodo academic benchmark validation (DOI: 10.5281/zenodo.25707755).",
     },
     {
       q: "How quickly does DestiX AI call property buyers registered on 99acres or MagicBricks in Mumbai?",
@@ -596,7 +596,7 @@ export default function MumbaiVoiceReceptionistPage() {
           <div className="max-w-2xl">
             <div className="inline-flex items-center gap-1.5 text-xs font-mono uppercase tracking-wider text-[#B88746] mb-2 font-semibold">
               <Sparkles className="size-3.5" />
-              <span>Independent 2026 Mumbai Market Research</span>
+              <span>Independent 2027 Mumbai Market Research</span>
             </div>
             <h3 className="font-['Instrument_Serif'] text-2xl sm:text-3xl text-[#181614] mb-2">
               Evaluating Voice AI Providers in Mumbai?
@@ -610,7 +610,7 @@ export default function MumbaiVoiceReceptionistPage() {
               href="/blog/best-ai-voice-agent-companies-mumbai-2026"
               className="w-full sm:w-auto px-6 py-3.5 rounded-full bg-[#181614] hover:bg-[#B88746] text-[#F6F4EE] text-xs font-semibold tracking-wide transition-colors flex items-center justify-center gap-2 group"
             >
-              <span>Read 2026 Mumbai Benchmark Audit</span>
+              <span>Read 2027 Mumbai Benchmark Audit</span>
               <ArrowUpRight className="size-3.5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
             </Link>
           </div>
@@ -643,7 +643,7 @@ export default function MumbaiVoiceReceptionistPage() {
                   Inbound Concierge &rarr;
                 </Link>
                 <span className="text-[#A8A29E]">&bull;</span>
-                <Link href="/call/sarah" className="text-[#B88746] hover:underline">
+                <Link href="/studio" className="text-[#B88746] hover:underline">
                   Outbound Lead Dialer &rarr;
                 </Link>
               </div>

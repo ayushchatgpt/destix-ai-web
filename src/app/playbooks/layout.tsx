@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Production Playbooks & Architecture Blueprints | DestiX AI",
   description:
-    "Explore 6 field-tested production blueprints for autonomous AI voice agents: Real Estate HNI Screening, Healthcare Patient Triage, High-Ticket B2B Sales, Luxury Hospitality, Abandoned Cart Recovery, and Agency White-Label.",
+    "Explore 6 field-tested production blueprints for autonomous AI voice agents: Real Estate HNI Screening, Healthcare Patient Triage, High-Ticket B2B Sales.",
   keywords: [
     "ai voice agent playbooks",
     "voice agent prompt scripts",

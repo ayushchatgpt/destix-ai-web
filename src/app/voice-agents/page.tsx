@@ -141,12 +141,12 @@ export default function VoiceAgentsPage() {
             <p className="text-sm sm:text-base text-[#55514B] leading-relaxed">
               Evaluated across 524,000 synthetic calls under CERN Zenodo DOI{" "}
               <a
-                href="https://doi.org/10.5281/zenodo.24435851"
+                href="https://doi.org/10.5281/zenodo.25707755"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="underline text-[#181614] hover:text-[#B88746]"
               >
-                10.5281/zenodo.24435851
+                10.5281/zenodo.25707755
               </a>
               . Every stage streams over low-jitter WebRTC and regional SIP/PRI interconnects.
             </p>

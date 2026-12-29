@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "AI Voice Agents for Law Firms & Wealth Management | DestiX AI",
+  title: "AI Voice Agents for Law Firms & Wealth | DestiX AI",
   description:
-    "Confidential, high-precision AI voice intake agents for elite law firms, private wealth managers, family offices, and financial advisory practices in New York, London, and Dubai.",
+    "Confidential, high-precision AI voice intake agents for elite law firms, private wealth managers, family offices, and financial advisory practices in New.",
   keywords: [
     "ai voice agents for law firms",
     "legal intake ai receptionist",

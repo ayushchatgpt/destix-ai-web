@@ -1,30 +1,28 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "3D WebGL & Next.js Digital Architecture | DestiX AI",
+  title: "AI Website Development & 3D Web Design | DestiX AI",
   description:
-    "Bespoke 60 FPS Next.js websites and Three.js WebGL spatial experiences engineered by Ayush Meena at DestiX AI for high-ticket real estate and B2B.",
+    "Next.js AI website development, 3D WebGL flagships, WhatsApp Cloud API capture & technical AEO. Inspect live client builds from ₹50,000 / $1,000.",
   keywords: [
-    "3D website",
-    "3D websites",
+    "ai web agency",
+    "ai web agency delhi",
+    "website development company india",
+    "nextjs website development",
     "3D website agency",
-    "3D web development",
-    "Three.js agency",
-    "WebGL developer",
+    "Three.js developer",
     "real estate agency website",
-    "luxury real estate web design",
+    "high converting website design",
     "DestiX AI",
     "Ayush Meena",
-    "Ayush",
-    "creative technologist",
   ],
   alternates: {
     canonical: "https://ayush.company/websites",
   },
   openGraph: {
-    title: "3D Websites & WebGL Digital Architecture | DestiX AI — Ayush Meena",
+    title: "AI Website Development, Next.js & 3D Web Architecture | DestiX AI",
     description:
-      "Bespoke 3D spatial web architectures engineered to command high-ticket client authority and eliminate price resistance.",
+      "Fast static-first Next.js conversion websites and Three.js 3D experiences with built-in CRM, WhatsApp Cloud API, and AEO schema.",
     url: "https://ayush.company/websites",
     siteName: "DestiX AI",
       images: [

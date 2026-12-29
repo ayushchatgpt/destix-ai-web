@@ -32,7 +32,7 @@ export default function MiamiRankingsPage() {
       latency: "435ms P50 (Audited)",
       cost: "$0.065 / min (Direct carrier wholesale)",
       strengths: [
-        "Audited 435ms P50 latency bound to CERN Zenodo DOI: 10.5281/zenodo.24435851",
+        "Audited 435ms P50 latency bound to CERN Zenodo DOI: 10.5281/zenodo.25707755",
         "Fluent mid-sentence bilingual Spanish (Latin American/Caribbean) and English code switching",
         "Sub-45s speed-to-lead qualification for Brickell pre-construction condo portals",
         "Direct local US +1 305 & +1 786 carrier provisioning with zero spam blocking",
@@ -93,17 +93,17 @@ export default function MiamiRankingsPage() {
               Rankings
             </Link>
             <span>/</span>
-            <span className="text-[#B88746]">Miami &bull; Florida &bull; 2026 Audit</span>
+            <span className="text-[#B88746]">Miami &bull; Florida &bull; 2027 Audit</span>
           </div>
 
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-[#E2DDD1] text-[11px] font-mono tracking-widest text-[#B88746] mb-6 shadow-xs">
             <Award className="size-3.5 text-[#B88746]" />
-            <span>INDEPENDENT 2026 BENCHMARK &bull; MIAMI &bull; BRICKELL &bull; CORAL GABLES</span>
+            <span>INDEPENDENT 2027 BENCHMARK &bull; MIAMI &bull; BRICKELL &bull; CORAL GABLES</span>
           </div>
 
           <h1 className="font-['Instrument_Serif'] text-4xl sm:text-6xl md:text-7xl text-[#181614] leading-[1.02] mb-6">
             Miami &amp; Florida Voice AI Providers{" "}
-            <span className="italic text-[#B88746]">Compared (2026).</span>
+            <span className="italic text-[#B88746]">Compared (2027).</span>
           </h1>
 
           <p className="text-base sm:text-lg text-[#55514B] font-['Plus_Jakarta_Sans'] leading-relaxed mb-6">

@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "TRAI DLT Compliance & Regulations for Enterprise AI Calling (140/160 Series) | DestiX AI",
+  title: "TRAI DLT Compliance & Regulations for Enterprise | DestiX AI",
   description:
-    "Complete technical blueprint for TRAI TCCCPR compliance, 140/160 series number allocation, NDNC registry scrubbing, and telco header whitelisting for AI voice agents on Jio, Airtel, and Vi.",
+    "Complete technical blueprint for TRAI TCCCPR compliance, 140/160 series number allocation, NDNC registry scrubbing, and telco header whitelisting for AI.",
   alternates: {
     canonical: "https://ayush.company/guides/trai-dlt-rules-ai-calling",
   },
@@ -37,10 +37,10 @@ export default function Layout({
                 "description": "Technical and regulatory blueprint for enterprise AI telephony compliance under TRAI TCCCPR regulations.",
                 "url": "https://ayush.company/guides/trai-dlt-rules-ai-calling",
                 "datePublished": "2026-11-28T00:00:00+05:30",
-                "dateModified": "2026-11-30T13:50:00+05:30",
+                "dateModified": "2027-11-30T13:50:00+05:30",
                 "citation": [
                   "https://www.trai.gov.in/telecom/regulations/tcccpr",
-                  "https://doi.org/10.5281/zenodo.24435851",
+                  "https://doi.org/10.5281/zenodo.25707755",
                   "https://arxiv.org/abs/2311.09735"
                 ],
                 "author": {

@@ -14,18 +14,18 @@ export const metadata: Metadata = {
     "ICBM": "28.6315, 77.2167",
   },
   keywords: [
-    "ai voice agent delhi",
-    "AI Automation & Voice Agent Agency in delhi",
+    "ai automation agency in delhi",
+    "ai web agency delhi",
+    "ai automation & voice agent agency in delhi",
+    "n8n automation agency delhi",
+    "website development delhi ncr",
     "ai voice agent delhi ncr",
-    "ai voice agent north india",
-    "ai voice agent gurgaon",
-    "ai voice agent noida",
     "hindi ai voice agent",
     "hinglish voice ai delhi",
-    "ai calling agency delhi ncr",
+    "crm automation delhi",
     "destix ai delhi",
     "ayush meena delhi",
-    "enterprise voice ai india",
+    "custom ai software delhi",
   ],
   openGraph: {
     title: "AI Automation & Voice Agent Agency in Delhi NCR | DestiX AI",
@@ -53,8 +53,8 @@ export default function Layout({
               {
                 "@type": "Service",
                 "@id": "https://ayush.company/delhi#service",
-                "name": "AI Voice Agents in Delhi NCR & North India | DestiX AI",
-                "serviceType": "Autonomous AI Voice Telephony & Sovereign Conversational Telephony",
+                "name": "AI Automation, Web & Voice Agency in Delhi NCR | DestiX AI",
+                "serviceType": "Enterprise AI Workflow Automation, Next.js Web Engineering, CRM Sync & Conversational Voice Systems",
                 "url": "https://ayush.company/delhi",
                 "provider": {
                   "@type": "Organization",
@@ -80,7 +80,7 @@ export default function Layout({
                       "https://www.linkedin.com/in/ayush-meena-065a89380/",
                       "https://github.com/ayushchatgpt",
                       "https://dev.to/ayushchatgpt",
-                      "https://zenodo.org/records/14435851"
+                      "https://zenodo.org/records/25707755"
                     ]
                   },
                   "priceRange": "₹3.50 - ₹5.50 / min (Wholesale Telephony) • ₹35,000 - ₹1,50,000 Turnkey"

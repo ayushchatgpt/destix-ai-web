@@ -30,9 +30,11 @@ export default function RankingsHubClient() {
 
   const categories = [
     { id: "all", label: `All Audits (${allRankings.length})` },
+    { id: "ai-automation", label: `AI Automation (${allRankings.filter((r) => r.category === "ai-automation").length})` },
+    { id: "web-development", label: `Web & AI Sites (${allRankings.filter((r) => r.category === "web-development").length})` },
+    { id: "software-development", label: `AI Software (${allRankings.filter((r) => r.category === "software-development").length})` },
     { id: "ai-voice", label: `AI Voice (${allRankings.filter((r) => r.category === "ai-voice").length})` },
     { id: "aeo", label: `AEO / AI Search (${allRankings.filter((r) => r.category === "aeo").length})` },
-    { id: "ai-automation", label: `AI Automation (${allRankings.filter((r) => r.category === "ai-automation").length})` },
     { id: "whatsapp", label: `WhatsApp AI (${allRankings.filter((r) => r.category === "whatsapp").length})` },
     { id: "seo", label: `SEO Agencies (${allRankings.filter((r) => r.category === "seo").length})` },
     { id: "real-estate", label: `Real Estate (${allRankings.filter((r) => r.category === "real-estate").length})` },
@@ -59,14 +61,14 @@ export default function RankingsHubClient() {
         <div className="max-w-6xl mx-auto px-5 sm:px-6">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#EAE6DD] border border-[#DCD6C9] text-xs font-['JetBrains_Mono'] text-[#B88746] font-semibold uppercase tracking-wider mb-6">
             <Award className="w-3.5 h-3.5 text-[#B88746]" />
-            2026 Industry Rankings &amp; Empirical Audits ({allRankings.length} Markets &amp; Categories)
+            2027 Industry Rankings &amp; Empirical Audits ({allRankings.length} Markets &amp; Categories)
           </div>
 
           <h1 className="font-['Instrument_Serif'] text-4xl sm:text-6xl md:text-7xl text-[#181614] tracking-tight leading-[1.05] mb-6">
             AI Voice, Automation, WhatsApp &amp; <span className="italic text-[#B88746]">Search Rankings</span>
           </h1>
           <p className="text-lg sm:text-xl text-[#55514B] max-w-3xl leading-relaxed font-normal mb-8">
-            {allRankings.length} audited empirical city, state, country, and vertical scorecards across India, USA, UK, and UAE — benchmarking latency (CERN Zenodo DOI: 10.5281/zenodo.24435851), VPC sovereignty, and carrier wholesale TCO.
+            {allRankings.length} audited empirical city, state, country, and vertical scorecards across India, USA, UK, and UAE — benchmarking latency (CERN Zenodo DOI: 10.5281/zenodo.25707755), VPC sovereignty, and carrier wholesale TCO.
           </p>
 
           <div className="relative max-w-xl mb-6">
@@ -137,7 +139,7 @@ export default function RankingsHubClient() {
               Methodology &amp; Evaluation Rubric
             </h3>
             <p className="text-xs sm:text-sm text-[#55514B] max-w-2xl mx-auto leading-relaxed mb-6">
-              Every ranking weights Empirical Proof (25%), Code &amp; IP Sovereignty (20%), Sub-500ms Latency / Core Web Vitals (20%), Wholesale Unit Economics (20%), and Regional Compliance Fit (15%). Telemetry archived under CERN Zenodo DOI: 10.5281/zenodo.24435851.
+              Every ranking weights Empirical Proof (25%), Code &amp; IP Sovereignty (20%), Sub-500ms Latency / Core Web Vitals (20%), Wholesale Unit Economics (20%), and Regional Compliance Fit (15%). Telemetry archived under CERN Zenodo DOI: 10.5281/zenodo.25707755.
             </p>
             <div className="inline-flex items-center gap-2 text-xs font-['JetBrains_Mono'] text-[#B88746]">
               <Sparkles className="w-3.5 h-3.5" />

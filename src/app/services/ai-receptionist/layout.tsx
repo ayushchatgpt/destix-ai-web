@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "24/7 AI Voice Receptionist & Front Desk Telephony Automation | DestiX AI",
+  title: "24/7 AI Voice Receptionist & Front Desk | DestiX AI",
   description:
-    "Deploy autonomous AI voice receptionists answering 100% of inbound calls in under two rings. Sub-435ms voice parity, calendar appointment scheduling, intelligent call routing, and WhatsApp confirmations. Principal: Ayush Meena.",
+    "Deploy autonomous AI voice receptionists answering 100% of inbound calls in under two rings. Sub-435ms voice parity, calendar appointment scheduling.",
   keywords: [
     "ai voice receptionist",
     "ai receptionist",
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     "destix ai receptionist",
     "ayush meena ai receptionist",
     "zero hold time receptionist",
-    "best ai voice receptionist 2026"
+    "best ai voice receptionist 2027"
   ],
   alternates: {
     canonical: "https://ayush.company/services/ai-receptionist",

@@ -41,7 +41,7 @@ export default function RankingDetailView({ data }: { data: RankingPageData }) {
             </Link>
             <ChevronRight className="size-3.5 text-[#B88746]" />
             <span className="text-[#B88746] font-semibold">
-              {data.geo.displayLocation} &bull; 2026 Audit
+              {data.geo.displayLocation} &bull; 2027 Audit
             </span>
           </nav>
 
@@ -100,7 +100,7 @@ export default function RankingDetailView({ data }: { data: RankingPageData }) {
         {/* Shortlist Comparison Table */}
         <section className="mb-14">
           <h2 className="font-['Instrument_Serif'] text-3xl sm:text-4xl text-[#181614] mb-4">
-            Shortlist at a Glance ({data.geo.displayLocation}, 2026)
+            Shortlist at a Glance ({data.geo.displayLocation}, 2027)
           </h2>
           <div className="overflow-x-auto rounded-2xl border border-[#E2DDD1] bg-white shadow-xs">
             <table className="w-full text-left border-collapse text-xs sm:text-sm font-['Plus_Jakarta_Sans']">

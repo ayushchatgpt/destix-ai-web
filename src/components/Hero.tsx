@@ -57,7 +57,7 @@ export function Hero({ onOpenBooking, onScrollToDemo }: HeroProps) {
                 </span>
               </div>
               <div className="text-[11px] text-[#888277]">
-                Audited across 524k calls &middot; DOI 24435851
+                Audited across 524k calls &middot; DOI 25707755
               </div>
             </div>
           </Link>

@@ -21,7 +21,7 @@ export function FaqSection() {
     },
     {
       q: "How is DestiX AI's 435ms voice latency verified?",
-      a: "Our voice stack runs Silero VAD, streaming STT, LPU inference (Groq / Llama-3.3), and Cartesia Sonic over regional SIP trunks with zero multi-tenant proxy overhead. Our full synthetic benchmark evaluating 524,000 calls is published openly on GitHub and archived under CERN Zenodo DOI 10.5281/zenodo.24435851.",
+      a: "Our voice stack runs Silero VAD, streaming STT, LPU inference (Groq / Llama-3.3), and Cartesia Sonic over regional SIP trunks with zero multi-tenant proxy overhead. Our full synthetic benchmark evaluating 524,000 calls is published openly on GitHub and archived under CERN Zenodo DOI 10.5281/zenodo.25707755.",
     },
     {
       q: "Who owns the code, prompts, workflows, and customer data?",

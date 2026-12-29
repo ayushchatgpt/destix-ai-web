@@ -75,7 +75,7 @@ export default function AIVoiceAgentCostIndiaPage() {
         <section className="max-w-6xl mx-auto px-6 mb-16">
           <div className="inline-flex items-center gap-2 rounded-full border border-[#B88746]/30 bg-[#B88746]/10 px-3.5 py-1 text-xs font-mono font-semibold uppercase tracking-wider text-[#B88746] mb-6">
             <Coins className="size-3.5" />
-            2026 Enterprise Telephony Economics & Pricing Scorecard
+            2027 Enterprise Telephony Economics & Pricing Scorecard
           </div>
 
           <h1 className="font-['Instrument_Serif'] text-4xl sm:text-6xl font-medium tracking-tight leading-[1.08] text-[#131210] max-w-5xl mb-6">

@@ -2,6 +2,8 @@ export type GuideCategory =
   | "voice-ai"
   | "whatsapp"
   | "ai-automation"
+  | "web-engineering"
+  | "software-engineering"
   | "seo"
   | "aeo";
 

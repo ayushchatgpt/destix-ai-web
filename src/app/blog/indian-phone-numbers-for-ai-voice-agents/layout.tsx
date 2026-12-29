@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Indian Phone Numbers for AI Voice Agents (+91 SIP Trunks) | DestiX AI",
+  title: "Indian Phone Numbers for AI Voice Agents (+91 | DestiX AI",
   description:
-    "How to get and configure Indian +91 phone numbers for AI voice agents. Virtual mobile numbers, landline DIDs, DLT compliance, and SIP trunk integration for Twilio, Vapi, and DestiX AI.",
+    "How to get and configure Indian +91 phone numbers for AI voice agents. Virtual mobile numbers, landline DIDs, DLT compliance, and SIP trunk integration.",
   keywords: [
     "Indian phone numbers for AI voice agents",
     "how to get +91 number for AI voice bot",
@@ -53,7 +53,7 @@ export default function IndianNumbersGuideLayout({
                 "description": "How Indian businesses provision +91 virtual numbers and landline DIDs for production conversational AI voice systems.",
                 "inLanguage": "en-US",
                 "datePublished": "2026-10-25T11:00:00+05:30",
-                "dateModified": "2026-10-25T18:30:00+05:30",
+                "dateModified": "2027-10-25T18:30:00+05:30",
                 "author": {
                   "@type": "Person",
                   "name": "Ayush Meena",

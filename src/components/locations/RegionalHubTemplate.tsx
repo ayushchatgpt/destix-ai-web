@@ -6,6 +6,8 @@ import Header from "@/components/Header";
 import FinalDeploymentFooter from "@/components/FinalDeploymentFooter";
 import BookingModal from "@/components/BookingModal";
 import { FullRegionalHubProfile } from "@/data/locations";
+import LocationServiceBridge from "@/components/locations/LocationServiceBridge";
+import { getLocationAutomationPath, getLocationWebPath } from "@/data/locationSpokes";
 import {
   MapPin,
   ArrowUpRight,
@@ -25,6 +27,9 @@ import {
 export function RegionalHubTemplate({ profile }: { profile: FullRegionalHubProfile }) {
   const [bookingOpen, setBookingOpen] = useState(false);
   const [openFaqIdx, setOpenFaqIdx] = useState<number | null>(0);
+  const cityKey = profile.slug.replace(/^\//, "");
+  const autoPath = getLocationAutomationPath(cityKey);
+  const webPath = getLocationWebPath(cityKey);
 
   return (
     <div className="min-h-screen bg-[#F6F4EE] text-[#181614] selection:bg-[#B88746]/20 selection:text-[#181614]">
@@ -146,23 +151,26 @@ export function RegionalHubTemplate({ profile }: { profile: FullRegionalHubProfi
             Direct Service Blueprints for {profile.locationName}:
           </div>
           <div className="flex flex-wrap gap-3 text-xs font-medium">
+            <Link href={autoPath} className="px-3.5 py-1.5 rounded-full bg-[#B88746] text-[#181614] font-semibold hover:bg-[#C99756] transition-colors">
+              {profile.locationName} AI Automation
+            </Link>
+            <Link href={webPath} className="px-3.5 py-1.5 rounded-full bg-[#B88746] text-[#181614] font-semibold hover:bg-[#C99756] transition-colors">
+              {profile.locationName} AI Web Agency
+            </Link>
             <Link href="/services/n8n-automation" className="px-3.5 py-1.5 rounded-full bg-[#1E1C19] border border-[#332E29] hover:border-[#B88746] transition-colors">
               n8n &amp; CRM Automation
+            </Link>
+            <Link href="/services/software-development" className="px-3.5 py-1.5 rounded-full bg-[#1E1C19] border border-[#332E29] hover:border-[#B88746] transition-colors">
+              Custom AI Software
+            </Link>
+            <Link href="/websites" className="px-3.5 py-1.5 rounded-full bg-[#1E1C19] border border-[#332E29] hover:border-[#B88746] transition-colors">
+              Custom Next.js &amp; 3D Web
             </Link>
             <Link href="/services/voice-agents" className="px-3.5 py-1.5 rounded-full bg-[#1E1C19] border border-[#332E29] hover:border-[#B88746] transition-colors">
               Sub-500ms Voice Agents
             </Link>
-            <Link href="/services/whatsapp-automation" className="px-3.5 py-1.5 rounded-full bg-[#1E1C19] border border-[#332E29] hover:border-[#B88746] transition-colors">
-              WhatsApp Cloud API
-            </Link>
-            <Link href="/services/3d-web" className="px-3.5 py-1.5 rounded-full bg-[#1E1C19] border border-[#332E29] hover:border-[#B88746] transition-colors">
-              Custom Next.js &amp; 3D Web
-            </Link>
-            <Link href="/aeo" className="px-3.5 py-1.5 rounded-full bg-[#1E1C19] border border-[#332E29] hover:border-[#B88746] transition-colors">
-              Technical AEO &amp; GEO
-            </Link>
-            <Link href="/partners/agency-white-label" className="px-3.5 py-1.5 rounded-full bg-[#1E1C19] border border-[#332E29] hover:border-[#B88746] transition-colors">
-              White-Label Partner Program
+            <Link href="/services" className="px-3.5 py-1.5 rounded-full bg-[#1E1C19] border border-[#332E29] hover:border-[#B88746] transition-colors">
+              All Services (/services)
             </Link>
           </div>
         </div>
@@ -258,6 +266,7 @@ export function RegionalHubTemplate({ profile }: { profile: FullRegionalHubProfi
         </div>
       </section>
 
+      <LocationServiceBridge locationKey={cityKey} onOpenBooking={() => setBookingOpen(true)} />
       <FinalDeploymentFooter onOpenBooking={() => setBookingOpen(true)} />
       <BookingModal isOpen={bookingOpen} onClose={() => setBookingOpen(false)} />
     </div>

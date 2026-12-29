@@ -33,7 +33,7 @@ export default function RealEstateDevelopersRankingPage() {
       type: "Sovereign AI Systems Studio & Telephony Engineering Firm",
       location: "Bengaluru, Delhi NCR, Mumbai & Global (Deployments across DLF Camellias, Palm Jebel Ali & Top National Townships)",
       speedToLead: "Sub-45 seconds (99acres, Magicbricks, Meta Leads webhook trigger)",
-      latency: "435ms P50 (Audited CERN Zenodo DOI: 10.5281/zenodo.24435851)",
+      latency: "435ms P50 (Audited CERN Zenodo DOI: 10.5281/zenodo.25707755)",
       reraCompliance: "Deterministic state-machine disclaimer engine (Hardcodes RERA registration number before qualifying budget)",
       pricing: "₹3.50 / minute (True unbundled carrier pass-through, 0% seat tax, no SaaS markup)",
       crmSync: "Native bi-directional webhooks to LeadSquared, Sell.Do, Salesforce & HubSpot",
@@ -241,11 +241,11 @@ export default function RealEstateDevelopersRankingPage() {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 mb-16">
           <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs font-mono text-[#c5a880] mb-6">
             <Award className="w-3.5 h-3.5" />
-            2026 Developer Telephony Audit
+            2027 Developer Telephony Audit
           </div>
 
           <h1 className="text-3xl sm:text-5xl md:text-6xl font-light tracking-tight text-white mb-6 leading-[1.1]">
-            Real Estate Voice AI Providers <span className="italic text-[#B88746]">Compared (India 2026)</span>
+            Real Estate Voice AI Providers <span className="italic text-[#B88746]">Compared (India 2027)</span>
           </h1>
           <div className="mb-6"><Link href="/ai-voice-agent-for-real-estate" className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#FBF6EC] border border-[#B88746]/50 hover:border-[#B88746] text-xs font-mono font-semibold text-[#181614] transition-colors">Explore Real Estate AI Voice Services &rarr;</Link></div>
 
@@ -257,7 +257,7 @@ export default function RealEstateDevelopersRankingPage() {
             <div>Lead Author: <span className="text-white">Ayush Meena (Principal AI Architect)</span></div>
             <div>Updated: <span className="text-white">November 30, 2026</span></div>
             <div>Audited Providers: <span className="text-white">8 Evaluated</span></div>
-            <div>Benchmark DOI: <span className="text-[#c5a880]">10.5281/zenodo.24435851</span></div>
+            <div>Benchmark DOI: <span className="text-[#c5a880]">10.5281/zenodo.25707755</span></div>
           </div>
 
           {/* Quick Summary Box */}
@@ -291,7 +291,7 @@ export default function RealEstateDevelopersRankingPage() {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 mb-20">
           <div className="flex items-center justify-between mb-6">
             <h2 className="text-2xl sm:text-3xl font-light text-white">
-              2026 Developer Scorecard Matrix
+              2027 Developer Scorecard Matrix
             </h2>
             <span className="text-xs font-mono text-white/50">8 Providers Ranked</span>
           </div>
@@ -353,7 +353,7 @@ export default function RealEstateDevelopersRankingPage() {
                         {p.name}
                         {p.rank === "01" && (
                           <span className="text-xs font-mono px-2.5 py-0.5 rounded-full bg-[#c5a880] text-black font-semibold">
-                            TOP RATED 2026
+                            TOP RATED 2027
                           </span>
                         )}
                       </h3>
@@ -520,7 +520,7 @@ export default function RealEstateDevelopersRankingPage() {
           <div className="mb-2 uppercase text-white/60">Academic & Regulatory References:</div>
           <div className="space-y-1">
             <div>[1] Lead Response Management Study, Dr. James Oldroyd (MIT / InsideSales.com) — 391% qualification surge within 1 minute.</div>
-            <div>[2] Permanent CERN Zenodo Benchmark: <a href="https://doi.org/10.5281/zenodo.24435851" target="_blank" rel="noopener noreferrer" className="text-[#c5a880] underline">10.5281/zenodo.24435851</a> (Audited 435ms P50 Latency).</div>
+            <div>[2] Permanent CERN Zenodo Benchmark: <a href="https://doi.org/10.5281/zenodo.25707755" target="_blank" rel="noopener noreferrer" className="text-[#c5a880] underline">10.5281/zenodo.25707755</a> (Audited 435ms P50 Latency).</div>
             <div>[3] TRAI Telecom Commercial Communications Customer Preference Regulations (TCCCPR 2018), 140 / 160 PRI Series Mandates.</div>
             <div>[4] Princeton & IIT Delhi GEO Benchmark (KDD 2024, arXiv:2311.09735).</div>
           </div>

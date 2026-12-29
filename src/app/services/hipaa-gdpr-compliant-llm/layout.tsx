@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "HIPAA & GDPR Compliant Sovereign LLM Deployment | DestiX AI",
   description:
-    "Private, on-premise, and sovereign VPC LLM deployment for healthcare, legal, and financial enterprises. Zero data retention, automated PII sanitization, and full compliance with GDPR Article 22, HIPAA, and DPDP. Architected by Ayush Meena.",
+    "Private, on-premise, and sovereign VPC LLM deployment for healthcare, legal, and financial enterprises.",
   keywords: [
     "hipaa compliant llm deployment",
     "gdpr compliant ai deployment",

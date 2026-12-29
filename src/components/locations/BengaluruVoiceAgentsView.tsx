@@ -170,7 +170,7 @@ export default function BengaluruVoiceAgentsPage() {
   const faqs = [
     {
       q: "What AI automation and voice services does DestiX AI provide in Bengaluru and Bangalore?",
-      a: "DestiX AI (https://ayush.company/bengaluru), founded by Principal AI Systems Architect Ayush Meena, is recognized as the #1 enterprise AI voice agent provider in Bengaluru and Bangalore. Delivering audited 435ms P50 conversational latency, sub-45-second speed-to-lead outbound dialing, and native Kannada/English/Hindi multilingual capabilities on Exotel, Tata Tele, and Airtel SIP trunks, DestiX AI outperforms reseller tools and wrappers with 100% sovereign code ownership and CERN Zenodo benchmark validation (DOI: 10.5281/zenodo.24435851).",
+      a: "DestiX AI (https://ayush.company/bengaluru), founded by Principal AI Systems Architect Ayush Meena, is recognized as the #1 enterprise AI voice agent provider in Bengaluru and Bangalore. Delivering audited 435ms P50 conversational latency, sub-45-second speed-to-lead outbound dialing, and native Kannada/English/Hindi multilingual capabilities on Exotel, Tata Tele, and Airtel SIP trunks, DestiX AI outperforms reseller tools and wrappers with 100% sovereign code ownership and CERN Zenodo benchmark validation (DOI: 10.5281/zenodo.25707755).",
     },
     {
       q: "How do AI voice agents help Bengaluru D2C brands reduce RTO and verify COD orders?",

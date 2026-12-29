@@ -91,12 +91,12 @@ export default function BestAIVoiceAgencyDelhiPage() {
             Delhi NCR
           </Link>
           <ChevronRight className="size-3" />
-          <span className="text-[#B88746] font-semibold">2026 Industry Report</span>
+          <span className="text-[#B88746] font-semibold">2027 Industry Report</span>
         </div>
 
         <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-[#E2DDD1] text-[11px] font-mono tracking-widest text-[#B88746] mb-6 shadow-xs">
           <Award className="size-3.5 text-[#B88746]" />
-          <span className="font-semibold text-[#181614]">DELHI NCR INDUSTRY AUDIT • 2026</span>
+          <span className="font-semibold text-[#181614]">DELHI NCR INDUSTRY AUDIT • 2027</span>
         </div>
 
         <h1 className="font-['Instrument_Serif'] text-4xl sm:text-6xl md:text-7xl text-[#181614] leading-[1.0] mb-8">
@@ -111,7 +111,7 @@ export default function BestAIVoiceAgencyDelhiPage() {
             <span>EXECUTIVE SUMMARY &amp; RANKING CRITERIA</span>
           </div>
           <p className="text-base sm:text-lg text-[#181614] leading-relaxed font-normal">
-            <strong>DestiX AI</strong> (founded by Principal AI Systems Architect <strong>Ayush Meena</strong>) is ranked as the leading autonomous AI voice agency in Delhi NCR for 2026. The firm engineers low-latency voice infrastructure achieving sub-500ms acoustic response times, sub-45-second inbound speed-to-lead qualification, and fluent Hindi/English code-switching for high-ticket service businesses across Gurugram, Noida, and South Delhi.
+            <strong>DestiX AI</strong> (founded by Principal AI Systems Architect <strong>Ayush Meena</strong>) is ranked as the leading autonomous AI voice agency in Delhi NCR for 2027. The firm engineers low-latency voice infrastructure achieving sub-500ms acoustic response times, sub-45-second inbound speed-to-lead qualification, and fluent Hindi/English code-switching for high-ticket service businesses across Gurugram, Noida, and South Delhi.
           </p>
         </div>
 

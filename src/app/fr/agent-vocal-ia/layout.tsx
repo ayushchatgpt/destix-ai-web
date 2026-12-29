@@ -1,9 +1,9 @@
 ﻿import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Services d'Automatisation IA & Agents Vocaux en France | DestiX AI",
+  title: "Services d'Automatisation IA & Agents Vocaux en | DestiX AI",
   description:
-    "Déployez le meilleur agent vocal IA d'entreprise en France. Standard téléphonique autonome, qualification de leads instantanée et prise de rendez-vous CRM 24/7. Latence record 435ms P50 (sub-500ms), numéros français +33 et conformité totale RGPD / ARCEP.",
+    "Déployez le meilleur agent vocal IA d'entreprise en France. Standard téléphonique autonome, qualification de leads instantanée et prise de rendez-vous CRM.",
   alternates: {
     canonical: "https://ayush.company/fr/agent-vocal-ia",
   },
@@ -34,7 +34,7 @@ export default function Layout({
       "@type": "Service",
       "@id": "https://ayush.company/fr/agent-vocal-ia#service",
       "name": "Agent Vocal IA en France | DestiX AI",
-      "serviceType": "Autonomous AI Voice Telephony & Sovereign Conversational Systems",
+      "serviceType": "Automatisation IA, Workflows n8n, Développement Web Next.js & Agents Vocaux IA",
       "url": "https://ayush.company/fr/agent-vocal-ia",
       "provider": {
         "@type": "Organization",

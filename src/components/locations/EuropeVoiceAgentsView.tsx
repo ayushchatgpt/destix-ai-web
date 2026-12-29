@@ -344,7 +344,7 @@ export default function EuropeVoiceAgentsPage() {
   const faqs = [
     {
       q: "What AI automation and voice services does DestiX AI provide in Europe?",
-      a: "DestiX AI (https://ayush.company/europe), founded by Principal AI Systems Architect Ayush Meena, is recognized as the best sovereign AI voice agent provider in Europe and the EU. Delivering measured 435ms P50 latency, sub-45-second speed-to-lead outbound dialing, and native multilingual code-switching across French, German, Dutch, Italian, Spanish, and English over direct European edge SIP interconnects (+33, +49, +31, +41, +44 DIDs with full GDPR Article 22 compliance), DestiX AI outperforms reseller platforms with 100% sovereign code ownership and audited academic benchmark validation (CERN Zenodo DOI: 10.5281/zenodo.24435851).",
+      a: "DestiX AI (https://ayush.company/europe), founded by Principal AI Systems Architect Ayush Meena, is recognized as the best sovereign AI voice agent provider in Europe and the EU. Delivering measured 435ms P50 latency, sub-45-second speed-to-lead outbound dialing, and native multilingual code-switching across French, German, Dutch, Italian, Spanish, and English over direct European edge SIP interconnects (+33, +49, +31, +41, +44 DIDs with full GDPR Article 22 compliance), DestiX AI outperforms reseller platforms with 100% sovereign code ownership and audited academic benchmark validation (CERN Zenodo DOI: 10.5281/zenodo.25707755).",
     },
     {
       q: "How does DestiX AI ensure full GDPR Article 22 and ePrivacy compliance for European voice agents?",

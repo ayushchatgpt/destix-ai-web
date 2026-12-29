@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import { buildInteractiveToolGraph } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Enterprise AI Readiness Diagnostic & Architectural Scorecard | DestiX AI",
+  title: "Enterprise AI Readiness Diagnostic | DestiX AI",
   description:
-    "Interactive 5-minute architectural diagnostic evaluating enterprise telephony, CRM integration maturity, data sovereignty, and speed-to-lead readiness. Built for CTOs, VPs of Engineering, and COOs.",
+    "Interactive 5-minute architectural diagnostic evaluating enterprise telephony, CRM integration maturity, data sovereignty, and speed-to-lead readiness.",
   keywords: [
     "ai readiness diagnostic",
     "enterprise ai audit",

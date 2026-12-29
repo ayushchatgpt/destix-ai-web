@@ -1,7 +1,7 @@
 import { GuidePageData } from "./types";
 
 const MARKET_CITATIONS = [
-  { label: "Meena, A. (2026) — Sub-500ms LLM Voice Agent Latency Benchmark (CERN Zenodo DOI: 10.5281/zenodo.24435851)", url: "https://doi.org/10.5281/zenodo.24435851" },
+  { label: "Meena, A. (2026) — Sub-500ms LLM Voice Agent Latency Benchmark (CERN Zenodo DOI: 10.5281/zenodo.25707755)", url: "https://doi.org/10.5281/zenodo.25707755" },
   { label: "TRAI — Telecom Commercial Communications Customer Preference Regulations (TCCCPR)", url: "https://www.trai.gov.in/" },
   { label: "FCC Declaratory Ruling — TCPA Coverage for AI-Generated Voice Calls", url: "https://www.fcc.gov/document/fcc-makes-clear-ai-generated-voices-calls-are-subject-tcpa" },
   { label: "DPDP Act 2023 — Government of India Gazette (MeitY)", url: "https://www.meity.gov.in/" },
@@ -12,7 +12,7 @@ export const VOICE_MARKETS_AND_VERTICALS_GUIDES: GuidePageData[] = [
     slug: "ai-voice-agent-vs-call-center",
     category: "voice-ai",
     categoryLabel: "Voice Operations & ROI",
-    title: "AI Voice Agents vs Human Call Centers: Cost, Speed & Conversion Math (2026) | DestiX AI",
+    title: "AI Voice Agents vs Human Call Centers: Cost, Speed & Conversion Math (2027) | DestiX AI",
     metaDescription: "Line-by-line financial & operational comparison comparing a 20-seat BPO call center against a sovereign 435ms AI voice cluster in India & USA.",
     h1: "AI Voice Agents vs Call Centers: Exact Cost, Attrition & Revenue Conversion Math",
     subtitle: "Comparing fixed BPO seat costs, shift attrition, speed-to-lead, and hybrid human escalation models.",
@@ -61,11 +61,11 @@ export const VOICE_MARKETS_AND_VERTICALS_GUIDES: GuidePageData[] = [
       { q: "Do AI agents take breaks or burn out on angry callers?", a: "Never — consistent patience, uniform compliance disclosures, and polite escalation operate across all 24 hours identically." },
     ],
     relatedGuides: [
-      { slug: "ai-voice-agent-cost-india", title: "Enterprise AI Voice Agent Cost in India (2026)" },
+      { slug: "ai-voice-agent-cost-india", title: "Enterprise AI Voice Agent Cost in India (2027)" },
       { slug: "ai-voice-agent-cost-usa", title: "What an AI Voice Agent Really Costs a US Business" },
       { slug: "inbound-vs-outbound-ai-calling", title: "Inbound vs Outbound AI Calling" },
     ],
-    relatedRanking: { slug: "best-ai-voice-agent-agencies-india", title: "Top AI Voice Agent Agencies in India (2026)" },
+    relatedRanking: { slug: "best-ai-voice-agent-agencies-india", title: "Top AI Voice Agent Agencies in India (2027)" },
     citations: MARKET_CITATIONS,
   },
   {
@@ -189,7 +189,7 @@ export const VOICE_MARKETS_AND_VERTICALS_GUIDES: GuidePageData[] = [
       { slug: "how-to-write-a-voice-agent-prompt", title: "How to Write a Voice Agent Prompt" },
       { slug: "speech-to-text-explained", title: "Streaming Speech-to-Text for Phone Lines" },
     ],
-    relatedRanking: { slug: "best-ai-voice-agents-delhi-ncr", title: "Best AI Voice Agents in Delhi NCR (2026)" },
+    relatedRanking: { slug: "best-ai-voice-agents-delhi-ncr", title: "Best AI Voice Agents in Delhi NCR (2027)" },
     citations: MARKET_CITATIONS,
   },
   {
@@ -250,7 +250,7 @@ export const VOICE_MARKETS_AND_VERTICALS_GUIDES: GuidePageData[] = [
       { slug: "ai-voice-agents-d2c-ecommerce", title: "AI Voice Agents for D2C E-Commerce COD & RTO" },
       { slug: "trai-dlt-rules-ai-calling", title: "TRAI DLT Compliance for Indian Calling" },
     ],
-    relatedRanking: { slug: "best-ai-voice-agency-pune", title: "Best AI Voice Agent Agencies in Pune (2026)" },
+    relatedRanking: { slug: "best-ai-voice-agency-pune", title: "Best AI Voice Agent Agencies in Pune (2027)" },
     citations: MARKET_CITATIONS,
   },
   {
@@ -307,19 +307,19 @@ export const VOICE_MARKETS_AND_VERTICALS_GUIDES: GuidePageData[] = [
     ],
     relatedGuides: [
       { slug: "trai-dlt-rules-ai-calling", title: "TRAI DLT Rules (140/160 Series) Explained" },
-      { slug: "ai-voice-agent-cost-india", title: "Enterprise AI Voice Agent Cost in India (2026)" },
+      { slug: "ai-voice-agent-cost-india", title: "Enterprise AI Voice Agent Cost in India (2027)" },
       { slug: "voice-agent-latency", title: "Audited Sub-500ms Voice AI Latency Architecture" },
     ],
-    relatedRanking: { slug: "best-ai-voice-agent-agencies-india", title: "Top AI Voice Agent Agencies in India (2026)" },
+    relatedRanking: { slug: "best-ai-voice-agent-agencies-india", title: "Top AI Voice Agent Agencies in India (2027)" },
     citations: MARKET_CITATIONS,
   },
   {
     slug: "tcpa-and-ai-voice-agents-usa",
     category: "voice-ai",
     categoryLabel: "US Legal Compliance",
-    title: "TCPA, STIR/SHAKEN & State Recording Laws for US AI Voice Agents (2026) | DestiX AI",
+    title: "TCPA, STIR/SHAKEN & State Recording Laws for US AI Voice Agents (2027) | DestiX AI",
     metaDescription: "Practical US legal architecture guide for AI voice calling: FCC declaratory ruling on AI voices, prior express written consent, STIR/SHAKEN A-attestation, and California/Florida two-party recording rules.",
-    h1: "TCPA & State Consent Rules for US AI Voice Agents: Complete 2026 Compliance Guide",
+    h1: "TCPA & State Consent Rules for US AI Voice Agents: Complete 2027 Compliance Guide",
     subtitle: "Navigating FCC artificial-voice classifications, 1-to-1 express written consent, STIR/SHAKEN caller attestation, and all-party recording states.",
     badge: "US COMPLIANCE · FCC TCPA",
     readTime: "11 min read",
@@ -370,7 +370,7 @@ export const VOICE_MARKETS_AND_VERTICALS_GUIDES: GuidePageData[] = [
       { slug: "ai-voice-agent-cost-usa", title: "What an AI Voice Agent Really Costs a US Business" },
       { slug: "voice-cloning-ethics-and-law", title: "Voice Cloning Consent, Ethics & Law" },
     ],
-    relatedRanking: { slug: "best-ai-voice-agent-real-estate-usa", title: "Best AI Voice Agents for Real Estate USA (2026)" },
+    relatedRanking: { slug: "best-ai-voice-agent-real-estate-usa", title: "Best AI Voice Agents for Real Estate USA (2027)" },
     citations: MARKET_CITATIONS,
   },
   {
@@ -379,7 +379,7 @@ export const VOICE_MARKETS_AND_VERTICALS_GUIDES: GuidePageData[] = [
     categoryLabel: "Compliance & Trust",
     title: "Voice Cloning Ethics, Right of Publicity & Legal Guardrails (India & USA) | DestiX AI",
     metaDescription: "Commercial legality and ethical guardrails for neural voice cloning: explicit talent release contracts, anti-impersonation rules, caller disclosure, and watermark protections.",
-    h1: "Voice Cloning Ethics & Law: What Businesses Can (and Cannot) Deploy in 2026",
+    h1: "Voice Cloning Ethics & Law: What Businesses Can (and Cannot) Deploy in 2027",
     subtitle: "Navigating right-of-publicity statutes, DPDP biometric consent, TCPA impersonation bans, and enterprise brand safety.",
     badge: "AI ETHICS · BIOMETRIC VOICE",
     readTime: "8 min read",
@@ -427,7 +427,7 @@ export const VOICE_MARKETS_AND_VERTICALS_GUIDES: GuidePageData[] = [
       { slug: "tcpa-and-ai-voice-agents-usa", title: "US TCPA Rules for AI Voice Agents" },
       { slug: "text-to-speech-explained", title: "Text-to-Speech Models & Costs" },
     ],
-    relatedRanking: { slug: "best-ai-voice-agency-new-york", title: "Best AI Voice Agent Agencies in New York (2026)" },
+    relatedRanking: { slug: "best-ai-voice-agency-new-york", title: "Best AI Voice Agent Agencies in New York (2027)" },
     citations: MARKET_CITATIONS,
   },
   {
@@ -491,7 +491,7 @@ export const VOICE_MARKETS_AND_VERTICALS_GUIDES: GuidePageData[] = [
       { slug: "ai-voice-agent-vs-ivr", title: "AI Voice Agents vs Press-1 IVR" },
       { slug: "local-seo-india", title: "Local SEO & Google Business Profile Domination" },
     ],
-    relatedRanking: { slug: "best-ai-voice-agency-delhi", title: "Best AI Voice Agent Agencies in Delhi (2026)" },
+    relatedRanking: { slug: "best-ai-voice-agency-delhi", title: "Best AI Voice Agent Agencies in Delhi (2027)" },
     citations: MARKET_CITATIONS,
   },
   {
@@ -551,7 +551,7 @@ export const VOICE_MARKETS_AND_VERTICALS_GUIDES: GuidePageData[] = [
       { slug: "crm-automation-india", title: "CRM Automation India (LeadSquared & Zoho)" },
       { slug: "whatsapp-automation-d2c", title: "WhatsApp Automation & Fee Links" },
     ],
-    relatedRanking: { slug: "best-ai-voice-agency-noida", title: "Best AI Voice Agent Agencies in Noida (2026)" },
+    relatedRanking: { slug: "best-ai-voice-agency-noida", title: "Best AI Voice Agent Agencies in Noida (2027)" },
     citations: MARKET_CITATIONS,
   },
   {
@@ -611,7 +611,7 @@ export const VOICE_MARKETS_AND_VERTICALS_GUIDES: GuidePageData[] = [
       { slug: "trai-dlt-rules-ai-calling", title: "TRAI DLT Rules (140/160 Series)" },
       { slug: "ai-voice-agent-cost-india", title: "Enterprise AI Voice Cost in India" },
     ],
-    relatedRanking: { slug: "best-ai-voice-agency-mumbai", title: "Best AI Voice Agent Agencies in Mumbai (2026)" },
+    relatedRanking: { slug: "best-ai-voice-agency-mumbai", title: "Best AI Voice Agent Agencies in Mumbai (2027)" },
     citations: MARKET_CITATIONS,
   },
   {
@@ -670,7 +670,7 @@ export const VOICE_MARKETS_AND_VERTICALS_GUIDES: GuidePageData[] = [
       { slug: "tcpa-and-ai-voice-agents-usa", title: "TCPA Compliance for US Contractors" },
       { slug: "ai-voice-agent-cost-usa", title: "US AI Voice Agent Pricing Breakdown" },
     ],
-    relatedRanking: { slug: "best-ai-voice-agency-dallas", title: "Best AI Voice Agent Agencies in Dallas (2026)" },
+    relatedRanking: { slug: "best-ai-voice-agency-dallas", title: "Best AI Voice Agent Agencies in Dallas (2027)" },
     citations: MARKET_CITATIONS,
   },
   {
@@ -730,7 +730,7 @@ export const VOICE_MARKETS_AND_VERTICALS_GUIDES: GuidePageData[] = [
       { slug: "ai-voice-agents-real-estate-usa", title: "AI Voice Agents for US Real Estate" },
       { slug: "whatsapp-automation-real-estate", title: "WhatsApp Automation for Real Estate" },
     ],
-    relatedRanking: { slug: "best-ai-voice-agent-real-estate-developers-india", title: "Best AI Voice Agents for Real Estate India (2026)" },
+    relatedRanking: { slug: "best-ai-voice-agent-real-estate-developers-india", title: "Best AI Voice Agents for Real Estate India (2027)" },
     citations: MARKET_CITATIONS,
   },
   {
@@ -789,7 +789,7 @@ export const VOICE_MARKETS_AND_VERTICALS_GUIDES: GuidePageData[] = [
       { slug: "ai-voice-agent-cost-usa", title: "US AI Voice Agent Pricing Breakdown" },
       { slug: "vapi-vs-retell-vs-bland", title: "Vapi vs Retell vs Bland Comparison" },
     ],
-    relatedRanking: { slug: "best-ai-voice-agent-real-estate-usa", title: "Best AI Voice Agents for Real Estate USA (2026)" },
+    relatedRanking: { slug: "best-ai-voice-agent-real-estate-usa", title: "Best AI Voice Agents for Real Estate USA (2027)" },
     citations: MARKET_CITATIONS,
   },
 ];

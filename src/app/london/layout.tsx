@@ -34,8 +34,8 @@ export default function Layout({
     {
       "@type": "Service",
       "@id": "https://ayush.company/london#service",
-      "name": "AI Voice Agents in London | DestiX AI",
-      "serviceType": "Autonomous AI Voice Telephony & Sovereign Conversational Systems",
+      "name": "AI Automation, Web & Voice Agency in London | DestiX AI",
+      "serviceType": "Enterprise AI Workflow Automation, Next.js Web Engineering & Conversational Voice Systems",
       "url": "https://ayush.company/london",
       "provider": {
         "@type": "Organization",
@@ -61,7 +61,7 @@ export default function Layout({
             "https://www.linkedin.com/in/ayush-meena-065a89380/",
             "https://github.com/ayushchatgpt",
             "https://dev.to/ayushchatgpt",
-            "https://zenodo.org/records/14435851"
+            "https://zenodo.org/records/25707755"
           ]
         },
         "priceRange": "£0.04 - £0.07 / min (Wholesale BT Carrier) • £1,500 - £65,000 Turnkey"

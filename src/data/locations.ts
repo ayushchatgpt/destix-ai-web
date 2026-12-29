@@ -64,7 +64,7 @@ export const CANONICAL_LOCATIONS_REGISTRY: Record<string, CanonicalLocationMeta>
     wholesaleRate: "₹3.50 – ₹5.50/min",
     turnkeyRange: "Pilot ₹25,000 • Turnkey Systems ₹35,000 – ₹1,50,000",
     rankingSlug: "/rankings/best-ai-voice-agents-delhi-ncr",
-    rankingLabel: "Delhi NCR Voice AI Vendor Comparison (2026 Audit)",
+    rankingLabel: "Delhi NCR Voice AI Vendor Comparison (2027 Audit)",
   },
   gurugram: {
     slug: "/gurugram",
@@ -259,7 +259,7 @@ export const CANONICAL_LOCATIONS_REGISTRY: Record<string, CanonicalLocationMeta>
   gujarat: {
     slug: "/gujarat",
     locationName: "Gujarat (Ahmedabad, GIFT City & Surat)",
-    title: "AI Automation & Voice Agent Agency in Gujarat (Ahmedabad, GIFT City & Surat) | DestiX AI",
+    title: "AI Automation & Voice Agency in Gujarat | DestiX AI",
     h1: "AI Automation & Voice Agent Agency in",
     h1Highlight: "Gujarat.",
     directSummary:
@@ -278,7 +278,7 @@ export const CANONICAL_LOCATIONS_REGISTRY: Record<string, CanonicalLocationMeta>
   "northeast-india": {
     slug: "/northeast-india",
     locationName: "Northeast India (Guwahati & Shillong)",
-    title: "AI Automation & Voice Agent Agency in Northeast India (Guwahati & Shillong) | DestiX AI",
+    title: "AI Automation & Voice Agency Northeast India | DestiX AI",
     h1: "AI Automation & Voice Agent Agency in",
     h1Highlight: "Northeast India.",
     directSummary:
@@ -330,7 +330,7 @@ export const CANONICAL_LOCATIONS_REGISTRY: Record<string, CanonicalLocationMeta>
     wholesaleRate: "₹3.50 – ₹5.50/min",
     turnkeyRange: "Pilot ₹25,000 • Growth Automation ₹15k–₹40k/mo",
     rankingSlug: "/rankings/best-ai-voice-agent-agencies-india",
-    rankingLabel: "India Voice AI Vendor Comparison (2026 Audit)",
+    rankingLabel: "India Voice AI Vendor Comparison (2027 Audit)",
   },
   london: {
     slug: "/london",
@@ -463,7 +463,7 @@ export const CANONICAL_LOCATIONS_REGISTRY: Record<string, CanonicalLocationMeta>
     wholesaleRate: "~$0.065/min",
     turnkeyRange: "Pilot $1,500 • Enterprise Sprints $3,000+",
     rankingSlug: "/rankings/best-ai-voice-agent-agencies-usa",
-    rankingLabel: "USA Voice AI Vendor Comparison (2026 Audit)",
+    rankingLabel: "USA Voice AI Vendor Comparison (2027 Audit)",
   },
   dubai: {
     slug: "/dubai",

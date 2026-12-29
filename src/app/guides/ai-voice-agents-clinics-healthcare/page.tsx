@@ -105,7 +105,7 @@ export default function ClinicsVoiceAgentGuidePage() {
 
           <h1 className="text-3xl sm:text-5xl md:text-6xl font-light tracking-tight text-white mb-6 leading-[1.1]">
             AI Voice Agents for <br />
-            <span className="text-[#c5a880] italic font-serif">Clinics &amp; Healthcare (2026)</span>
+            <span className="text-[#c5a880] italic font-serif">Clinics &amp; Healthcare (2027)</span>
           </h1>
 
           <p className="text-lg sm:text-xl text-white/70 max-w-3xl leading-relaxed mb-8">
@@ -116,7 +116,7 @@ export default function ClinicsVoiceAgentGuidePage() {
             <div>Author: <span className="text-white">Ayush Meena (Principal AI Architect)</span></div>
             <div>Published: <span className="text-white">November 2026</span></div>
             <div>Read Time: <span className="text-white">10 min</span></div>
-            <div>Benchmark DOI: <span className="text-[#c5a880]">10.5281/zenodo.24435851</span></div>
+            <div>Benchmark DOI: <span className="text-[#c5a880]">10.5281/zenodo.25707755</span></div>
           </div>
 
           {/* Key AEO Summary Box */}
@@ -272,7 +272,7 @@ export default function ClinicsVoiceAgentGuidePage() {
           <div className="mb-2 uppercase text-white/60">Academic &amp; Clinical References:</div>
           <div className="space-y-1">
             <div>[1] Clinical Emergency Triage Protocol: PMC2705608, &quot;Computerized triage in the emergency department&quot;.</div>
-            <div>[2] Permanent CERN Zenodo Benchmark: <a href="https://doi.org/10.5281/zenodo.24435851" target="_blank" rel="noopener noreferrer" className="text-[#c5a880] underline">10.5281/zenodo.24435851</a> (Audited 435ms P50 Latency).</div>
+            <div>[2] Permanent CERN Zenodo Benchmark: <a href="https://doi.org/10.5281/zenodo.25707755" target="_blank" rel="noopener noreferrer" className="text-[#c5a880] underline">10.5281/zenodo.25707755</a> (Audited 435ms P50 Latency).</div>
             <div>[3] Ministry of Electronics and Information Technology (MeitY): Digital Personal Data Protection Act 2023 (DPDP Act).</div>
             <div>[4] Princeton &amp; IIT Delhi GEO Benchmark (KDD 2024, arXiv:2311.09735).</div>
           </div>

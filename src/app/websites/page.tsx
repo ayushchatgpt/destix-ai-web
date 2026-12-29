@@ -13,63 +13,63 @@ export default function WebsitesPage() {
   const projects = [
     {
       num: "01",
-      title: "Premier UAE Luxury Real Estate Advisory — UAE Luxury Real Estate Advisory",
-      location: "Dubai, UAE • Serving Private Investors, HNW Families & Institutions",
-      category: "Bespoke Capital Advisory Architecture & Inbound Voice Acquisition",
-      desc: "Architectural digital presence and high-intent acquisition infrastructure engineered for Premier UAE Luxury Real Estate Advisory. Built for strategic capital allocation across prime UAE developments (Palm Jebel Ali, Dubai Hills, and beachfront penthouses). Integrates multilingual investor qualification, automated WhatsApp portfolio briefings, and a sub-45s telephony bridge connecting global private wealth offices directly to senior advisors.",
+      title: "ACP Dubai — Luxury Real Estate Capital Advisory (Live Build)",
+      location: "Dubai, UAE • Serving Private Investors & Institutions",
+      category: "Next.js App Router Flagship & Investor Routing",
+      desc: "Live production website engineered at acpdubai.com for Dubai off-plan real estate capital advisory—pairing Swiss editorial typography, fast SSR mobile performance, curated development dossiers, and multilingual investor lead routing to senior advisors.",
       stats: [
-        { label: "Deal Pipeline Qualified", val: "AED 85M+" },
-        { label: "Consultation Show-Rate", val: "3.2x" },
-        { label: "Average Dwell Time", val: "4.8 mins" },
+        { label: "Live Domain", val: "acpdubai.com" },
+        { label: "Architecture", val: "Next.js SSR" },
+        { label: "Core Web Vitals", val: "Sub-1.2s LCP" },
       ],
-      tags: ["Dubai Real Estate", "Private Wealth Advisory", "Multilingual Inbound", "Bespoke Digital Storefront"],
-      url: "https://ayush.company/case-studies",
-      domain: "Protected Under Mutual NDA",
+      tags: ["Next.js App Router", "Dubai Real Estate", "Investor Routing", "Technical AEO"],
+      url: "https://acpdubai.com",
+      domain: "acpdubai.com",
     },
     {
       num: "02",
-      title: "Luxury Editorial Brand Platform — Architectural & Spatial Design Practice (Client Under NDA)",
-      location: "Delhi NCR & Remote Global",
-      category: "Swiss Editorial Typography & High-Trust Credibility",
-      desc: "Category-defining digital portfolio built with tight typography grids, smooth scroll physics, and sub-second page transitions. Engineered to command high-ticket client authority and eliminate proposal price resistance.",
+      title: "Birch Stays — Boutique Hospitality Direct Bookings (Live Build)",
+      location: "India • Curated Estates & Hospitality",
+      category: "Direct Reservation Platform & Conversion UI",
+      desc: "Live direct-reservation storefront built at birchstays.com to showcase curated stays cleanly, load rapidly on 4G/5G mobile devices, and route guest enquiries directly to hospitality teams without heavy aggregator commission leakage.",
       stats: [
-        { label: "PageSpeed Score", val: "99/100" },
-        { label: "Cumulative Layout Shift", val: "0.00" },
-        { label: "Inbound Contract Size", val: "+240%" },
+        { label: "Live Domain", val: "birchstays.com" },
+        { label: "Booking Path", val: "Direct Funnel" },
+        { label: "Layout Stability", val: "0.00 CLS" },
       ],
-      tags: ["Swiss Typography", "Kinetic Motion", "Tailwind CSS", "Editorial Layout"],
-      url: "https://ayush.company/case-studies",
-      domain: "Protected Under Mutual NDA",
+      tags: ["Next.js SSR", "Direct Reservations", "Mobile Conversion", "WhatsApp Handoff"],
+      url: "https://birchstays.com",
+      domain: "birchstays.com",
     },
     {
       num: "03",
-      title: "Spatial 3D Interactive Launch Platform (Client Under NDA)",
-      location: "International Technology Studio",
-      category: "Three.js WebGL Spatial Product Launch & Shaders",
-      desc: "Immersive spatial WebGL interactive experience built for an international product unveiling. Featuring full 60 FPS Three.js viewport rendering, custom GLSL noise shaders, ambient spatial audio, and fluid micro-interactions.",
+      title: "Ayana Woods — Retreat & Mobile WhatsApp Capture (Live Build)",
+      location: "India • Boutique Retreats & Eco-Luxury",
+      category: "Visual Editorial Web Build & WhatsApp Lead Capture",
+      desc: "Live web experience at ayanawoods.com built with mobile-first editorial pacing and direct WhatsApp booking handoff so weekend retreat visitors move from discovery to confirmed conversation in seconds.",
       stats: [
-        { label: "Dwell Time Lift", val: "+340%" },
-        { label: "WebGL FPS", val: "60 FPS" },
-        { label: "Lead Capture Lift", val: "4.8x" },
+        { label: "Live Domain", val: "ayanawoods.com" },
+        { label: "Lead Capture", val: "WhatsApp Flow" },
+        { label: "Code Ownership", val: "100% Client IP" },
       ],
-      tags: ["Three.js WebGL", "GLSL Shaders", "Spatial Motion", "Interactive 3D"],
-      url: "https://ayush.company/case-studies",
-      domain: "Protected Under Mutual NDA",
+      tags: ["Custom Frontend", "Mobile-First UI", "WhatsApp Capture", "Clean Markup"],
+      url: "https://ayanawoods.com",
+      domain: "ayanawoods.com",
     },
     {
       num: "04",
-      title: "Boutique Luxury Hospitality & Private Villa Landmarks (Client Under NDA)",
-      location: "Goa, Alibaug & London Global Desk",
-      category: "High-Ticket Digital Hospitality & 24/7 Multilingual Voice Concierge",
-      desc: "Sovereign digital platform fusing cinematic architectural aesthetics (benchmarked against The Boundary & The Well CG) with an autonomous multilingual voice concierge. International guests and private retreat organizers are qualified for dates, party size, and bespoke amenities 24/7 across time zones.",
+      title: "Enterprise Real Estate & 3D WebGL Spatial Builds (NDA Casefiles)",
+      location: "Delhi NCR, Dubai & Global",
+      category: "Three.js WebGL + n8n + Voice Concierge Systems",
+      desc: "Private enterprise builds combining custom Next.js storefronts, 60 FPS Three.js WebGL spatial walkthroughs, bidirectional CRM synchronization, and sub-500ms multilingual voice qualification.",
       stats: [
-        { label: "After-Hours Booking", val: "+48%" },
-        { label: "Inquiry Response SLA", val: "< 30s" },
-        { label: "Direct Booking Lift", val: "+62%" },
+        { label: "Pipeline Impact", val: "AED 85M+" },
+        { label: "WebGL Target", val: "60 FPS" },
+        { label: "Response SLA", val: "< 45s Dial" },
       ],
-      tags: ["Luxury Hospitality", "Multilingual Voice", "Make.com Engine", "High-Ticket UI"],
-      url: "https://ayush.company/case-studies",
-      domain: "Protected Under Mutual NDA • Private Estate Collection",
+      tags: ["Three.js WebGL", "CRM Integration", "AI Voice Bridge", "Private VPC"],
+      url: "/case-studies",
+      domain: "Explore Full Case Studies",
     },
   ];
 
@@ -83,25 +83,40 @@ export default function WebsitesPage() {
           <div className="max-w-3xl">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#EDE8DC] border border-[#E2DDD1] text-[11px] font-['JetBrains_Mono'] tracking-[0.2em] text-[#55514B] mb-6">
               <span className="w-1.5 h-1.5 rounded-full bg-[#B88746] animate-beacon" />
-              3D WEBGL &amp; DIGITAL ARCHITECTURE
+              AI WEB AGENCY &amp; NEXT.JS ARCHITECTURE
             </div>
 
             <h1 className="font-['Instrument_Serif'] text-5xl sm:text-7xl md:text-8xl leading-[0.96] text-[#181614] mb-8">
-              Digital architectures that command{" "}
-              <span className="italic text-[#B88746]">high-ticket authority.</span>
+              AI Web Engineering that earns{" "}
+              <span className="italic text-[#B88746]">the next enquiry.</span>
             </h1>
 
-            <p className="text-base sm:text-xl text-[#55514B] leading-relaxed mb-10 font-normal">
-              Generic WordPress themes destroy buyer trust for ₹2.5 Cr+ luxury developments and elite practices. DestiX AI engineers bespoke Next.js and Three.js platforms that out-convert standard templates by 300%.
+            <p className="text-base sm:text-xl text-[#55514B] leading-relaxed mb-8 font-normal">
+              Template WordPress sites go slow after a few plugins and leak ad clicks. DestiX AI engineers static-first Next.js websites (from ₹50,000 / $1,000), interactive Three.js 3D experiences, embedded WhatsApp &amp; AI chat capture, and CRM webhooks—with full source code ownership.
             </p>
 
-            <button
-              onClick={() => setBookingOpen(true)}
-              className="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-[#181614] hover:bg-[#B88746] text-[#F6F4EE] font-semibold text-sm tracking-tight transition-all duration-300 shadow-sm"
-            >
-              <span>Commission a Digital Storefront</span>
-              <ArrowUpRight className="w-4 h-4 text-[#F6F4EE]" />
-            </button>
+            <div className="flex flex-wrap items-center gap-3">
+              <button
+                onClick={() => setBookingOpen(true)}
+                className="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-[#181614] hover:bg-[#B88746] text-[#F6F4EE] font-semibold text-sm tracking-tight transition-all duration-300 shadow-sm cursor-pointer"
+              >
+                <span>Commission a Website Build</span>
+                <ArrowUpRight className="w-4 h-4 text-[#F6F4EE]" />
+              </button>
+              <Link
+                href="/ai-web-agency-delhi"
+                className="inline-flex items-center justify-center gap-2 px-6 py-4 rounded-full bg-white border border-[#E2DDD1] hover:border-[#B88746] text-[#181614] text-sm font-semibold transition-colors"
+              >
+                <span>Delhi NCR AI Web Agency</span>
+                <ArrowUpRight className="w-4 h-4 text-[#B88746]" />
+              </Link>
+              <Link
+                href="/services/software-development"
+                className="inline-flex items-center justify-center gap-2 px-6 py-4 rounded-full bg-transparent hover:bg-black/5 text-[#55514B] hover:text-[#181614] text-sm font-semibold transition-colors"
+              >
+                <span>Custom AI Software &rarr;</span>
+              </Link>
+            </div>
           </div>
         </div>
       </section>

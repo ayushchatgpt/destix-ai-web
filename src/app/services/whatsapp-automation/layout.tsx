@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "WhatsApp Automation & CRM AI Integration | DestiX AI",
   description:
-    "Enterprise WhatsApp Business API automation integrated with AI voice agents. Automated post-call brochures, instant appointment confirmations, and bi-directional CRM syncing for high-ticket businesses.",
+    "Enterprise WhatsApp Business API automation integrated with AI voice agents. Automated post-call brochures, instant appointment confirmations, and.",
   keywords: [
     "WhatsApp automation Delhi",
     "WhatsApp AI bot India",

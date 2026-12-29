@@ -24,10 +24,11 @@ export function Header({ onOpenBooking }: HeaderProps) {
   }, []);
 
   const navLinks = [
-    { name: "Voice Agents", href: "/voice-agents", isPill: false },
+    { name: "Services", href: "/services", isPill: false },
     { name: "AI Automation", href: "/operating-system", isPill: false },
+    { name: "Websites", href: "/websites", isPill: false },
+    { name: "Voice Agents", href: "/voice-agents", isPill: false },
     { name: "Locations", href: "/locations", isPill: false },
-    { name: "Case Studies", href: "/case-studies", isPill: false },
     { name: "AEO & GEO", href: "/aeo", isPill: true },
     { name: "Pricing", href: "/pricing", isPill: false },
     { name: "Guides", href: "/guides", isPill: false },
@@ -44,11 +45,11 @@ export function Header({ onOpenBooking }: HeaderProps) {
               href="/research/2026-enterprise-ai-telephony-benchmark"
               className="truncate hover:text-[#F6EFE2] transition-colors"
             >
-              <span className="text-[#F6EFE2] font-semibold">435ms P50 Audited</span>{" "}
-              <span className="text-[#A89F93]">(CERN Zenodo &middot; 524k Calls)</span>
+              <span className="text-[#F6EFE2] font-semibold">435ms P50 Benchmark</span>{" "}
+              <span className="text-[#A89F93]">(CERN Zenodo v2.0.0)</span>
               <span className="hidden md:inline text-[#A89F93]">
                 {" "}
-                &middot; Open-Source GitHub Benchmark &middot; 100% Private VPC
+                &middot; n8n Automation &middot; Next.js Websites &middot; Private VPC
               </span>
             </Link>
           </div>
@@ -92,7 +93,7 @@ export function Header({ onOpenBooking }: HeaderProps) {
           </Link>
 
           {/* Center Widely Tracked Single-Row Navigation */}
-          <div className="hidden lg:flex items-center gap-4 xl:gap-6 text-[11px] xl:text-[12px] font-['JetBrains_Mono'] uppercase tracking-[0.07em] text-[#55514B]">
+          <div className="hidden lg:flex items-center gap-3.5 xl:gap-5 text-[11px] xl:text-[12px] font-['JetBrains_Mono'] uppercase tracking-[0.06em] text-[#55514B]">
             {navLinks.map((link) => {
               const isActive = pathname === link.href;
               if (link.isPill) {

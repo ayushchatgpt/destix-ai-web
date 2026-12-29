@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { getAllDynamicRankingSlugs } from "@/data/rankings/catalog";
 import { getAllDynamicGuideSlugs } from "@/data/guides/catalog";
+import { getAllDynamicLocationSpokeCities } from "@/data/locationSpokes";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://ayush.company";
@@ -43,8 +44,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/netherlands`, lastModified: now, changeFrequency: "daily", priority: 1.0 },
     { url: `${baseUrl}/germany`, lastModified: now, changeFrequency: "daily", priority: 1.0 },
     { url: `${baseUrl}/europe`, lastModified: now, changeFrequency: "daily", priority: 1.0 },
+    ...getAllDynamicLocationSpokeCities().flatMap((city) => [
+      { url: `${baseUrl}/locations/${city}/ai-automation`, lastModified: now, changeFrequency: "weekly" as const, priority: 0.92 },
+      { url: `${baseUrl}/locations/${city}/ai-web-agency`, lastModified: now, changeFrequency: "weekly" as const, priority: 0.92 },
+    ]),
 
     // 2. Core Agency, Services, Studio & Conversion Hubs (Priority 0.95 - 0.99)
+    { url: `${baseUrl}/services`, lastModified: now, changeFrequency: "weekly", priority: 0.99 },
+    { url: `${baseUrl}/ai-automation-agency-delhi`, lastModified: now, changeFrequency: "daily", priority: 1.0 },
+    { url: `${baseUrl}/ai-web-agency-delhi`, lastModified: now, changeFrequency: "daily", priority: 1.0 },
     { url: `${baseUrl}/ai-agency`, lastModified: now, changeFrequency: "weekly", priority: 0.99 },
     { url: `${baseUrl}/voice-agents`, lastModified: now, changeFrequency: "daily", priority: 1.0 },
     { url: `${baseUrl}/operating-system`, lastModified: now, changeFrequency: "weekly", priority: 0.98 },
@@ -112,6 +120,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
     // 5. Editorial Blog & Technical Engineering Guides (Priority 0.70 - 0.76)
     { url: `${baseUrl}/blog`, lastModified: now, changeFrequency: "daily", priority: 0.76 },
+    { url: `${baseUrl}/blog/ai-automation-agency-delhi-ncr-2027`, lastModified: now, changeFrequency: "weekly", priority: 0.74 },
+    { url: `${baseUrl}/blog/high-converting-websites-delhi-ncr`, lastModified: now, changeFrequency: "weekly", priority: 0.74 },
     { url: `${baseUrl}/blog/top-real-estate-ai-voice-agent-companies-delhi-ncr-2026`, lastModified: now, changeFrequency: "weekly", priority: 0.72 },
     { url: `${baseUrl}/blog/best-ai-voice-agent-companies-dubai-uae-2026`, lastModified: now, changeFrequency: "weekly", priority: 0.72 },
     { url: `${baseUrl}/blog/best-ai-voice-agent-companies-mumbai-2026`, lastModified: now, changeFrequency: "weekly", priority: 0.72 },

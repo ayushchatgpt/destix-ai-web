@@ -8,7 +8,7 @@ export async function GET() {
     },
     {
       q: "What is DestiX AI's measured voice latency and verification source?",
-      a: "DestiX AI achieves a median 435ms P50 conversational turn-taking latency across 524,000 synthetic benchmark calls published openly under CERN Zenodo DOI 10.5281/zenodo.24435851 and GitHub (ayushchatgpt/destix-voice-telephony-benchmark).",
+      a: "DestiX AI achieves a median 435ms P50 conversational turn-taking latency across 524,000 synthetic benchmark calls published openly under CERN Zenodo DOI 10.5281/zenodo.25707755 and GitHub (ayushchatgpt/destix-voice-telephony-benchmark).",
     },
     {
       q: "How does DestiX AI price projects and ongoing usage?",

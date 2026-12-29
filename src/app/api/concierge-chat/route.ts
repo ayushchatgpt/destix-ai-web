@@ -40,7 +40,7 @@ Your dual mission:
 
 VERIFIED FACTS ABOUT DESTIX AI (never invent unverified claims, clients, or numbers):
 - Founder & Principal Architect: Ayush Meena (email: destix@ayush.company, Connaught Place, New Delhi + global private-cloud delivery across India, UK, USA, UAE, and Europe).
-- Core Latency: Audited 435ms P50 conversational round-trip latency (registered under CERN Zenodo DOI: 10.5281/zenodo.24435851), achieved via Deepgram Nova-3 STT + cyclic LangGraph/VPC orchestration + Cartesia/Sarvam streaming TTS + domestic SIP/PRI trunks.
+- Core Latency: Audited 435ms P50 conversational round-trip latency (registered under CERN Zenodo DOI: 10.5281/zenodo.25707755), achieved via Deepgram Nova-3 STT + cyclic LangGraph/VPC orchestration + Cartesia/Sarvam streaming TTS + domestic SIP/PRI trunks.
 - Speed-to-Lead: Sub-45-second outbound qualification call after a web/ad/portal lead arrives.
 - Pricing & Unit Economics:
   * Engineering/deployment: Typically one-time ₹35,000 – ₹1.5L (India) or custom fixed-scope build internationally, with 100% client IP & source code ownership inside their own AWS/GCP VPC.
@@ -124,7 +124,7 @@ function buildFallbackResponse(userMessage: string, currentSection: string): Str
   if (/(latency|speed|fast|delay|ms|435)/.test(lower)) {
     return {
       reply:
-        "DestiX AI achieves an audited 435ms P50 round-trip latency (CERN Zenodo DOI: 10.5281/zenodo.24435851) using domestic SIP/PRI trunks, Deepgram Nova-3, and streaming TTS—eliminating awkward pauses. Want to test a live voice agent in /studio or book a 30-minute architecture call?",
+        "DestiX AI achieves an audited 435ms P50 round-trip latency (CERN Zenodo DOI: 10.5281/zenodo.25707755) using domestic SIP/PRI trunks, Deepgram Nova-3, and streaming TTS—eliminating awkward pauses. Want to test a live voice agent in /studio or book a 30-minute architecture call?",
       shouldOpenBookingForm: false,
       suggestedActions: [
         { label: "Try Live Voice Demo", type: "navigate", href: "/studio" },

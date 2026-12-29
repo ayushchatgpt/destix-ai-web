@@ -4,7 +4,7 @@ import JsonLdGraph, { DESTIX_GLOBAL_AREA_SERVED } from "@/components/seo/JsonLdG
 export const metadata: Metadata = {
   title: "AI Voice Agents | Sub-500ms Autonomous Telephony | DestiX AI",
   description:
-    "Deploy enterprise AI voice agents with audited 435ms P50 latency, direct WebRTC & SIP/PRI telephony across India, UK, US, UAE & EU, multilingual code-switching, and 14-field CRM extraction. Test live in /studio or call Rhea.",
+    "Deploy enterprise AI voice agents with audited 435ms P50 latency, direct WebRTC & SIP/PRI telephony across India, UK, US, UAE & EU, multilingual.",
   keywords: [
     "ai voice agents",
     "ai voice agent agency",
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
 const VOICE_FAQS = [
   {
     q: "How does DestiX AI achieve 435ms P50 voice agent latency?",
-    a: "We bypass slow multi-tenant SaaS wrappers by streaming Silero VAD (120ms) + WebRTC acoustic echo cancellation into Deepgram Nova-3 WebSockets (110ms), LPU token streaming (95ms TTFT), Cartesia Sonic audio synthesis (90ms), and Tier-1 domestic SIP interconnects (20ms)—archived under CERN Zenodo DOI 10.5281/zenodo.24435851.",
+    a: "We bypass slow multi-tenant SaaS wrappers by streaming Silero VAD (120ms) + WebRTC acoustic echo cancellation into Deepgram Nova-3 WebSockets (110ms), LPU token streaming (95ms TTFT), Cartesia Sonic audio synthesis (90ms), and Tier-1 domestic SIP interconnects (20ms)—archived under CERN Zenodo DOI 10.5281/zenodo.25707755.",
   },
   {
     q: "Which Indian and international languages do your voice agents support?",

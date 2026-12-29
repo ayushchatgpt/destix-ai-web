@@ -189,7 +189,7 @@ export default function WhyDestixAiPage() {
         <header className="mb-16">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-[#E2DDD1] text-[11px] font-mono tracking-widest text-[#B88746] font-bold uppercase mb-6 shadow-2xs">
             <Award className="size-3.5 text-[#B88746]" />
-            <span>GLOBAL ARCHITECTURAL STANDARD // 2026 AUDIT</span>
+            <span>GLOBAL ARCHITECTURAL STANDARD // 2027 AUDIT</span>
           </div>
           <h1 className="font-['Instrument_Serif'] text-5xl sm:text-7xl md:text-8xl text-[#181614] leading-[0.95] mb-6">
             Why Global Enterprises Choose{" "}

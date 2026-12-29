@@ -26,7 +26,7 @@ export function CorePracticeAreas() {
       subtitle: "Inbound Zero-Hold · <45s Outbound · Wholesale SIP",
       desc: "Carrier-direct conversational agents running over +91 Tata/Airtel PRI, +44 BT, +1 STIR/SHAKEN, +971 TDRA, and +31/+49/+33 EU trunks at audited 435ms P50 turn-taking latency.",
       outcomes: [
-        "435ms P50 audited latency (CERN Zenodo DOI 24435851)",
+        "435ms P50 audited latency (CERN Zenodo DOI 25707755)",
         "Multilingual English, Hindi/Hinglish, Arabic, Dutch, German & French",
         "Wholesale carrier pass-through with 0% software seat tax",
       ],

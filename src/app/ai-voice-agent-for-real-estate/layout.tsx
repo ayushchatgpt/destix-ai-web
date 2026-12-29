@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "DestiX AI | AI Voice Agent for Real Estate & Lead Calling Automation",
+  title: "Real Estate AI Voice Agents & CRM Sync | DestiX AI",
   description:
-    "Autonomous AI voice agents for real estate developers and brokers. Qualify 99acres, MagicBricks, and Meta ad leads in 30 seconds, screen buyer budgets (3BHK/4BHK/Penthouse), and book site visits 24/7.",
+    "Autonomous AI voice agents for real estate developers and brokers. Qualify 99acres, MagicBricks, and Meta ad leads in 30 seconds, screen buyer budgets.",
   keywords: [
     "ai voice agent for real estate",
     "ai for real estate business",

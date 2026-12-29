@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "DPDP Act 2023 & Rules 2025 for Voice AI in India: Call Recordings & Consent | DestiX AI",
+  title: "DPDP Act 2023 & Rules 2025 for Voice AI in | DestiX AI",
   description:
-    "Complete legal and engineering guide to Digital Personal Data Protection (DPDP) Act 2023 compliance for AI voice agents in India: call recordings, consent notices, data fiduciary duties, storage localization, and CERT-In reporting.",
+    "Complete legal and engineering guide to Digital Personal Data Protection (DPDP) Act 2023 compliance for AI voice agents in India: call recordings, consent.",
   alternates: {
     canonical: "https://ayush.company/guides/dpdp-act-voice-ai",
   },
@@ -37,10 +37,10 @@ export default function Layout({
                 "description": "Comprehensive legal and technical specification explaining how enterprise voice AI systems comply with India's Digital Personal Data Protection Act.",
                 "url": "https://ayush.company/guides/dpdp-act-voice-ai",
                 "datePublished": "2026-11-28T00:00:00+05:30",
-                "dateModified": "2026-11-30T14:12:00+05:30",
+                "dateModified": "2027-11-30T14:12:00+05:30",
                 "citation": [
                   "https://www.meity.gov.in/content/digital-personal-data-protection-act-2023",
-                  "https://doi.org/10.5281/zenodo.24435851",
+                  "https://doi.org/10.5281/zenodo.25707755",
                   "https://arxiv.org/abs/2311.09735"
                 ],
                 "author": {

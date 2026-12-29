@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Real Estate Automation & AI Voice Telephony | DestiX AI",
   description:
-    "End-to-end real estate automation by DestiX AI. Sub-45-second speed to lead from Meta/Google ads and 99acres, autonomous budget qualification, automated site visit booking, and instant WhatsApp brochures.",
+    "End-to-end real estate automation by DestiX AI. Sub-45-second speed to lead from Meta/Google ads and 99acres, autonomous budget qualification, automated.",
   keywords: [
     "real estate automation",
     "ai voice agent for real estate",

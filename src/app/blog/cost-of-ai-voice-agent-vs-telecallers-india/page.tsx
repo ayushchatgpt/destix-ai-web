@@ -64,12 +64,12 @@ export default function CostVsTelecallersPage() {
       <section className="pt-36 sm:pt-44 pb-16 max-w-4xl mx-auto px-5 sm:px-6">
         <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-[#E2DDD1] text-[11px] font-mono tracking-widest text-[#B88746] mb-6 shadow-xs">
           <Calculator className="size-3.5 text-[#B88746]" />
-          <span>FINANCIAL AUDIT &bull; UNIT ECONOMICS 2026</span>
+          <span>FINANCIAL AUDIT &bull; UNIT ECONOMICS 2027</span>
         </div>
 
         <h1 className="font-['Instrument_Serif'] text-4xl sm:text-6xl md:text-7xl text-[#181614] leading-[0.98] mb-6">
           Cost of AI Voice Agent vs. Human Telecallers in India{" "}
-          <span className="italic text-[#B88746]">(2026 ROI Breakdown).</span>
+          <span className="italic text-[#B88746]">(2027 ROI Breakdown).</span>
         </h1>
 
         <p className="text-base sm:text-lg text-[#55514B] font-['Plus_Jakarta_Sans'] leading-relaxed mb-8">

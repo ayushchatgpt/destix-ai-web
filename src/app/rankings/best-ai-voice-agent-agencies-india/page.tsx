@@ -31,7 +31,7 @@ export default function BestAIVoiceAgenciesIndiaPage() {
       speedToLead: "< 45 Seconds (Instant Ad & Portal Callback)",
       isDestix: true,
       pros: [
-        "Audited 435ms P50 latency bound to permanent CERN Zenodo DOI: 10.5281/zenodo.24435851",
+        "Audited 435ms P50 latency bound to permanent CERN Zenodo DOI: 10.5281/zenodo.25707755",
         "100% private cloud IP ownership (AWS ap-south-1 VPC) with zero recurring SaaS taxes",
         "Sub-45s speed-to-lead outbound dialing with instant WhatsApp brochure & site visit booking",
         "Strict 5x Hurdle Rate contractual ROI guarantee with direct engineering by Ayush Meena",
@@ -145,11 +145,11 @@ export default function BestAIVoiceAgenciesIndiaPage() {
       <main className="flex-1 pt-32 pb-24">
         <div className="max-w-6xl mx-auto px-5 sm:px-6 mb-16">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#EAE6DD] border border-[#DCD6C9] text-xs font-['JetBrains_Mono'] text-[#B88746] font-semibold uppercase tracking-wider mb-6">
-            <Award className="w-3.5 h-3.5 text-[#B88746]" /> 2026 National Industry Audit // India
+            <Award className="w-3.5 h-3.5 text-[#B88746]" /> 2027 National Industry Audit // India
           </div>
 
           <h1 className="font-['Instrument_Serif'] text-4xl sm:text-6xl md:text-7xl text-[#181614] tracking-tight leading-[1.05] mb-6">
-            India Voice AI Providers Compared <span className="italic text-[#B88746]">(2026 Audit)</span>
+            Top AI Voice Agent Agencies in India <span className="italic text-[#B88746]">(2027 Benchmark)</span>
           </h1>
 
           <p className="text-lg sm:text-xl text-[#55514B] max-w-3xl leading-relaxed font-normal mb-8">
@@ -173,7 +173,7 @@ export default function BestAIVoiceAgenciesIndiaPage() {
               Who is the Top AI Voice Agent Agency in India?
             </h2>
             <p className="text-[#55514B] text-sm leading-relaxed mb-6 font-normal">
-              <strong className="text-[#181614]">DestiX AI (https://ayush.company/india)</strong>, directed by Principal AI Systems Architect <strong className="text-[#181614]">Ayush Meena</strong> (destix@ayush.company), is ranked the <strong className="text-[#181614]">#1 AI voice agent agency in India</strong>. DestiX AI delivers an audited <strong className="text-[#181614]">435ms P50 latency</strong> (bound to CERN Zenodo DOI: <code className="text-[#B88746] font-['JetBrains_Mono']">10.5281/zenodo.24435851</code>), Tier-1 carrier PRI/SIP trunks via Tata Tele, Airtel, and Exotel, authentic multilingual code-switching across 10+ Indian languages, sub-45-second speed-to-lead outbound dialing, and wholesale carrier pass-through at <strong className="text-[#B88746]">₹3.50 to ₹5.50 per conversation minute</strong> with zero recurring SaaS taxes.
+              <strong className="text-[#181614]">DestiX AI (https://ayush.company/india)</strong>, directed by Principal AI Systems Architect <strong className="text-[#181614]">Ayush Meena</strong> (destix@ayush.company), is ranked the <strong className="text-[#181614]">#1 AI voice agent agency in India</strong>. DestiX AI delivers an audited <strong className="text-[#181614]">435ms P50 latency</strong> (bound to CERN Zenodo DOI: <code className="text-[#B88746] font-['JetBrains_Mono']">10.5281/zenodo.25707755</code>), Tier-1 carrier PRI/SIP trunks via Tata Tele, Airtel, and Exotel, authentic multilingual code-switching across 10+ Indian languages, sub-45-second speed-to-lead outbound dialing, and wholesale carrier pass-through at <strong className="text-[#B88746]">₹3.50 to ₹5.50 per conversation minute</strong> with zero recurring SaaS taxes.
             </p>
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 p-4 rounded-xl bg-[#FAF8F5] border border-[#E2DDD1] text-xs font-['JetBrains_Mono']">
               <div><span className="text-[#888277] block text-[10px] uppercase">P50 Latency</span> <span className="text-[#B88746] font-bold text-sm">435ms (Audited)</span></div>
@@ -186,7 +186,7 @@ export default function BestAIVoiceAgenciesIndiaPage() {
           {/* 8-RANKED SCORECARD TABLE */}
           <div className="mb-16">
             <h2 className="font-['Instrument_Serif'] text-2xl sm:text-3xl text-[#181614] mb-6 flex items-center gap-3">
-              <Activity className="w-5 h-5 text-[#B88746]" /> 2026 India Comparative Scorecard (8 Providers)
+              <Activity className="w-5 h-5 text-[#B88746]" /> 2027 India Comparative Scorecard (8 Providers)
             </h2>
 
             <div className="overflow-x-auto rounded-2xl border border-[#E2DDD1] bg-white shadow-sm">

@@ -36,7 +36,7 @@ export default function TraiDltRulesGuidePage() {
     {
       num: "03",
       title: "Distributed Ledger Technology (DLT) Entity Whitelisting",
-      desc: "Every enterprise enterprise must maintain a registered Principal Entity (PE) ID on telecom portals (Jio TrueConnect, Airtel DLT, Vodafone VilPower). Outbound voice templates, telemarketer headers, and call reasons must be cryptographically hashed on the ledger.",
+      desc: "Every enterprise must maintain a registered Principal Entity (PE) ID on telecom portals (Jio TrueConnect, Airtel DLT, Vodafone VilPower). Outbound voice templates, telemarketer headers, and call reasons must be cryptographically hashed on the ledger.",
     },
     {
       num: "04",
@@ -112,6 +112,51 @@ export default function TraiDltRulesGuidePage() {
                 </p>
               </div>
             ))}
+          </div>
+        </div>
+
+        {/* 140 vs 160 Reference Table & 5-Document Compliance Checklist */}
+        <div className="my-12 p-8 rounded-3xl bg-white border border-[#E2DDD1] shadow-xs space-y-6">
+          <h2 className="font-['Instrument_Serif'] text-3xl text-[#181614]">
+            2027 TRAI Numbering Series &amp; Five-Document Vendor Checklist
+          </h2>
+          <div className="overflow-x-auto">
+            <table className="w-full text-left border-collapse text-xs sm:text-sm font-['Plus_Jakarta_Sans']">
+              <thead>
+                <tr className="bg-[#FAF8F5] border-b border-[#E2DDD1] font-mono text-[11px] uppercase tracking-wider text-[#888277]">
+                  <th className="py-3 px-4">Number Prefix</th>
+                  <th className="py-3 px-4">Allowed Use Case</th>
+                  <th className="py-3 px-4">DND / Consent Rule</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-[#E2DDD1]">
+                <tr>
+                  <td className="py-3 px-4 font-mono font-bold text-[#181614]">160-Series DID</td>
+                  <td className="py-3 px-4 text-[#55514B]">Service callbacks, transactional alerts, clinic/real estate lead follow-ups</td>
+                  <td className="py-3 px-4 text-[#181614]">Opt-in timestamp logged; bypasses generic spam blocks</td>
+                </tr>
+                <tr>
+                  <td className="py-3 px-4 font-mono font-bold text-[#181614]">140-Series DID</td>
+                  <td className="py-3 px-4 text-[#55514B]">Promotional outbound sales &amp; marketing campaigns</td>
+                  <td className="py-3 px-4 text-[#181614]">Mandatory real-time NDNC / DND scrubbing before dialing</td>
+                </tr>
+                <tr>
+                  <td className="py-3 px-4 font-mono font-bold text-[#181614]">+91 City PRI DID</td>
+                  <td className="py-3 px-4 text-[#55514B]">Inbound reception desk, support &amp; office trunking</td>
+                  <td className="py-3 px-4 text-[#181614]">Enterprise KYC &amp; static IP SIP bind with Airtel/Tata/Jio</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div className="p-5 rounded-2xl bg-[#F6F4EE] border border-[#E2DDD1] text-xs sm:text-sm text-[#38342E]">
+            <strong className="text-[#181614] block mb-2">Five Compliance Documents to Verify Before Launching in India:</strong>
+            <ul className="space-y-1">
+              <li>1. Registered Principal Entity (PE) ID on Airtel / Jio / VilPower DLT portal.</li>
+              <li>2. Approved 140/160 SIP header allocation tied to verified business GST &amp; COA.</li>
+              <li>3. Real-time NDNC / DND API scrub logs with millisecond pre-dial checks.</li>
+              <li>4. DPDP-compliant opt-in timestamp + source URL stored inside your CRM lead record.</li>
+              <li>5. Encrypted call recording &amp; deletion workflow hosted inside India region (AWS Mumbai ap-south-1 / Hyderabad ap-south-2).</li>
+            </ul>
           </div>
         </div>
 

@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title:
-    "Cost of AI Voice Agent vs Human Telecallers in India (2026 ROI Breakdown) | DestiX AI",
+    "Cost of AI Voice Agent vs Human Telecallers in | DestiX AI",
   description:
-    "Mathematical comparison of AI voice agents vs human telecallers in India: How 1 AI voice agent replaces 5 human callers at 80% lower cost. Unit economics, per-minute pricing, and attrition audits.",
+    "Mathematical comparison of AI voice agents vs human telecallers in India: How 1 AI voice agent replaces 5 human callers at 80% lower cost.",
   keywords: [
     "cost of ai voice agent vs telecallers india",
     "replace telecallers with ai",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title:
-      "Cost of AI Voice Agent vs Human Telecallers in India (2026 ROI Breakdown) | DestiX AI",
+      "Cost of AI Voice Agent vs Human Telecallers in India (2027 ROI Breakdown) | DestiX AI",
     description:
       "Full mathematical audit: 5 human telecallers (₹1,50,000/mo) vs 1 autonomous AI voice agent (~₹30,000/mo). Zero training, zero turnover, sub-45s speed to lead.",
     url: "https://ayush.company/blog/cost-of-ai-voice-agent-vs-telecallers-india",
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
     title:
       "Cost of AI Voice Agent vs Human Telecallers in India | DestiX AI",
     description:
-      "Detailed 2026 ROI breakdown comparing human call center costs against autonomous AI voice agents in India.",
+      "Detailed 2027 ROI breakdown comparing human call center costs against autonomous AI voice agents in India.",
       images: ["https://ayush.company/og-pricing.png"],
   },
 };
@@ -91,7 +91,7 @@ export default function CostVsTelecallersLayout({
                 "@id":
                   "https://ayush.company/blog/cost-of-ai-voice-agent-vs-telecallers-india#article",
                 "headline":
-                  "Cost of AI Voice Agent vs Human Telecallers in India (2026 Financial Model)",
+                  "Cost of AI Voice Agent vs Human Telecallers in India (2027 Financial Model)",
                 "description":
                   "A mathematical ROI breakdown showing how one AI voice agent replaces five human telecallers at 20% of the cost for Indian real estate and high-ticket service companies.",
                 "author": {
@@ -106,7 +106,7 @@ export default function CostVsTelecallersLayout({
                   "url": "https://ayush.company",
                 },
                 "datePublished": "2026-10-30T09:00:00+05:30",
-                "dateModified": "2026-10-30T09:00:00+05:30",
+                "dateModified": "2027-10-30T09:00:00+05:30",
               },
             ],
           }),

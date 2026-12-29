@@ -1,9 +1,9 @@
 ﻿import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "AI Automation & Voice Agent Agency in Hyderabad & Telangana | DestiX AI",
+  title: "AI Automation & Voice Agent Agency in Hyderabad | DestiX AI",
   description:
-    "Deploy enterprise autonomous AI voice agents in Hyderabad and Cyberabad with DestiX AI. Purpose-built for HITEC City & Gachibowli SaaS firms, Genome Valley pharma dispatch, and Jubilee Hills luxury real estate. Audited 435ms P50 latency, native Telugu/Hindi/English trilingual support, local +91 040 DIDs, and 100% compliant TRAI DLT 140/160 routing on Tata & Airtel PRI lines.",
+    "Deploy enterprise autonomous AI voice agents in Hyderabad and Cyberabad with DestiX AI. Purpose-built for HITEC City & Gachibowli SaaS firms, Genome.",
   alternates: {
     canonical: "https://ayush.company/hyderabad",
   },
@@ -52,7 +52,7 @@ export default function Layout({
                 "@type": "Service",
                 "@id": "https://ayush.company/hyderabad#service",
                 "name": "AI Voice Agents in Hyderabad & Telangana | DestiX AI",
-                "serviceType": "Autonomous AI Voice Telephony & Sovereign Conversational Telephony",
+                "serviceType": "Enterprise AI Workflow Automation, Next.js Web Engineering, CRM Sync & Conversational Voice Systems",
                 "url": "https://ayush.company/hyderabad",
                 "provider": {
                   "@type": "Organization",

@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Custom AI Agent Development for FinTech & Banking | DestiX AI",
+  title: "AI Agents for FinTech & Banking | DestiX AI",
   description:
-    "Autonomous conversational telephony and multi-agent workflows for FinTech scale-ups, wealth managers, and private banks in London, New York, Zurich, and Dubai. FCA, FINRA, and SOC 2 Type II compliant voice KYC, accredited investor qualification, and fraud triage.",
+    "Autonomous conversational telephony and multi-agent workflows for FinTech scale-ups, wealth managers, and private banks in London, New York, Zurich, and.",
   keywords: [
     "custom ai agent development fintech",
     "fintech ai voice agent",

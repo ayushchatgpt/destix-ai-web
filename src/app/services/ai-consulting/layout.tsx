@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Strategic AI Consulting & Enterprise Architecture | DestiX AI",
+  title: "Strategic AI Consulting & Enterprise | DestiX AI",
   description:
-    "Bespoke enterprise AI consulting led by Principal Systems Architect Ayush Meena. AI readiness audits, voice telephony roadmaps, private LLM deployment, and 5x Hurdle Rate ROI guarantees for leaders in New York, London, Dubai, and India.",
+    "Bespoke enterprise AI consulting led by Principal Systems Architect Ayush Meena. AI readiness audits, voice telephony roadmaps, private LLM deployment.",
   keywords: [
     "ai consulting agency",
     "enterprise ai consulting",

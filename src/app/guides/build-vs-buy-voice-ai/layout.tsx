@@ -1,14 +1,14 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Build vs. Buy Voice AI in 2026: In-House, SaaS Wrappers, or Sovereign Studio? | DestiX AI",
+  title: "Build vs. Buy Voice AI in 2027: In-House, SaaS | DestiX AI",
   description:
-    "Definitive engineering and economic guide for CTOs and VPs of Engineering: Comparing in-house WebRTC development (LiveKit/Pipecat), SaaS API wrappers (Vapi/Retell/Bland), and sovereign studio deployment (DestiX AI) on TCO, 435ms latency, compliance, and 100% IP ownership.",
+    "Definitive engineering and economic guide for CTOs and VPs of Engineering: Comparing in-house WebRTC development (LiveKit/Pipecat), SaaS API wrappers.",
   alternates: {
     canonical: "https://ayush.company/guides/build-vs-buy-voice-ai",
   },
   openGraph: {
-    title: "Build vs. Buy Voice AI in 2026: In-House, SaaS Wrappers, or Sovereign Studio? | DestiX AI",
+    title: "Build vs. Buy Voice AI in 2027: In-House, SaaS Wrappers, or Sovereign Studio? | DestiX AI",
     description:
       "CTO decision framework: Evaluating in-house WebRTC pipelines, SaaS wrapper markup taxes, and sovereign studio IP ownership across 3-year TCO simulations.",
     url: "https://ayush.company/guides/build-vs-buy-voice-ai",
@@ -33,13 +33,13 @@ export default function Layout({
               {
                 "@type": "TechArticle",
                 "@id": "https://ayush.company/guides/build-vs-buy-voice-ai#article",
-                "headline": "Build vs. Buy Voice AI in 2026: In-House Engineering, SaaS Wrappers, or Sovereign Studio Deployment?",
+                "headline": "Build vs. Buy Voice AI in 2027: In-House Engineering, SaaS Wrappers, or Sovereign Studio Deployment?",
                 "description": "Comprehensive architectural and economic specification comparing internal open-source WebRTC stacks, third-party SaaS voice APIs, and sovereign private-cloud deployments on 3-year TCO.",
                 "url": "https://ayush.company/guides/build-vs-buy-voice-ai",
                 "datePublished": "2026-11-28T00:00:00+05:30",
-                "dateModified": "2026-11-30T14:30:00+05:30",
+                "dateModified": "2027-11-30T14:30:00+05:30",
                 "citation": [
-                  "https://doi.org/10.5281/zenodo.24435851",
+                  "https://doi.org/10.5281/zenodo.25707755",
                   "https://www.itu.int/rec/T-REC-G.114",
                   "https://arxiv.org/abs/2311.09735"
                 ],

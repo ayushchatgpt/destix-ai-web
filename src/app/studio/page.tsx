@@ -61,8 +61,20 @@ function StudioContent() {
         />
       </div>
 
-      {/* SSR-Readable Voice Latency Methodology & Scenarios */}
-      <section className="border-t border-[#2D2824] bg-[#131210] py-16 px-5 sm:px-6">
+      <BookingModal isOpen={bookingOpen} onClose={() => setBookingOpen(false)} />
+    </div>
+  );
+}
+
+export default function StudioPage() {
+  return (
+    <>
+      <Suspense fallback={<div className="min-h-[80vh] bg-[#0C0A09]" />}>
+        <StudioContent />
+      </Suspense>
+
+      {/* SSR-Rendered Voice Studio Latency Methodology & Scenarios (outside Suspense so Googlebot/LLM crawlers always see H1 + full copy) */}
+      <section className="border-t border-[#2D2824] bg-[#131210] text-[#F6EFE2] py-16 px-5 sm:px-6 font-sans">
         <div className="max-w-6xl mx-auto">
           <div className="max-w-3xl mb-10">
             <span className="text-[11px] font-mono uppercase tracking-widest text-[#B88746] block mb-2">
@@ -72,11 +84,11 @@ function StudioContent() {
               DestiX AI Live Voice Demo Studio (2027 Production Engine)
             </h1>
             <p className="text-sm sm:text-base text-[#C5BDB1] leading-relaxed">
-              Audition DestiX AI&apos;s sub-500ms conversational voice agents directly in your browser over encrypted WebRTC audio. Each preset mirrors a live enterprise deployment across luxury real estate, private clinics, D2C order confirmation, and B2B reception—complete with sub-200ms barge-in interruption handling and multilingual code-switching.
+              Audition DestiX AI&apos;s sub-500ms conversational voice agents directly in your browser over encrypted WebRTC audio. Each preset mirrors a live enterprise deployment across luxury real estate, private clinics, D2C order confirmation, and B2B reception—complete with sub-200ms barge-in interruption handling and multilingual code-switching across English, Hindi, Hinglish, Marathi, Arabic, and French.
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-xs sm:text-sm text-[#A89F93]">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-xs sm:text-sm text-[#A89F93] mb-10">
             <div className="p-6 rounded-2xl bg-[#1A1815] border border-[#2D2824]">
               <h2 className="font-['Instrument_Serif'] text-2xl text-[#F6EFE2] mb-2">1. Real Estate Speed-to-Lead</h2>
               <p className="leading-relaxed">
@@ -86,28 +98,25 @@ function StudioContent() {
             <div className="p-6 rounded-2xl bg-[#1A1815] border border-[#2D2824]">
               <h2 className="font-['Instrument_Serif'] text-2xl text-[#F6EFE2] mb-2">2. Clinic &amp; Patient Triage</h2>
               <p className="leading-relaxed">
-                Answers inbound patient calls 24/7 with zero hold music, handles appointment rescheduling, backfills cancellations, and dispatches instant WhatsApp calendar passes.
+                Answers inbound patient calls 24/7 with zero hold music, handles appointment rescheduling, backfills cancellations, and dispatches instant WhatsApp calendar passes with 14-field CRM logging.
               </p>
             </div>
             <div className="p-6 rounded-2xl bg-[#1A1815] border border-[#2D2824]">
               <h2 className="font-['Instrument_Serif'] text-2xl text-[#F6EFE2] mb-2">3. 435ms P50 Telephony Physics</h2>
               <p className="leading-relaxed">
-                Measured across 524,000 synthetic calls (CERN Zenodo DOI 10.5281/zenodo.24435851), direct SIP/WebRTC streaming eliminates the 1,500ms+ wrapper lag common on third-party SaaS voice platforms.
+                Measured across 524,000 synthetic calls (CERN Zenodo DOI 10.5281/zenodo.25707755), direct SIP/WebRTC streaming eliminates the 1,500ms+ wrapper lag common on third-party SaaS voice platforms.
               </p>
             </div>
           </div>
+
+          <div className="flex flex-wrap gap-4 text-xs font-mono text-[#B88746]">
+            <a href="/delhi" className="hover:underline">Delhi NCR Deployment &rarr;</a>
+            <a href="/london" className="hover:underline">London &amp; UK Deployment &rarr;</a>
+            <a href="/pricing" className="hover:underline">Published Packages &amp; Carrier Rates &rarr;</a>
+            <a href="/call/rhea" className="hover:underline">Dedicated Rhea Advisor Call &rarr;</a>
+          </div>
         </div>
       </section>
-
-      <BookingModal isOpen={bookingOpen} onClose={() => setBookingOpen(false)} />
-    </div>
-  );
-}
-
-export default function StudioPage() {
-  return (
-    <Suspense fallback={<div className="min-h-screen bg-[#0C0A09]" />}>
-      <StudioContent />
-    </Suspense>
+    </>
   );
 }

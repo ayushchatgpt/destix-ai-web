@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Micro-Local AI Voice Agent Deployment Areas | DestiX AI",
   description:
-    "Explore hyper-local AI voice agent infrastructure nodes across Delhi NCR (Connaught Place, Cyber City Gurgaon, Golf Course Road, Sector 62 Noida, Aerocity, Greater Kailash) and global metropolitan financial corridors.",
+    "Explore hyper-local AI voice agent infrastructure nodes across Delhi NCR (Connaught Place, Cyber City Gurgaon, Golf Course Road, Sector 62 Noida.",
   keywords: [
     "AI voice agent areas",
     "Delhi NCR AI voice agent areas",

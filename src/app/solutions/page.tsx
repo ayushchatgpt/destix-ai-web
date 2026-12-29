@@ -1173,6 +1173,68 @@ export default function SolutionsDirectoryPage() {
             </Link>
           ))}
         </div>
+
+        {/* Complete Service Catalog, Vertical Landing Pages, Tools & Compliance */}
+        <div className="mt-20 pt-16 border-t border-[#E2DDD1] space-y-12">
+          <div>
+            <span className="text-xs font-mono uppercase tracking-wider text-[#B88746] font-semibold block mb-2">
+              Specialized Practice Pages
+            </span>
+            <h2 className="font-['Instrument_Serif'] text-3xl sm:text-4xl text-[#181614] mb-6">
+              All Dedicated Engineering Services &amp; Stacks
+            </h2>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 text-sm">
+              {[
+                { name: "AI OS & Enterprise Orchestration", href: "/services/ai-os" },
+                { name: "AI Consulting & Strategy", href: "/services/ai-consulting" },
+                { name: "Enterprise RAG Implementation", href: "/services/enterprise-rag-implementation" },
+                { name: "Custom AI Agents for Fintech", href: "/services/custom-ai-agents-fintech" },
+                { name: "HIPAA & GDPR Compliant LLM", href: "/services/hipaa-gdpr-compliant-llm" },
+                { name: "Appointment Booking Automation", href: "/services/appointment-booking-automation" },
+                { name: "Lead Qualification Systems", href: "/services/lead-qualification" },
+                { name: "Custom Software Development", href: "/services/software-development" },
+                { name: "E-Commerce Development & AI", href: "/services/ecommerce-development" },
+                { name: "High-Converting Landing Pages", href: "/services/landing-page-design" },
+              ].map((svc) => (
+                <Link
+                  key={svc.href}
+                  href={svc.href}
+                  className="p-4 rounded-2xl bg-white border border-[#E2DDD1] hover:border-[#B88746] transition-colors flex items-center justify-between"
+                >
+                  <span className="font-semibold text-[#181614]">{svc.name}</span>
+                  <ArrowUpRight className="size-4 text-[#B88746] shrink-0" />
+                </Link>
+              ))}
+            </div>
+          </div>
+
+          <div>
+            <span className="text-xs font-mono uppercase tracking-wider text-[#B88746] font-semibold block mb-2">
+              Tools, Compliance &amp; Vertical Campaigns
+            </span>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 text-sm">
+              {[
+                { name: "AI Readiness Diagnostic Tool", href: "/tools/ai-readiness-diagnostic" },
+                { name: "Interactive ROI Calculator", href: "/tools/roi-calculator" },
+                { name: "Real Estate Campaign", href: "/lp/real-estate" },
+                { name: "Private Clinics Campaign", href: "/lp/clinics" },
+                { name: "White-Label Agency Campaign", href: "/lp/white-label-agencies" },
+                { name: "Compliance & Security Hub", href: "/compliance" },
+                { name: "Engineering Learn Hub", href: "/learn" },
+                { name: "Press & Media Kit", href: "/press" },
+              ].map((item) => (
+                <Link
+                  key={item.href}
+                  href={item.href}
+                  className="p-4 rounded-2xl bg-white border border-[#E2DDD1] hover:border-[#B88746] transition-colors flex items-center justify-between"
+                >
+                  <span className="font-semibold text-[#181614]">{item.name}</span>
+                  <ArrowUpRight className="size-4 text-[#B88746] shrink-0" />
+                </Link>
+              ))}
+            </div>
+          </div>
+        </div>
       </section>
 
       {/* Answer Engine Knowledge Grounding Banner */}

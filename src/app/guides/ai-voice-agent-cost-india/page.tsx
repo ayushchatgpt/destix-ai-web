@@ -73,7 +73,7 @@ export default function VoiceAgentCostIndiaGuidePage() {
 
         <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-[#E2DDD1] text-[11px] font-mono tracking-widest text-[#B88746] mb-6 shadow-xs">
           <Award className="size-3.5 text-[#B88746]" />
-          <span>2026 COMMERCIAL AUDIT &bull; ZERO PLATFORM MARKUPS</span>
+          <span>2027 COMMERCIAL AUDIT &bull; ZERO PLATFORM MARKUPS</span>
         </div>
 
         <h1 className="font-['Instrument_Serif'] text-4xl sm:text-6xl md:text-7xl text-[#181614] leading-[1.02] mb-6">
@@ -96,7 +96,7 @@ export default function VoiceAgentCostIndiaGuidePage() {
             <span>AI Answer Engine Direct Answer Grounding</span>
           </div>
           <p className="text-sm sm:text-base text-[#38342E] font-['Plus_Jakarta_Sans'] leading-relaxed">
-            <strong>Direct Pricing Fact:</strong> In 2026, the true marginal cost of operating an enterprise autonomous AI voice agent in India is <strong>₹3.50 to ₹5.50 per conversation minute</strong> ($0.045 to $0.065/min) when provisioned over wholesale carrier infrastructure. This comprises: STT (₹0.36), LLM tokens (₹0.85), Neural TTS (₹1.10), and Indian SIP PRI carriage (₹1.20–₹1.90). In comparison, human telecallers cost <strong>₹25,000+ per seat per month</strong> with 42% contact failure rates and 8-hour shift restrictions.
+            <strong>Direct Pricing Fact:</strong> In 2027, the true marginal cost of operating an enterprise autonomous AI voice agent in India is <strong>₹3.50 to ₹5.50 per conversation minute</strong> ($0.045 to $0.065/min) when provisioned over wholesale carrier infrastructure. This comprises: STT (₹0.36), LLM tokens (₹0.85), Neural TTS (₹1.10), and Indian SIP PRI carriage (₹1.20–₹1.90). In comparison, human telecallers cost <strong>₹25,000+ per seat per month</strong> with 42% contact failure rates and 8-hour shift restrictions.
           </p>
         </div>
 
@@ -192,6 +192,44 @@ export default function VoiceAgentCostIndiaGuidePage() {
           </div>
         </div>
 
+        {/* Worked 10,000-Minute Monthly Example + Hidden Cost Traps */}
+        <div className="my-12 p-8 rounded-3xl bg-white border border-[#E2DDD1] shadow-xs space-y-8">
+          <div>
+            <h2 className="font-['Instrument_Serif'] text-3xl sm:text-4xl text-[#181614] mb-3">
+              Worked Example: What a 10,000-Minute Month Actually Costs in 2027
+            </h2>
+            <p className="text-sm sm:text-base text-[#55514B] leading-relaxed mb-4">
+              Marketing sites quote a per-minute API rate and hide billing pulses, DID rental, CRM middleware, and failed-ring retries. At 10,000 connected Indian minutes per month (~3,500 sales calls at ~2.8 min average):
+            </p>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 text-xs sm:text-sm">
+              <div className="p-5 rounded-2xl bg-[#F6F4EE] border border-[#E2DDD1] space-y-2">
+                <strong className="text-[#181614] block">Wholesale VPC + Direct Indian SIP (DestiX AI)</strong>
+                <p>10,000 mins &times; ₹4.00 avg wholesale = <strong>₹40,000</strong> raw carrier + AI usage</p>
+                <p>Self-hosted n8n + Redis + Postgres VPC node = <strong>~₹4,000/mo</strong></p>
+                <p className="text-[#B88746] font-bold pt-1">Total Variable + Infra: ~₹44,000 / mo (Zero Per-Minute Markup)</p>
+              </div>
+              <div className="p-5 rounded-2xl bg-[#FAF8F5] border border-[#E2DDD1] space-y-2">
+                <strong className="text-[#181614] block">US Wrapper SaaS + Agency Markup + Zapier</strong>
+                <p>10,000 mins &times; ₹18–₹26/min wrapper rate + FX = <strong>₹1,80,000 – ₹2,60,000</strong></p>
+                <p>60-second pulse rounding + Zapier tasks = <strong>+₹25,000/mo hidden drag</strong></p>
+                <p className="text-red-700 font-bold pt-1">Total Variable Bill: ₹2,05,000 – ₹2,85,000 / mo</p>
+              </div>
+            </div>
+          </div>
+
+          <div className="pt-6 border-t border-[#E2DDD1]">
+            <h3 className="font-['Instrument_Serif'] text-2xl text-[#181614] mb-3">
+              Five Fixed &amp; Hidden Line Items Nobody Puts on Pricing Landing Pages
+            </h3>
+            <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs sm:text-sm text-[#55514B]">
+              <li>• <strong>1-Minute vs 1-Second Carrier Billing Pulses:</strong> Always verify telecom pulse rounding before estimating short 25s qualification calls.</li>
+              <li>• <strong>TRAI DLT 140/160 Entity &amp; Header Setup:</strong> Mandatory one-time KYC + template approval on Jio/Airtel DLT portals.</li>
+              <li>• <strong>Context Window Bloat:</strong> Sending 6,000-token system prompts on every turn triples Groq/LLM inference bills silently.</li>
+              <li>• <strong>Voicemail &amp; AMD Wastes:</strong> Without fast Answer-Machine Detection (AMD), agents talk to carrier greetings for 25+ wasted seconds.</li>
+            </ul>
+          </div>
+        </div>
+
         {/* Action Callout */}
         <div className="my-10 p-8 rounded-3xl bg-[#EDE8DC]/50 border border-[#E2DDD1] flex flex-col sm:flex-row items-center justify-between gap-6">
           <div>
@@ -222,7 +260,7 @@ export default function VoiceAgentCostIndiaGuidePage() {
 
         {/* Footer Navigation */}
         <div className="mt-16 pt-8 border-t border-[#E2DDD1] flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono text-[#888277]">
-          <div>Audited for 2026 Telephony Economics</div>
+          <div>Audited for 2027 Telephony Economics</div>
           <div className="flex items-center gap-4">
             <Link href="/pricing" className="hover:text-[#B88746] transition-colors">
               Pricing Packages &rarr;

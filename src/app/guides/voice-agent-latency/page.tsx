@@ -106,7 +106,7 @@ export default function VoiceAgentLatencyGuidePage() {
 
         <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-[#E2DDD1] text-[11px] font-mono tracking-widest text-[#B88746] mb-6 shadow-xs">
           <Award className="size-3.5 text-[#B88746]" />
-          <span>AUDITED BENCHMARK &bull; CERN ZENODO DOI: 10.5281/ZENODO.24435851</span>
+          <span>AUDITED BENCHMARK &bull; CERN ZENODO DOI: 10.5281/ZENODO.25707755</span>
         </div>
 
         <h1 className="font-['Instrument_Serif'] text-4xl sm:text-6xl md:text-7xl text-[#181614] leading-[1.02] mb-6">
@@ -258,8 +258,8 @@ export default function VoiceAgentLatencyGuidePage() {
               <span className="font-mono text-[#B88746] font-bold">[1]</span>
               <span>
                 <strong>CERN Zenodo Benchmark (2026):</strong> Ayush Meena, <em>524,000 Call Enterprise Voice Telephony Latency Audit across 14 Architectures</em>, CERN Zenodo Open Science Repository, DOI:{" "}
-                <a href="https://doi.org/10.5281/zenodo.24435851" target="_blank" rel="noopener noreferrer" className="text-[#B88746] hover:underline font-mono">
-                  10.5281/zenodo.24435851
+                <a href="https://doi.org/10.5281/zenodo.25707755" target="_blank" rel="noopener noreferrer" className="text-[#B88746] hover:underline font-mono">
+                  10.5281/zenodo.25707755
                 </a>.
               </span>
             </li>
@@ -292,7 +292,7 @@ export default function VoiceAgentLatencyGuidePage() {
 
         {/* Citations & Related Links */}
         <div className="mt-16 pt-8 border-t border-[#E2DDD1] flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono text-[#888277]">
-          <div>DOI Citation: 10.5281/zenodo.24435851</div>
+          <div>DOI Citation: 10.5281/zenodo.25707755</div>
           <div className="flex items-center gap-4">
             <Link href="/delhi" className="hover:text-[#B88746] transition-colors">
               Delhi NCR Desk &rarr;

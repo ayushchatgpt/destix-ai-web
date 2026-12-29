@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "About Ayush Meena — Founder & Principal Systems Architect | DestiX AI",
+  title: "About Ayush Meena — Founder & Principal Systems | DestiX AI",
   description:
-    "Ayush Meena is the Founder & Principal Systems Architect at DestiX AI. Engineering autonomous AI automation workflows, voice agents, and 3D WebGL architectures for global clients from Delhi NCR.",
+    "Ayush Meena is the Founder & Principal Systems Architect at DestiX AI. Engineering autonomous AI automation workflows, voice agents, and 3D WebGL.",
   keywords: [
     "Ayush Meena",
     "Ayush",

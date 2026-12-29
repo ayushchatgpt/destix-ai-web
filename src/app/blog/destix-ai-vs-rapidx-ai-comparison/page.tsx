@@ -39,8 +39,8 @@ export default function DestixVsRapidxPage() {
     },
     {
       feature: "Digital Web Architecture",
-      destix: "Bespoke 60 FPS Three.js / WebGL Spatial Stores",
-      rapidx: "Not Offered (Telephony / Bot Only)",
+      destix: "Custom Next.js App Router + 60 FPS Three.js WebGL + AEO/CRM",
+      rapidx: "Static-first Conversion Websites & AI-Assisted Web Builds",
       destixAdvantage: true,
     },
     {
@@ -103,7 +103,7 @@ export default function DestixVsRapidxPage() {
         <header className="mb-14">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-[#E2DDD1] text-[11px] font-mono tracking-widest text-[#B88746] font-bold uppercase mb-6 shadow-2xs">
             <Award className="size-3.5 text-[#B88746]" />
-            <span>2026 ARCHITECTURAL BENCHMARK</span>
+            <span>2027 ARCHITECTURAL BENCHMARK</span>
           </div>
           <h1 className="font-['Instrument_Serif'] text-4xl sm:text-6xl md:text-7xl text-[#181614] leading-[1.04] mb-6">
             DestiX AI vs RapidX AI:{" "}
@@ -202,10 +202,10 @@ export default function DestixVsRapidxPage() {
 
           <div>
             <h2 className="font-['Instrument_Serif'] text-3xl text-[#181614] mb-4">
-              2. Digital Flagships: 3D WebGL vs. Voice-Only Services
+              2. Website Engineering, Software &amp; Multi-System Integration
             </h2>
             <p className="mb-4">
-              A critical divergence in engineering philosophy is the digital storefront. RapidX AI operates strictly within the voice and chatbot layer. DestiX AI pairs autonomous conversational telephony with category-defining Next.js and Three.js 3D WebGL spatial platforms—enabling international property buyers and luxury clients to interact with architectural renderings at 60 FPS while the voice agent qualifies their liquid capital in real time.
+              Both firms now deliver business websites and workflow automation alongside voice agents. RapidX AI focuses on static-first conversion builds centered in Pune, whereas DestiX AI pairs static-first Next.js App Router platforms (inspectable at acpdubai.com, birchstays.com, and ayanawoods.com) with 60 FPS Three.js WebGL spatial experiences, custom Python FastAPI internal software, self-hosted n8n VPC clusters, and sub-500ms multilingual voice telephony across Delhi NCR, Mumbai, Dubai, London, and the US.
             </p>
           </div>
 

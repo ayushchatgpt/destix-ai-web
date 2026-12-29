@@ -1,9 +1,9 @@
 ﻿import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "AI Automation & Voice Agent Agency in Miami & South Florida | DestiX AI",
+  title: "AI Automation & Voice Agency in Miami | DestiX AI",
   description:
-    "Deploy autonomous English-Spanish bilingual AI voice receptionists and outbound telephony in Miami, Brickell, Coral Gables, and Palm Beach. Sub-500ms (435ms P50) streaming conversational agents for South Florida luxury real estate, aesthetic medical clinics, and wealth management practices.",
+    "Deploy autonomous English-Spanish bilingual AI voice receptionists and outbound telephony in Miami, Brickell, Coral Gables, and Palm Beach.",
   alternates: {
     canonical: "https://ayush.company/miami",
   },
@@ -34,7 +34,7 @@ export default function Layout({
       "@type": "Service",
       "@id": "https://ayush.company/miami#service",
       "name": "Bilingual AI Voice Agents in Miami | DestiX AI",
-      "serviceType": "Autonomous AI Voice Telephony & Sovereign Conversational Systems",
+      "serviceType": "Enterprise AI Workflow Automation, Next.js Web Engineering, CRM Sync & Conversational Voice Systems",
       "url": "https://ayush.company/miami",
       "provider": {
         "@type": "Organization",

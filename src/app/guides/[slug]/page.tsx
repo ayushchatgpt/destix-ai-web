@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import GuideDetailView from "@/components/GuideDetailView";
 import { getAllDynamicGuideSlugs, getGuideBySlug } from "@/data/guides/catalog";
+import { clampDescription, clampTitle } from "@/lib/seo-meta";
 
 export const dynamicParams = false;
 
@@ -19,23 +20,25 @@ export async function generateMetadata({
 
   if (!data) {
     return {
-      title: "Engineering Guides & Technical Specifications | DestiX AI",
+      title: "Engineering Guides & Technical Specs | DestiX AI",
       description: "Voice AI, WhatsApp API, Automation, SEO & AEO technical specifications.",
     };
   }
 
   const canonical = `https://ayush.company/guides/${data.slug}`;
-  const pageTitle = data.title.includes("DestiX AI") ? data.title : `${data.title} | DestiX AI`;
+  const rawTitle = data.title.includes("DestiX AI") ? data.title : `${data.title} | DestiX AI`;
+  const pageTitle = clampTitle(rawTitle, 60);
+  const pageDescription = clampDescription(data.metaDescription, 155);
 
   return {
     title: pageTitle,
-    description: data.metaDescription,
+    description: pageDescription,
     alternates: {
       canonical,
     },
     openGraph: {
       title: pageTitle,
-      description: data.metaDescription,
+      description: pageDescription,
       url: canonical,
       siteName: "DestiX AI",
       type: "article",
@@ -68,7 +71,7 @@ export default async function DynamicGuidePage({
         "url": canonical,
         "mainEntityOfPage": canonical,
         "datePublished": "2026-11-29T00:00:00+05:30",
-        "dateModified": "2026-11-30T00:00:00+05:30",
+        "dateModified": "2027-11-30T00:00:00+05:30",
         "author": {
           "@type": "Person",
           "name": "Ayush Meena",

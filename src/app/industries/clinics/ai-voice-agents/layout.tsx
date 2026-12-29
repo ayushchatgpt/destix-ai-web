@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "AI Voice Receptionists for Clinics & Healthcare Practices | DestiX AI",
+  title: "AI Voice Receptionists for Clinics & Healthcare | DestiX AI",
   description:
-    "HIPAA & DPDP compliant AI voice receptionists for private medical clinics, dental practices, dermatology centers, and diagnostic chains. Sub-2 rings answering, appointment scheduling, and patient triage.",
+    "HIPAA & DPDP compliant AI voice receptionists for private medical clinics, dental practices, dermatology centers, and diagnostic chains.",
   keywords: [
     "ai voice receptionist for clinics",
     "healthcare ai voice agent",

@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Autonomous AI Voice Agents & Low-Latency Telephony | DestiX AI",
+  title: "Autonomous AI Voice Agents & Low-Latency | DestiX AI",
   description:
-    "Custom enterprise voice agents with sub-350ms conversational latency, bilingual English/Hindi Hinglish fluency, direct domestic +91 carrier interconnects, and automated CRM synchronization.",
+    "Custom enterprise voice agents with sub-350ms conversational latency, bilingual English/Hindi Hinglish fluency, direct domestic +91 carrier interconnects.",
   keywords: [
     "autonomous ai voice agents",
     "low latency voice ai",

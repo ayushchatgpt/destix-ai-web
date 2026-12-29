@@ -3,6 +3,8 @@ export type ServiceKind =
   | "aeo"
   | "whatsapp"
   | "ai-automation"
+  | "web-development"
+  | "software-development"
   | "seo"
   | "real-estate-usa";
 
@@ -11,10 +13,10 @@ export interface GeoProfile {
   name: string;
   displayLocation: string;
   regionLabel: string;
-  country: "India" | "USA";
-  locale: "en_IN" | "en_US";
-  currency: "INR" | "USD";
-  currencySymbol: "₹" | "$";
+  country: "India" | "USA" | "UK" | "UAE" | "Europe";
+  locale: string;
+  currency: "INR" | "USD" | "GBP" | "AED" | "EUR";
+  currencySymbol: "₹" | "$" | "£" | "AED " | "€";
   wholesaleRate: string;
   retailComparison: string;
   corridors: string;

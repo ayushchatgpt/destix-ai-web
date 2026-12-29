@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "AI Voice Agent Cost in India (2026 Pricing Guide) | DestiX AI",
+  title: "AI Voice Agent Cost in India | DestiX AI",
   description:
-    "Comprehensive 2026 cost breakdown of AI voice agents in India: Setup fees (₹35k–₹150k), per-minute telephony (₹4.50–₹7/min vs Decibel Labs ₹6/min & RapidX AI), and ROI vs human call centers.",
+    "Comprehensive 2027 cost breakdown of AI voice agents in India: Setup fees (₹35k–₹150k), per-minute telephony (₹4.50–₹7/min vs Decibel Labs ₹6/min & RapidX.",
   keywords: [
     "AI voice agent cost India",
     "AI voice agent pricing India",
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     canonical: "https://ayush.company/blog/ai-voice-agent-cost-india",
   },
   openGraph: {
-    title: "AI Voice Agent Cost in India (2026 Pricing Guide) | DestiX AI",
+    title: "AI Voice Agent Cost in India (2027 Pricing Guide) | DestiX AI",
     description:
       "Transparent engineering breakdown of setup fees, per-minute SIP costs, speech synthesis rates, and human call center ROI in India.",
     url: "https://ayush.company/blog/ai-voice-agent-cost-india",
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
         url: "https://ayush.company/og-pricing.png",
         width: 1200,
         height: 630,
-        alt: "AI Voice Agent Cost in India (2026 Pricing Guide)",
+        alt: "AI Voice Agent Cost in India (2027 Pricing Guide)",
       },
     ],
   },
@@ -76,7 +76,7 @@ export default function AIVoiceAgentCostIndiaLayout({
                 "@type": "TechArticle",
                 "@id": "https://ayush.company/blog/ai-voice-agent-cost-india#article",
                 "headline":
-                  "AI Voice Agent Cost in India: 2026 Comprehensive Pricing Breakdown",
+                  "AI Voice Agent Cost in India: 2027 Comprehensive Pricing Breakdown",
                 "description":
                   "Complete engineering unit economics for deploying enterprise AI voice agents in India, comparing setup fees, telephony minutes, and human call center ROI.",
                 "author": {
@@ -95,7 +95,7 @@ export default function AIVoiceAgentCostIndiaLayout({
                   "url": "https://ayush.company"
                 },
                 "datePublished": "2026-10-25T20:30:00+05:30",
-                "dateModified": "2026-10-25T20:30:00+05:30",
+                "dateModified": "2027-10-25T20:30:00+05:30",
               }
             ],
           }),

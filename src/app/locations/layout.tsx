@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "AI Automation & Voice Deployment Hubs | 29 Global Markets | DestiX AI",
+  title: "AI Automation, Web & Voice Global Hubs | DestiX AI",
   description:
-    "DestiX AI deploys n8n workflow automation, WhatsApp Cloud API systems, Next.js platforms, and sub-500ms AI voice agents across 29 canonical hubs spanning India (Delhi NCR, Gujarat, Northeast India, Mumbai, Bengaluru), the US (NYC, Miami, LA, Texas), the UK, UAE, Netherlands, Germany, and France.",
+    "DestiX AI deploys n8n workflow automation, WhatsApp Cloud API systems, Next.js platforms, and sub-500ms AI voice agents across 29 canonical hubs spanning.",
   keywords: [
     "AI automation services deployment locations",
     "AI voice services global hubs",

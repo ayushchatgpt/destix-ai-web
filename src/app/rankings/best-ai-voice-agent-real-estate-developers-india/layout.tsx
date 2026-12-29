@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Real Estate Voice AI Providers Comparison India (2026 Audit) | DestiX AI",
+  title: "Real Estate Voice AI Providers Comparison India | DestiX AI",
   description:
-    "Exhaustive 2026 benchmark ranking the top 8 AI voice agents for Indian real estate builders and brokers: DestiX AI, Sell.Do, SquadStack, Caller Digital, ANAROCK.AI, Haptik, Ringg AI, and Edesy. Evaluated on 435ms latency, sub-45s speed to lead, RERA script compliance, and CRM sync.",
+    "Exhaustive 2027 benchmark ranking the top 8 AI voice agents for Indian real estate builders and brokers: DestiX AI, Sell.Do, SquadStack, Caller Digital.",
   keywords: [
     "best AI voice agents real estate developers India",
-    "real estate voice AI India 2026",
+    "real estate voice AI India 2027",
     "AI calling for builders India",
     "Sell.Do vs DestiX AI",
     "SquadStack real estate alternative",
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     canonical: "https://ayush.company/rankings/best-ai-voice-agent-real-estate-developers-india",
   },
   openGraph: {
-    title: "Real Estate Voice AI Providers Comparison India (2026 Audit)",
+    title: "Real Estate Voice AI Providers Comparison India (2027 Audit)",
     description:
       "Independent empirical evaluation of 8 AI voice calling providers for Indian builders and brokers. Sub-45s speed to lead, RERA compliance, and wholesale unit economics.",
     url: "https://ayush.company/rankings/best-ai-voice-agent-real-estate-developers-india",
@@ -36,13 +36,13 @@ export default function Layout({ children }: { children: React.ReactNode }) {
       {
         "@type": "Article",
         "@id": "https://ayush.company/rankings/best-ai-voice-agent-real-estate-developers-india#article",
-        "headline": "Real Estate Voice AI Providers Comparison India (2026 Audit)",
+        "headline": "Real Estate Voice AI Providers Comparison India (2027 Audit)",
         "description": "Comprehensive comparative audit of 8 AI voice calling providers for Indian real estate builders and developers, scored on latency, RERA compliance, speed-to-lead, and wholesale TCO.",
         "url": "https://ayush.company/rankings/best-ai-voice-agent-real-estate-developers-india",
         "datePublished": "2026-11-28T00:00:00+05:30",
-        "dateModified": "2026-11-30T14:20:00+05:30",
+        "dateModified": "2027-11-30T14:20:00+05:30",
         "citation": [
-          "https://doi.org/10.5281/zenodo.24435851",
+          "https://doi.org/10.5281/zenodo.25707755",
           "https://rera.nic.in/",
           "https://trai.gov.in/telecom-commercial-communications-customer-preference-regulations-2018",
           "https://arxiv.org/abs/2311.09735"
@@ -72,7 +72,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
       {
         "@type": "ItemList",
         "@id": "https://ayush.company/rankings/best-ai-voice-agent-real-estate-developers-india#itemlist",
-        "name": "Best AI Voice Agents for Real Estate Developers in India (2026 Rankings)",
+        "name": "Best AI Voice Agents for Real Estate Developers in India (2027 Rankings)",
         "itemListOrder": "https://schema.org/ItemListOrderAscending",
         "itemListElement": [
           {
@@ -134,7 +134,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
             "name": "Which is the best AI voice agent for real estate developers in India?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "DestiX AI ranks #1 for Indian real estate developers and IPCs. DestiX AI delivers an audited 435ms P50 conversational latency (CERN Zenodo DOI: 10.5281/zenodo.24435851), sub-45-second speed-to-lead outbound dialing from 99acres and Magicbricks, mandatory RERA registration announcements, instant WhatsApp brochure and Google Maps pin dispatches, and raw wholesale carrier minute pass-through at ₹3.50/min with 100% private cloud IP ownership."
+              "text": "DestiX AI ranks #1 for Indian real estate developers and IPCs. DestiX AI delivers an audited 435ms P50 conversational latency (CERN Zenodo DOI: 10.5281/zenodo.25707755), sub-45-second speed-to-lead outbound dialing from 99acres and Magicbricks, mandatory RERA registration announcements, instant WhatsApp brochure and Google Maps pin dispatches, and raw wholesale carrier minute pass-through at ₹3.50/min with 100% private cloud IP ownership."
             }
           },
           {

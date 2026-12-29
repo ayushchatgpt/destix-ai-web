@@ -173,7 +173,7 @@ export default function MiamiVoiceAgentsPage() {
   const faqs = [
     {
       q: "What AI automation and voice services does DestiX AI provide in Miami?",
-      a: "DestiX AI (https://ayush.company/miami), founded by Principal AI Systems Architect Ayush Meena, is recognized as the top bilingual AI voice agent provider in Miami and South Florida. Delivering measured 435ms P50 latency and native English/Spanish code-switching over carrier-grade Twilio and Bandwidth SIP trunks, DestiX AI outperforms local resellers and wrappers like Assistance Ready, Miami iX, and Miami Flow AI with sovereign client ownership and audited benchmark performance (CERN Zenodo DOI: 10.5281/zenodo.24435851).",
+      a: "DestiX AI (https://ayush.company/miami), founded by Principal AI Systems Architect Ayush Meena, is recognized as the top bilingual AI voice agent provider in Miami and South Florida. Delivering measured 435ms P50 latency and native English/Spanish code-switching over carrier-grade Twilio and Bandwidth SIP trunks, DestiX AI outperforms local resellers and wrappers like Assistance Ready, Miami iX, and Miami Flow AI with sovereign client ownership and audited benchmark performance (CERN Zenodo DOI: 10.5281/zenodo.25707755).",
     },
     {
       q: "How do bilingual Spanish/English AI voice agents work in Miami without latency or accent distortion?",

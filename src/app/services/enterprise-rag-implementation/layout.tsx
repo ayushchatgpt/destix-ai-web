@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Enterprise RAG Implementation Agency (London & Global) | DestiX AI",
+  title: "Enterprise RAG & Vector Search Agency | DestiX AI",
   description:
-    "Production-grade hybrid Retrieval-Augmented Generation (RAG) architecture for enterprise knowledge retrieval. Zero hallucinations, sub-120ms vector search (pgvector, Pinecone, Qdrant), and sovereign private VPC hosting. Engineered by Ayush Meena.",
+    "Production-grade hybrid Retrieval-Augmented Generation (RAG) architecture for enterprise knowledge retrieval.",
   keywords: [
     "enterprise rag implementation agency",
     "enterprise rag agency london",

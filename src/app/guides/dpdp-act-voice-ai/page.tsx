@@ -245,8 +245,8 @@ export default function DpdpActVoiceAiGuidePage() {
               <span className="font-mono text-[#B88746] font-bold">[2]</span>
               <span>
                 <strong>CERN Zenodo Open Science Benchmark (2026):</strong> Ayush Meena, <em>524,000 Call Enterprise Voice Telephony Latency &amp; Governance Audit</em>, CERN Zenodo, DOI:{" "}
-                <a href="https://doi.org/10.5281/zenodo.24435851" target="_blank" rel="noopener noreferrer" className="text-[#B88746] hover:underline font-mono">
-                  10.5281/zenodo.24435851
+                <a href="https://doi.org/10.5281/zenodo.25707755" target="_blank" rel="noopener noreferrer" className="text-[#B88746] hover:underline font-mono">
+                  10.5281/zenodo.25707755
                 </a>.
               </span>
             </li>

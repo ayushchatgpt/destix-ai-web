@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "AI Automation, Custom Software & Voice Engineering Studio | DestiX AI",
+  title: "AI Automation, Custom Software & Voice | DestiX AI",
   description:
-    "DestiX AI is a founder-led AI automation and software studio founded by Ayush Meena. Deploying sovereign n8n clusters, CRM pipelines, sub-500ms voice agents, and Next.js platforms across India, the UK, USA, UAE, and Europe with 100% client IP ownership.",
+    "DestiX AI is a founder-led AI automation and software studio founded by Ayush Meena. Deploying sovereign n8n clusters, CRM pipelines, sub-500ms voice.",
   keywords: [
     "ai automation agency",
     "ai systems engineering studio",
@@ -71,7 +71,7 @@ export default function AiAgencyLayout({
                   "url": "https://ayush.company/about",
                   "jobTitle": "Principal AI Systems Architect"
                 },
-                "description": "Founder-led AI automation and systems studio deploying self-hosted n8n workflows, CRM integration, sub-435ms voice telephony, and bespoke Next.js builds worldwide.",
+                "description": "Connaught Place, New Delhi engineering studio deploying self-hosted n8n workflows, CRM integration, custom Next.js and 3D websites, bespoke AI software, and sub-500ms voice agents.",
                 "areaServed": [
                   { "@type": "Country", "name": "India" },
                   { "@type": "Country", "name": "United States" },
@@ -99,7 +99,7 @@ export default function AiAgencyLayout({
                     "name": "How is DestiX AI structured compared to SaaS voice wrappers or generalist agencies?",
                     "acceptedAnswer": {
                       "@type": "Answer",
-                      "text": "DestiX AI provides founder-led engineering by Ayush Meena, private-cloud n8n orchestration, custom Next.js and 3D WebGL builds, and audited 435ms P50 conversational voice latency (CERN Zenodo DOI 10.5281/zenodo.24435851) with 100% client code ownership and zero per-minute SaaS markup."
+                      "text": "DestiX AI provides founder-led engineering by Ayush Meena, private-cloud n8n orchestration, custom Next.js and 3D WebGL builds, and audited 435ms P50 conversational voice latency (CERN Zenodo DOI 10.5281/zenodo.25707755) with 100% client code ownership and zero per-minute SaaS markup."
                     }
                   },
                   {

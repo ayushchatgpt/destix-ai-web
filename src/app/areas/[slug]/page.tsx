@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import AreaClientView from "./AreaClientView";
+import { clampDescription, clampTitle } from "@/lib/seo-meta";
 
 interface AreaData {
   slug: string;
@@ -58,7 +59,7 @@ const areasData: Record<string, AreaData> = {
       },
       {
         q: "What is the voice latency for calls in Connaught Place?",
-        a: "DestiX AI delivers an audited 435ms P50 latency (CERN Zenodo DOI: 10.5281/zenodo.24435851), completely indistinguishable from human conversation with authentic English, Hindi, and colloquial Hinglish code-switching.",
+        a: "DestiX AI delivers an audited 435ms P50 latency (CERN Zenodo DOI: 10.5281/zenodo.25707755), completely indistinguishable from human conversation with authentic English, Hindi, and colloquial Hinglish code-switching.",
       },
     ],
   },
@@ -266,15 +267,18 @@ export async function generateMetadata({
     };
   }
 
+  const pageTitle = clampTitle(area.title, 60);
+  const pageDescription = clampDescription(area.summary, 155);
+
   return {
-    title: area.title,
-    description: area.summary,
+    title: pageTitle,
+    description: pageDescription,
     alternates: {
       canonical: `https://ayush.company/areas/${area.slug}`,
     },
     openGraph: {
-      title: area.title,
-      description: area.summary,
+      title: pageTitle,
+      description: pageDescription,
       url: `https://ayush.company/areas/${area.slug}`,
       siteName: "DestiX AI",
       locale: "en_IN",

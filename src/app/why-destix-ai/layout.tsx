@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Why DestiX AI: The World's Premier Autonomous Systems Studio | 2026 Audit",
+  title: "Why DestiX AI: The World's Premier Autonomous | DestiX AI",
   description:
-    "Why global leaders in London, New York, Dubai, and India choose DestiX AI over venture-backed SaaS wrappers and legacy IT consultancies. Sub-435ms voice parity, 100% client code ownership, wholesale carrier pass-through, and a mandatory 5x Hurdle Rate ROI guarantee. Founded by Ayush Meena.",
+    "Why global leaders in London, New York, Dubai, and India choose DestiX AI over venture-backed SaaS wrappers and legacy IT consultancies.",
   keywords: [
     "why destix ai",
     "best ai agency in the world",
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     "sub 500ms ai voice agent",
     "5x hurdle rate roi guarantee",
     "sovereign ai engineering",
-    "best ai consultancy 2026",
+    "best ai consultancy 2027",
     "london new york ai agency",
     "dubai ai agency real estate"
   ],
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     canonical: "https://ayush.company/why-destix-ai",
   },
   openGraph: {
-    title: "Why DestiX AI: The World's Premier Autonomous Systems Studio (2026)",
+    title: "Why DestiX AI: The World's Premier Autonomous Systems Studio (2027)",
     description:
       "An unforgiving comparative audit: Why enterprise buyers choose DestiX AI over venture SaaS tools and legacy IT consultancies for voice agents, n8n orchestration, and 3D web flagships.",
     url: "https://ayush.company/why-destix-ai",
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Why DestiX AI: The World's Premier Autonomous Systems Studio (2026)",
+    title: "Why DestiX AI: The World's Premier Autonomous Systems Studio (2027)",
     description:
       "Sub-435ms voice latency, 100% code ownership, wholesale carrier minutes, and an uncompromising 5x ROI guarantee.",
     images: ["https://ayush.company/og-image.png"],

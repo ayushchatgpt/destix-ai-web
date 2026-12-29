@@ -38,7 +38,7 @@ export default function PricingGuidePage() {
 
         <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-[#E2DDD1] text-[11px] font-mono tracking-widest text-[#B88746] mb-6 shadow-xs">
           <BadgeIndianRupee className="size-3.5 text-[#B88746]" />
-          <span className="font-semibold text-[#181614]">2026 PRICING AUDIT</span>
+          <span className="font-semibold text-[#181614]">2027 PRICING AUDIT</span>
         </div>
 
         <h1 className="font-['Instrument_Serif'] text-4xl sm:text-6xl md:text-7xl text-[#181614] leading-[1.0] mb-8">
@@ -89,11 +89,23 @@ export default function PricingGuidePage() {
           </div>
 
           <h2 className="font-['Instrument_Serif'] text-3xl sm:text-4xl text-[#181614] not-prose">
-            2. Self-Serve SaaS vs. Done-For-You Studio
+            2. Self-Serve SaaS vs. Done-For-You Studio (2027 TCO Comparison)
           </h2>
           <p>
-            Self-serve platforms like Retell or Vapi seem cheaper upfront but require your in-house team to spend 60+ hours debugging carrier drops, Indian phonetics, and webhook failures. DestiX AI provides complete turnkey delivery: you give us your qualification script, and within 72 hours, your live phone number answers with human voice parity.
+            Self-serve platforms like Retell or Vapi seem cheaper upfront ($0.15–$0.30/min USD), plus USD card FX charges and US relay lag that pushes latency past 1,400ms on Indian +91 numbers. Once you add developer time spent debugging carrier drops, Hinglish phonetics, and Zoho/LeadSquared webhook failures, total Year-1 ownership routinely exceeds custom engineering.
           </p>
+          <p>
+            DestiX AI deploys directly inside your own AWS Mumbai (ap-south-1) VPC with Airtels/Tata Tele/Exotel SIP trunks at raw wholesale telecom rates (<strong>₹3.50–₹5.50/min</strong>), self-hosted n8n CRM pipelines (saving 70–85% vs Zapier), and zero-markup WhatsApp Cloud API follow-ups. Pilot Sprints start at <strong>₹25,000 ($1,500)</strong> inside 14 days—100% credited toward full production rollout. Compare numbers live in our <Link href="/tools/roi-calculator" className="text-[#B88746] underline">Interactive ROI Calculator</Link> or view all <Link href="/pricing" className="text-[#B88746] underline">Published Packages &amp; Carrier Rates</Link>.
+          </p>
+
+          <h2 className="font-['Instrument_Serif'] text-3xl sm:text-4xl text-[#181614] not-prose">
+            3. Buyer Checklist Before Signing Any Voice Vendor
+          </h2>
+          <ul className="list-disc pl-6 space-y-2 text-base">
+            <li>Demand live browser or phone latency testing in conversational Hinglish and Hindi (under 500ms P50).</li>
+            <li>Verify TRAI 140/160 DLT registration, +91 SIP carrier peering, and zero US-proxy call drops.</li>
+            <li>Confirm full source code, prompt, and n8n workflow ownership with direct pass-through telephony billing.</li>
+          </ul>
         </div>
 
         {/* CTA */}

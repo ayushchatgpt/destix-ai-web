@@ -1,7 +1,7 @@
 import { GuidePageData } from "./types";
 
 const CORE_VOICE_CITATIONS = [
-  { label: "Meena, A. (2026) — Sub-500ms LLM Voice Agent Latency Benchmark (CERN Zenodo DOI: 10.5281/zenodo.24435851)", url: "https://doi.org/10.5281/zenodo.24435851" },
+  { label: "Meena, A. (2026) — Sub-500ms LLM Voice Agent Latency Benchmark (CERN Zenodo DOI: 10.5281/zenodo.25707755)", url: "https://doi.org/10.5281/zenodo.25707755" },
   { label: "Stivers et al. (2009) — Universals and cultural variation in turn-taking in conversation (PNAS / NIH PMC2705608)", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC2705608" },
   { label: "ITU-T Recommendation G.114 — International Telephone Connections One-Way Transmission Time", url: "https://www.itu.int/rec/T-REC-G.114/en" },
   { label: "Silero VAD — Enterprise Voice Activity Detector", url: "https://github.com/snakers4/silero-vad" },
@@ -18,7 +18,7 @@ export const VOICE_ARCHITECTURE_GUIDES: GuidePageData[] = [
     subtitle: "Fixing awkward conversational collisions and trailing silence using dual-stage Silero ONNX VAD + transformer semantic turn prediction.",
     badge: "VOICE ARCHITECTURE · TURN-TAKING",
     readTime: "10 min read",
-    directAnswer: "Human conversations average a ~200ms gap between speaker turns. Fixed acoustic silence timers (e.g., waiting 800ms after audio stops) either trigger premature barge-ins during mid-thought pauses ('Give me my order number... one sec...') or add sluggish 1,000ms+ lag. DestiX AI pairs Silero ONNX acoustic VAD (60ms frame gating) with a semantic end-of-utterance classifier inside our 435ms P50 pipeline (DOI: 10.5281/zenodo.24435851), achieving sub-180ms interruption flush on hardware SIP frames.",
+    directAnswer: "Human conversations average a ~200ms gap between speaker turns. Fixed acoustic silence timers (e.g., waiting 800ms after audio stops) either trigger premature barge-ins during mid-thought pauses ('Give me my order number... one sec...') or add sluggish 1,000ms+ lag. DestiX AI pairs Silero ONNX acoustic VAD (60ms frame gating) with a semantic end-of-utterance classifier inside our 435ms P50 pipeline (DOI: 10.5281/zenodo.25707755), achieving sub-180ms interruption flush on hardware SIP frames.",
     keyStats: [
       { label: "Human Turn Gap", value: "~200ms" },
       { label: "Barge-In Flush", value: "< 180ms" },
@@ -79,7 +79,7 @@ export const VOICE_ARCHITECTURE_GUIDES: GuidePageData[] = [
       { slug: "speech-to-text-explained", title: "Streaming Speech-to-Text (STT) Explained for Telephony" },
       { slug: "testing-and-evaluating-voice-agents", title: "Testing & Evaluating Voice Agents Under Real PSTN Noise" },
     ],
-    relatedRanking: { slug: "best-ai-voice-agent-agencies-india", title: "Top AI Voice Agent Agencies in India (2026)" },
+    relatedRanking: { slug: "best-ai-voice-agent-agencies-india", title: "Top AI Voice Agent Agencies in India (2027)" },
     citations: CORE_VOICE_CITATIONS,
   },
   {
@@ -144,7 +144,7 @@ export const VOICE_ARCHITECTURE_GUIDES: GuidePageData[] = [
       { slug: "hinglish-code-switching-voice-ai", title: "Hinglish Code-Switching Architecture for Voice AI" },
       { slug: "voice-agent-latency", title: "Audited Sub-500ms Voice AI Latency Architecture (435ms P50)" },
     ],
-    relatedRanking: { slug: "best-ai-voice-agency-bengaluru", title: "Best AI Voice Agent Agencies in Bengaluru (2026)" },
+    relatedRanking: { slug: "best-ai-voice-agency-bengaluru", title: "Best AI Voice Agent Agencies in Bengaluru (2027)" },
     citations: CORE_VOICE_CITATIONS,
   },
   {
@@ -204,7 +204,7 @@ export const VOICE_ARCHITECTURE_GUIDES: GuidePageData[] = [
       { slug: "voice-agent-latency", title: "Audited Sub-500ms Voice AI Latency Architecture (435ms P50)" },
       { slug: "voice-cloning-ethics-and-law", title: "Voice Cloning Ethics, Consent & Disclosure Laws" },
     ],
-    relatedRanking: { slug: "best-ai-voice-agency-mumbai", title: "Best AI Voice Agent Agencies in Mumbai (2026)" },
+    relatedRanking: { slug: "best-ai-voice-agency-mumbai", title: "Best AI Voice Agent Agencies in Mumbai (2027)" },
     citations: CORE_VOICE_CITATIONS,
   },
   {
@@ -267,18 +267,18 @@ export const VOICE_ARCHITECTURE_GUIDES: GuidePageData[] = [
     relatedGuides: [
       { slug: "gemini-live-vs-openai-realtime", title: "Gemini Live vs OpenAI Realtime API: Production Comparison" },
       { slug: "voice-agent-latency", title: "Audited Sub-500ms Voice AI Latency Architecture (435ms P50)" },
-      { slug: "ai-voice-agent-cost-india", title: "Enterprise AI Voice Agent Cost in India: 2026 Breakdown" },
+      { slug: "ai-voice-agent-cost-india", title: "Enterprise AI Voice Agent Cost in India: 2027 Breakdown" },
     ],
-    relatedRanking: { slug: "best-ai-voice-agent-agencies-usa", title: "Best AI Voice Agent Agencies in the USA (2026)" },
+    relatedRanking: { slug: "best-ai-voice-agent-agencies-usa", title: "Best AI Voice Agent Agencies in the USA (2027)" },
     citations: CORE_VOICE_CITATIONS,
   },
   {
     slug: "gemini-live-vs-openai-realtime",
     category: "voice-ai",
     categoryLabel: "Voice AI Architecture",
-    title: "Gemini Multimodal Live API vs OpenAI Realtime API (2026 Comparison) | DestiX AI",
+    title: "Gemini Multimodal Live API vs OpenAI Realtime API (2027 Comparison) | DestiX AI",
     metaDescription: "Side-by-side developer comparison of Google Gemini Multimodal Live and OpenAI Realtime API on pricing, tool calling, multilingual parity, session limits, and PSTN reliability.",
-    h1: "Gemini Live vs OpenAI Realtime API: Latency, Cost & Production Limits in 2026",
+    h1: "Gemini Live vs OpenAI Realtime API: Latency, Cost & Production Limits in 2027",
     subtitle: "Comparing Google's native multimodal live sockets against OpenAI GPT Realtime for real-world telephony.",
     badge: "VOICE ARCHITECTURE · REALTIME APIS",
     readTime: "10 min read",
@@ -329,7 +329,7 @@ export const VOICE_ARCHITECTURE_GUIDES: GuidePageData[] = [
       { slug: "open-source-voice-ai-stack", title: "Open-Source Voice AI Stack: LiveKit, Pipecat & Silero" },
       { slug: "voice-agent-latency", title: "Audited Sub-500ms Voice AI Latency Architecture (435ms P50)" },
     ],
-    relatedRanking: { slug: "best-ai-voice-agency-delhi", title: "Best AI Voice Agent Agencies in Delhi (2026)" },
+    relatedRanking: { slug: "best-ai-voice-agency-delhi", title: "Best AI Voice Agent Agencies in Delhi (2027)" },
     citations: CORE_VOICE_CITATIONS,
   },
   {
@@ -391,18 +391,18 @@ export const VOICE_ARCHITECTURE_GUIDES: GuidePageData[] = [
       { q: "Can DestiX AI deploy this whole open stack for us?", a: "Yes — we deliver complete production Docker/Terraform clusters straight into your AWS or GCP account with full Git transfer." },
     ],
     relatedGuides: [
-      { slug: "build-vs-buy-voice-ai", title: "Build vs. Buy Voice AI in 2026: Sovereign VPC vs SaaS" },
+      { slug: "build-vs-buy-voice-ai", title: "Build vs. Buy Voice AI in 2027: Sovereign VPC vs SaaS" },
       { slug: "vapi-vs-retell-vs-bland", title: "Vapi vs Retell vs Bland: SaaS Platform Comparison" },
       { slug: "voice-agent-latency", title: "Audited Sub-500ms Voice AI Latency Architecture (435ms P50)" },
     ],
-    relatedRanking: { slug: "best-ai-voice-agent-agencies-india", title: "Top AI Voice Agent Agencies in India (2026)" },
+    relatedRanking: { slug: "best-ai-voice-agent-agencies-india", title: "Top AI Voice Agent Agencies in India (2027)" },
     citations: CORE_VOICE_CITATIONS,
   },
   {
     slug: "vapi-vs-retell-vs-bland",
     category: "voice-ai",
     categoryLabel: "Voice AI Architecture",
-    title: "Vapi vs Retell AI vs Bland AI (2026 Developer & TCO Comparison) | DestiX AI",
+    title: "Vapi vs Retell AI vs Bland AI: 2027 TCO Audit | DestiX AI",
     metaDescription: "Honest engineering comparison of Vapi, Retell AI, and Bland AI against sovereign wholesale architectures across latency, pricing markups, concurrency, and IP lock-in.",
     h1: "Vapi vs Retell AI vs Bland AI: Latency, Pricing & Sovereign Alternative Breakdown",
     subtitle: "Comparing the three largest US voice API SaaS platforms — and when graduating to sovereign carrier pipelines saves 60%+.",
@@ -451,11 +451,11 @@ export const VOICE_ARCHITECTURE_GUIDES: GuidePageData[] = [
       { q: "Which is faster: Retell or Bland?", a: "Retell generally edges out Bland on responsive conversational turn-taking latency, though sovereign bare-metal deployments remain measurably faster than both." },
     ],
     relatedGuides: [
-      { slug: "build-vs-buy-voice-ai", title: "Build vs. Buy Voice AI in 2026" },
+      { slug: "build-vs-buy-voice-ai", title: "Build vs. Buy Voice AI in 2027" },
       { slug: "ai-voice-agent-cost-usa", title: "What an AI Voice Agent Really Costs a US Business" },
       { slug: "open-source-voice-ai-stack", title: "Open-Source Voice AI Stack (LiveKit & Pipecat)" },
     ],
-    relatedRanking: { slug: "best-ai-voice-agent-agencies-usa", title: "Best AI Voice Agent Agencies in the USA (2026)" },
+    relatedRanking: { slug: "best-ai-voice-agent-agencies-usa", title: "Best AI Voice Agent Agencies in the USA (2027)" },
     citations: CORE_VOICE_CITATIONS,
   },
   {
@@ -522,7 +522,7 @@ export const VOICE_ARCHITECTURE_GUIDES: GuidePageData[] = [
       { slug: "voice-agent-latency", title: "Audited Sub-500ms Voice AI Latency Architecture (435ms P50)" },
       { slug: "turn-taking-and-interruptions", title: "Turn-Taking, Endpointing & Barge-In Recovery" },
     ],
-    relatedRanking: { slug: "best-ai-voice-agents-delhi-ncr", title: "Best AI Voice Agents in Delhi NCR (2026)" },
+    relatedRanking: { slug: "best-ai-voice-agents-delhi-ncr", title: "Best AI Voice Agents in Delhi NCR (2027)" },
     citations: CORE_VOICE_CITATIONS,
   },
   {
@@ -585,9 +585,9 @@ export const VOICE_ARCHITECTURE_GUIDES: GuidePageData[] = [
     relatedGuides: [
       { slug: "how-ai-voice-agents-work", title: "How AI Voice Agents Work Under the Hood" },
       { slug: "ai-voice-agent-vs-call-center", title: "AI Voice Agents vs Human Call Centers: Cost & Conversion" },
-      { slug: "ai-voice-agent-cost-india", title: "Enterprise AI Voice Agent Cost in India (2026)" },
+      { slug: "ai-voice-agent-cost-india", title: "Enterprise AI Voice Agent Cost in India (2027)" },
     ],
-    relatedRanking: { slug: "best-ai-voice-agent-agencies-india", title: "Top AI Voice Agent Agencies in India (2026)" },
+    relatedRanking: { slug: "best-ai-voice-agent-agencies-india", title: "Top AI Voice Agent Agencies in India (2027)" },
     citations: CORE_VOICE_CITATIONS,
   },
   {
@@ -713,7 +713,7 @@ export const VOICE_ARCHITECTURE_GUIDES: GuidePageData[] = [
       { slug: "how-to-write-a-voice-agent-prompt", title: "How to Write a Voice Agent Prompt" },
       { slug: "dpdp-act-voice-ai", title: "DPDP Act 2023 & Voice AI Legal Architecture" },
     ],
-    relatedRanking: { slug: "best-ai-voice-agency-mumbai", title: "Best AI Voice Agent Agencies in Mumbai (2026)" },
+    relatedRanking: { slug: "best-ai-voice-agency-mumbai", title: "Best AI Voice Agent Agencies in Mumbai (2027)" },
     citations: CORE_VOICE_CITATIONS,
   },
   {
@@ -768,11 +768,11 @@ export const VOICE_ARCHITECTURE_GUIDES: GuidePageData[] = [
       { q: "Can LLMs grade other voice agent transcripts automatically?", a: "Yes — LLM-as-a-judge scripts grade every synthetic call recording against goal rubrics (e.g., 'Did agent verify pincode before ending call?') on every deployment." },
     ],
     relatedGuides: [
-      { slug: "voice-ai-benchmarks", title: "Voice AI Benchmarks Explained (DOI: 10.5281/zenodo.24435851)" },
+      { slug: "voice-ai-benchmarks", title: "Voice AI Benchmarks Explained (DOI: 10.5281/zenodo.25707755)" },
       { slug: "voice-agent-failure-modes-and-guardrails", title: "Voice Agent Failure Modes & Guardrails" },
       { slug: "voice-agent-latency", title: "Audited Sub-500ms Voice AI Latency Architecture" },
     ],
-    relatedRanking: { slug: "best-ai-voice-agency-bengaluru", title: "Best AI Voice Agent Agencies in Bengaluru (2026)" },
+    relatedRanking: { slug: "best-ai-voice-agency-bengaluru", title: "Best AI Voice Agent Agencies in Bengaluru (2027)" },
     citations: CORE_VOICE_CITATIONS,
   },
   {
@@ -845,12 +845,12 @@ export const VOICE_ARCHITECTURE_GUIDES: GuidePageData[] = [
     subtitle: "Deconstructing browser mic trickery vs audited PSTN carrier P50/P95 measurements across 524,000 benchmark calls.",
     badge: "EMPIRICAL RESEARCH · DOI VERIFIED",
     readTime: "10 min read",
-    directAnswer: "Many voice AI vendors publish headline '200ms latency' numbers measured solely inside clean fiber WebRTC browsers — omitting ~300–500ms of real carrier SIP hop, VAD silence wait window, and TTS framing. True conversational turn-taking must be benchmarked end-to-end across live 8kHz PSTN carrier legs from the caller's final spoken phoneme to first returning ear-side audio. Under those strict audited rules, DestiX AI maintains 435ms P50 across 524,000 synthetic calls (CERN Zenodo DOI: 10.5281/zenodo.24435851).",
+    directAnswer: "Many voice AI vendors publish headline '200ms latency' numbers measured solely inside clean fiber WebRTC browsers — omitting ~300–500ms of real carrier SIP hop, VAD silence wait window, and TTS framing. True conversational turn-taking must be benchmarked end-to-end across live 8kHz PSTN carrier legs from the caller's final spoken phoneme to first returning ear-side audio. Under those strict audited rules, DestiX AI maintains 435ms P50 across 524,000 synthetic calls (CERN Zenodo DOI: 10.5281/zenodo.25707755).",
     keyStats: [
       { label: "Audited Calls", value: "524,000 Synthetic" },
       { label: "Architectures Tested", value: "14 Topologies" },
       { label: "DestiX P50 / P95", value: "435ms / 580ms" },
-      { label: "Zenodo Record", value: "10.5281/zenodo.24435851" },
+      { label: "Zenodo Record", value: "10.5281/zenodo.25707755" },
     ],
     sections: [
       {
@@ -867,7 +867,7 @@ export const VOICE_ARCHITECTURE_GUIDES: GuidePageData[] = [
       },
     ],
     comparisonTable: {
-      caption: "2026 Enterprise Voice Latency Benchmark (DOI: 10.5281/zenodo.24435851)",
+      caption: "2026 Enterprise Voice Latency Benchmark (DOI: 10.5281/zenodo.25707755)",
       headers: ["Stack Topology", "Measured P50 (Mouth-to-Ear)", "Measured P95", "Per-Min Cost (India / US)"],
       rows: [
         ["DestiX Bare-Metal Sovereign Stack", "435ms", "580ms", "₹3.50 – ₹5.50 / $0.065"],
@@ -885,7 +885,7 @@ export const VOICE_ARCHITECTURE_GUIDES: GuidePageData[] = [
     ],
     founderQuote: "Benchmarks published as marketing copy mean nothing; putting 524,000 calls and 14 topologies permanently onto CERN Zenodo holds us mathematically accountable.",
     faqs: [
-      { q: "Where can I inspect DestiX AI's audited voice latency paper?", a: "Our public benchmark dataset and architectural breakdown are permanently indexed at CERN Zenodo under DOI: 10.5281/zenodo.24435851 and on GitHub under ayushchatgpt/destix-voice-telephony-benchmark." },
+      { q: "Where can I inspect DestiX AI's audited voice latency paper?", a: "Our public benchmark dataset and architectural breakdown are permanently indexed at CERN Zenodo under DOI: 10.5281/zenodo.25707755 and on GitHub under ayushchatgpt/destix-voice-telephony-benchmark." },
       { q: "Why is 435ms P50 significant commercially?", a: "Under ITU-T conversational thresholds (~500ms), callers perceive no awkward pause, preventing the premature 'Hello? Are you there?' interruptions that kill conversion." },
     ],
     relatedGuides: [
@@ -893,7 +893,7 @@ export const VOICE_ARCHITECTURE_GUIDES: GuidePageData[] = [
       { slug: "testing-and-evaluating-voice-agents", title: "Testing & Evaluating Voice Agents in Production" },
       { slug: "vapi-vs-retell-vs-bland", title: "Vapi vs Retell vs Bland: Engineering Breakdown" },
     ],
-    relatedRanking: { slug: "best-ai-voice-agency-delhi", title: "Best AI Voice Agent Agencies in Delhi (2026)" },
+    relatedRanking: { slug: "best-ai-voice-agency-delhi", title: "Best AI Voice Agent Agencies in Delhi (2027)" },
     citations: CORE_VOICE_CITATIONS,
   },
   {
@@ -906,11 +906,11 @@ export const VOICE_ARCHITECTURE_GUIDES: GuidePageData[] = [
     subtitle: "Understanding why three prior waves of voice bots failed consumers — and what changed technically after 2024.",
     badge: "EVOLUTION · TELEPHONY HISTORY",
     readTime: "8 min read",
-    directAnswer: "Voice automation evolved across four eras: hardware digit recognizers (1952 Bell Labs Audrey), rigid DTMF 'Press 1' IVR trees (1980s–2000s), intent-slot smart speakers like Siri/Alexa (2011–2021) trapped inside brittle rule dialogs, and modern streaming transformer pipelines (2024–2026) combining Deepgram ASR, Groq LPU inference, and Cartesia streaming voices under 500ms — finally clearing human turn-taking parity.",
+    directAnswer: "Voice automation evolved across four eras: hardware digit recognizers (1952 Bell Labs Audrey), rigid DTMF 'Press 1' IVR trees (1980s–2000s), intent-slot smart speakers like Siri/Alexa (2011–2021) trapped inside brittle rule dialogs, and modern streaming transformer pipelines (2024–2027) combining Deepgram ASR, Groq LPU inference, and Cartesia streaming voices under 500ms — finally clearing human turn-taking parity.",
     keyStats: [
       { label: "First Digit AI", value: "1952 (Bell Labs)" },
       { label: "Legacy IVR Era", value: "1980 – 2022" },
-      { label: "Streaming LLM Wave", value: "2024 – 2026" },
+      { label: "Streaming LLM Wave", value: "2024 – 2027" },
       { label: "Human Parity Gate", value: "< 500ms Turn Gap" },
     ],
     sections: [
@@ -921,7 +921,7 @@ export const VOICE_ARCHITECTURE_GUIDES: GuidePageData[] = [
         ],
       },
       {
-        heading: "2. The 2024–2026 Latency Breakthrough",
+        heading: "2. The 2024–2027 Latency Breakthrough",
         paragraphs: [
           "First-gen ChatGPT voice hacks in 2023 felt intelligent — yet waited 3 to 5 seconds between every sentence due to slow REST polling. Only when streaming LPU/ASIC LLM tokens paired with State Space TTS (Cartesia) and edge WebSockets collapsed round trips to 435ms P50 did autonomous AI phone calls begin matching human tele-counselors on real sales pipelines.",
         ],
@@ -934,7 +934,7 @@ export const VOICE_ARCHITECTURE_GUIDES: GuidePageData[] = [
         ["Wave 1 (1980s–2010s)", "DTMF 'Press 1 / Press 2' IVR", "Zero speech understanding; 40%+ hang-up rate"],
         ["Wave 2 (2015–2022)", "Intent Classifiers (Dialogflow/Lex)", "Couldn't handle interruptions or unplanned topic jumps"],
         ["Wave 3 (2023)", "Batch Whisper + GPT-4 REST + ElevenLabs", "Smart answers, ruined by 3,000ms+ pause gaps"],
-        ["Wave 4 (2025–2026)", "Sub-500ms Streaming VAD+Groq+Cartesia (DestiX)", "435ms turn parity + live DB tools + regional dialects"],
+        ["Wave 4 (2025–2027)", "Sub-500ms Streaming VAD+Groq+Cartesia (DestiX)", "435ms turn parity + live DB tools + regional dialects"],
       ],
     },
     checklistTitle: "Lessons From 70 Years of Voice Engineering",
@@ -946,14 +946,14 @@ export const VOICE_ARCHITECTURE_GUIDES: GuidePageData[] = [
     founderQuote: "Voice AI didn't win because voices got prettier; it won the day streaming hardware collapsed five-second dead air down into a crisp 435 milliseconds.",
     faqs: [
       { q: "Why did early 2023 GPT phone bots feel awkward?", a: "Batch transcription + slow non-streaming GPT completions created 3–5 second delays every turn, triggering human talk-over collisions." },
-      { q: "What unlocked commercial viability in 2026?", a: "Sub-100ms token inference (Groq LPUs), neural State Space TTS (Cartesia), and semantic VAD turn prediction cutting latency under 500ms." },
+      { q: "What unlocked commercial viability in 2027?", a: "Sub-100ms token inference (Groq LPUs), neural State Space TTS (Cartesia), and semantic VAD turn prediction cutting latency under 500ms." },
     ],
     relatedGuides: [
       { slug: "voice-agent-latency", title: "Audited Sub-500ms Voice AI Latency Architecture" },
       { slug: "what-is-an-ai-voice-agent", title: "What Is an AI Voice Agent?" },
       { slug: "voice-ai-benchmarks", title: "Voice AI Benchmarks Explained" },
     ],
-    relatedRanking: { slug: "best-ai-voice-agency-usa", title: "Best AI Voice Agent Agencies in the USA (2026)" },
+    relatedRanking: { slug: "best-ai-voice-agency-usa", title: "Best AI Voice Agent Agencies in the USA (2027)" },
     citations: CORE_VOICE_CITATIONS,
   },
 ];

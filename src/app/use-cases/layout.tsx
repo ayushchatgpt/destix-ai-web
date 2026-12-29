@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Luxury Real Estate Agency Websites & Advisory Systems | DestiX AI",
+  title: "Luxury Real Estate Agency Websites & Advisory | DestiX AI",
   description:
-    "Production playbooks for luxury real estate agencies, private wealth firms, and boutique practices. Proven architectures including Premier UAE Luxury Real Estate Advisory driving AED 85M+ pipeline.",
+    "Production playbooks for luxury real estate agencies, private wealth firms, and boutique practices.",
   keywords: [
     "real estate agency website",
     "luxury real estate website",

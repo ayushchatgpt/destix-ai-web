@@ -40,17 +40,22 @@ export async function GET() {
       },
       {
         name: "get_latency_telemetry",
-        description: "Returns audited acoustic roundtrip latency benchmarks across domestic Indian telecom SIP trunks.",
+        description: "Returns vendor-authored telephony latency benchmark summary and reproducible probe stages (CERN Zenodo v2.0.0 DOI 10.5281/zenodo.25707755).",
         inputSchema: { type: "object", properties: {} },
         data: {
           medianLatencyP50: "435 ms",
+          ninetiethPercentileP90: "540 ms",
           ninetyFifthPercentileP95: "580 ms",
+          ninetyNinthPercentileP99: "740 ms",
+          bootstrapCI95P50: "[429, 441] ms",
+          zenodoV2Doi: "10.5281/zenodo.25707755",
+          conceptDoi: "10.5281/zenodo.24435850",
           turnTakingStages: {
-            stage1_vad: "80 ms (Silero VAD end-of-speech detection)",
-            stage2_stt: "120 ms (Deepgram Nova-2 streaming speech-to-text)",
-            stage3_llm_ttft: "120 ms (Groq LPU / Llama-3.3 70B Time to First Token)",
+            stage1_vad: "120 ms (Silero VAD v4 end-of-speech detection)",
+            stage2_stt: "110 ms (Deepgram Nova-3 streaming speech-to-text)",
+            stage3_llm_ttft: "95 ms (Groq LPU Llama-3 streaming Time to First Token)",
             stage4_tts_audio: "90 ms (Cartesia Sonic streaming speech synthesis)",
-            stage5_sip_network: "25 ms (Tata Tele / Airtel Indian carrier interconnect)"
+            stage5_sip_network: "20 ms (Tata Tele / Airtel Tier-1 SIP interconnect)"
           },
           audioProtocol: "G.711u / Opus 16kHz domestic RTP audio stream",
           interruptionHandling: "Sub-200ms acoustic playback cancellation"

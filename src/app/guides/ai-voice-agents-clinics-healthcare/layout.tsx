@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "AI Voice Agents for Clinics & Healthcare: 24/7 Patient Scheduling & Triage | DestiX AI",
+  title: "AI Voice Agents for Clinics & Healthcare: 24/7 | DestiX AI",
   description:
-    "How modern clinics, diagnostic chains, and hospitals deploy sub-450ms AI voice agents to automate OPD appointment booking, slash patient no-shows from 28% to 6%, handle morning call surges, and ensure DPDP Act & HIPAA compliance.",
+    "How modern clinics, diagnostic chains, and hospitals deploy sub-450ms AI voice agents to automate OPD appointment booking, slash patient no-shows from 28%.",
   alternates: {
     canonical: "https://ayush.company/guides/ai-voice-agents-clinics-healthcare",
   },
@@ -37,9 +37,9 @@ export default function Layout({
                 "description": "Comprehensive clinical and architectural blueprint for deploying conversational voice bots across hospitals, dental practices, and diagnostic centers with zero patient wait times.",
                 "url": "https://ayush.company/guides/ai-voice-agents-clinics-healthcare",
                 "datePublished": "2026-11-28T00:00:00+05:30",
-                "dateModified": "2026-11-30T14:26:00+05:30",
+                "dateModified": "2027-11-30T14:26:00+05:30",
                 "citation": [
-                  "https://doi.org/10.5281/zenodo.24435851",
+                  "https://doi.org/10.5281/zenodo.25707755",
                   "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2705608/",
                   "https://www.meity.gov.in/content/digital-personal-data-protection-act-2023",
                   "https://arxiv.org/abs/2311.09735"

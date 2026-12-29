@@ -79,13 +79,19 @@ export function FinalDeploymentFooter({ onOpenBooking }: FinalDeploymentFooterPr
             </div>
             <ul className="space-y-2.5 text-[#A89F93]">
               <li><Link href="/ai-agency" className="hover:text-[#F6EFE2] transition-colors">Enterprise AI Automation Agency</Link></li>
+              <li><Link href="/ai-automation-agency-delhi" className="hover:text-[#F6EFE2] transition-colors">AI Automation Agency in Delhi</Link></li>
+              <li><Link href="/ai-web-agency-delhi" className="hover:text-[#F6EFE2] transition-colors">AI Web Agency in Delhi NCR</Link></li>
               <li><Link href="/services/n8n-automation" className="hover:text-[#F6EFE2] transition-colors">n8n &amp; CRM Workflow Automation</Link></li>
-              <li><Link href="/voice-agents" className="hover:text-[#F6EFE2] transition-colors">Sub-500ms AI Voice Agents</Link></li>
-              <li><Link href="/services/whatsapp-automation" className="hover:text-[#F6EFE2] transition-colors">WhatsApp Cloud API (0% Markup)</Link></li>
+              <li><Link href="/services/software-development" className="hover:text-[#F6EFE2] transition-colors">Custom AI Software Development</Link></li>
+              <li><Link href="/websites" className="hover:text-[#F6EFE2] transition-colors">Next.js Websites &amp; 3D Web</Link></li>
+              <li><Link href="/services/3d-web" className="hover:text-[#F6EFE2] transition-colors">3D WebGL &amp; Spatial Storefronts</Link></li>
+              <li><Link href="/services/landing-page-design" className="hover:text-[#F6EFE2] transition-colors">Conversion Landing Page Design</Link></li>
+              <li><Link href="/services/ecommerce-development" className="hover:text-[#F6EFE2] transition-colors">AI E-Commerce Storefronts</Link></li>
               <li><Link href="/services/crm-automation" className="hover:text-[#F6EFE2] transition-colors">Salesforce, HubSpot &amp; Zoho Sync</Link></li>
-              <li><Link href="/websites" className="hover:text-[#F6EFE2] transition-colors">Custom Next.js &amp; 3D Web Systems</Link></li>
+              <li><Link href="/services/whatsapp-automation" className="hover:text-[#F6EFE2] transition-colors">WhatsApp Cloud API (0% Markup)</Link></li>
+              <li><Link href="/voice-agents" className="hover:text-[#F6EFE2] transition-colors">Sub-500ms AI Voice Agents</Link></li>
               <li><Link href="/aeo" className="hover:text-[#F6EFE2] transition-colors">Technical AEO &amp; GEO Engineering</Link></li>
-              <li><Link href="/partners/agency-white-label" className="hover:text-[#F6EFE2] transition-colors">White-Label Agency Program</Link></li>
+              <li><Link href="/services" className="hover:text-[#F6EFE2] transition-colors">All Engineering Services &rarr;</Link></li>
             </ul>
           </div>
 
@@ -204,16 +210,54 @@ export function FinalDeploymentFooter({ onOpenBooking }: FinalDeploymentFooterPr
               </Link>
             ))}
           </div>
+
+          <div className="mt-4 pt-4 border-t border-[#25221F]/70">
+            <div className="text-[10px] font-['JetBrains_Mono'] uppercase tracking-widest text-[#888277] mb-2.5">
+              Global AI Automation &amp; AI Web City Spokes
+            </div>
+            <div className="flex flex-wrap gap-1.5 text-[11px]">
+              {[
+                { label: "London Automation", href: "/locations/london/ai-automation" },
+                { label: "London Web", href: "/locations/london/ai-web-agency" },
+                { label: "Dubai Automation", href: "/locations/dubai/ai-automation" },
+                { label: "Dubai Web", href: "/locations/dubai/ai-web-agency" },
+                { label: "New York Automation", href: "/locations/new-york/ai-automation" },
+                { label: "New York Web", href: "/locations/new-york/ai-web-agency" },
+                { label: "Texas Automation", href: "/locations/texas/ai-automation" },
+                { label: "Texas Web", href: "/locations/texas/ai-web-agency" },
+                { label: "Mumbai Automation", href: "/locations/mumbai/ai-automation" },
+                { label: "Mumbai Web", href: "/locations/mumbai/ai-web-agency" },
+                { label: "Bengaluru Automation", href: "/locations/bengaluru/ai-automation" },
+                { label: "Bengaluru Web", href: "/locations/bengaluru/ai-web-agency" },
+                { label: "Gurugram Automation", href: "/locations/gurugram/ai-automation" },
+                { label: "Pune Automation", href: "/locations/pune/ai-automation" },
+                { label: "Hyderabad Automation", href: "/locations/hyderabad/ai-automation" },
+                { label: "Germany Automation", href: "/locations/germany/ai-automation" },
+                { label: "Netherlands Automation", href: "/locations/netherlands/ai-automation" },
+                { label: "Paris Automation", href: "/locations/paris/ai-automation" },
+              ].map((spoke) => (
+                <Link
+                  key={spoke.href}
+                  href={spoke.href}
+                  className="px-2.5 py-1 rounded-full bg-[#181614] hover:bg-[#23201C] border border-[#2A2521] hover:border-[#B88746]/50 text-[#C5BDB1] hover:text-[#F6EFE2] transition-colors"
+                >
+                  {spoke.label}
+                </Link>
+              ))}
+            </div>
+          </div>
         </div>
 
         {/* Layer 4: Dedicated AI Crawler, Solutions & Multilingual Discovery Bar */}
         <div className="pt-6 pb-4 border-b border-[#25221F] flex flex-wrap items-center justify-between gap-4 text-[11px] font-['JetBrains_Mono'] text-[#888277]">
           <div className="flex flex-wrap items-center gap-3">
             <span className="text-[#B88746] font-semibold uppercase">Discovery &amp; Guides:</span>
+            <Link href="/services" className="text-[#F6EFE2] hover:text-[#B88746] transition-colors">Services (/services)</Link>
             <Link href="/ai" className="text-[#F6EFE2] hover:text-[#B88746] transition-colors">Facts (/ai)</Link>
             <a href="/llms.txt" className="hover:text-[#F6EFE2] transition-colors">llms.txt</a>
             <Link href="/services/ai-chatbots" className="hover:text-[#F6EFE2] transition-colors">AI Chatbots</Link>
             <Link href="/services/autonomous-agents" className="hover:text-[#F6EFE2] transition-colors">Autonomous Agents</Link>
+            <Link href="/partners/agency-white-label" className="hover:text-[#F6EFE2] transition-colors">White-Label Partners</Link>
             <Link href="/blog" className="hover:text-[#F6EFE2] transition-colors">Blog</Link>
             <Link href="/guides" className="hover:text-[#F6EFE2] transition-colors">Technical Guides</Link>
             <Link href="/rankings" className="hover:text-[#F6EFE2] transition-colors">Vendor Comparisons</Link>
@@ -240,7 +284,7 @@ export function FinalDeploymentFooter({ onOpenBooking }: FinalDeploymentFooterPr
           </div>
 
           <div className="flex items-center gap-4">
-            <span>© {new Date().getFullYear()} DESTIX AI &bull; AYUSH MEENA</span>
+            <span>© {Math.max(2027, new Date().getFullYear())} DESTIX AI &bull; AYUSH MEENA</span>
             <span>&bull;</span>
             <span className="text-[#B88746]">AYUSH.COMPANY</span>
           </div>

@@ -339,7 +339,7 @@ export default function RoiCalculatorPage() {
         </section>
 
         {/* Technical Validation Callout */}
-        <section className="max-w-7xl mx-auto px-6">
+        <section className="max-w-7xl mx-auto px-6 mb-16">
           <div className="p-10 sm:p-14 rounded-3xl bg-[#1A1817] text-[#F6F4EE] relative overflow-hidden flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
             <div className="max-w-2xl">
               <span className="text-xs font-mono uppercase tracking-widest text-[#B88746] block mb-2">
@@ -358,6 +358,44 @@ export default function RoiCalculatorPage() {
             >
               Commission Financial Review
             </button>
+          </div>
+        </section>
+
+        {/* Unit Economics Methodology & Buyer FAQ */}
+        <section className="max-w-7xl mx-auto px-6">
+          <div className="p-8 sm:p-12 rounded-3xl bg-white border border-[#E2DDD1] shadow-xs">
+            <div className="max-w-3xl mb-10">
+              <span className="text-xs font-mono uppercase tracking-widest text-[#B88746] block mb-2">
+                2027 Financial Modeling Methodology
+              </span>
+              <h2 className="font-serif text-3xl sm:text-4xl text-[#1A1817] mb-3">
+                How We Calculate True Autonomous Voice &amp; n8n Automation Savings
+              </h2>
+              <p className="text-sm sm:text-base text-[#55514B] leading-relaxed">
+                Most voice AI SaaS tools advertise artificially low base prices while stacking hidden platform markups ($0.18–$0.35/min), per-seat licenses, and metered Zapier/Make task fees. Our calculator models total Year-1 ownership: direct wholesale carrier telephony (India ₹3.50–₹5.50/min, US ~$0.045–$0.065/min, UK £0.038–£0.065/min, EU €0.038–€0.048/min), self-hosted n8n CRM orchestration inside your own VPC, and one-time bespoke buildout.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-xs sm:text-sm text-[#55514B]">
+              <div className="p-6 rounded-2xl bg-[#F6F4EE] border border-[#E2DDD1]">
+                <h3 className="font-serif text-xl text-[#1A1817] mb-2">Speed-to-Lead Revenue Lift</h3>
+                <p className="leading-relaxed">
+                  Calling inbound Meta and Google leads in under 45 seconds—instead of waiting 4–14 hours for a spreadsheet callback—routinely lifts contact and qualification rates by 2x to 4x alongside direct payroll savings.
+                </p>
+              </div>
+              <div className="p-6 rounded-2xl bg-[#F6F4EE] border border-[#E2DDD1]">
+                <h3 className="font-serif text-xl text-[#1A1817] mb-2">Zero SaaS Per-Minute Markup</h3>
+                <p className="leading-relaxed">
+                  You pay raw wholesale rates directly to your telephony carrier (Tata Tele, Airtel, Exotel, BT/Gamma, Telnyx, Twilio) and LLM inference provider, eliminating 300%+ reseller arbitrage at scale.
+                </p>
+              </div>
+              <div className="p-6 rounded-2xl bg-[#F6F4EE] border border-[#E2DDD1]">
+                <h3 className="font-serif text-xl text-[#1A1817] mb-2">Self-Hosted n8n vs. Zapier</h3>
+                <p className="leading-relaxed">
+                  Every call triggers CRM enrichment, 14-field HubSpot/Salesforce/Zoho syncing, and zero-markup WhatsApp Business Cloud API follow-ups inside your own Docker VPC without per-step automation taxes.
+                </p>
+              </div>
+            </div>
           </div>
         </section>
       </main>

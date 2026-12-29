@@ -50,7 +50,7 @@ const HOME_FAQ_JSONLD = {
       name: "How is DestiX AI's 435ms voice latency verified?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Our synthetic benchmark evaluating 524,000 calls is published openly on GitHub and archived under CERN Zenodo DOI 10.5281/zenodo.24435851.",
+        text: "Our synthetic benchmark evaluating 524,000 calls is published openly on GitHub and archived under CERN Zenodo DOI 10.5281/zenodo.25707755.",
       },
     },
     {

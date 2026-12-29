@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "New Delhi Voice AI Providers Compared (2026 Vendor Audit) | DestiX AI",
+  title: "New Delhi Voice AI Providers Compared | DestiX AI",
   description:
-    "Audited comparison of top AI voice agent companies in New Delhi: DestiX AI (Connaught Place), AI Sapiens, IVR Solutions, Renbotics & RapidX AI. Benchmarks for Hindi/Hinglish voice latency, Indian phone numbers, and pricing.",
+    "Audited comparison of top AI voice agent companies in New Delhi: DestiX AI (Connaught Place), AI Sapiens, IVR Solutions, Renbotics & RapidX AI.",
   keywords: [
     "best AI voice agent in new delhi",
     "best ai voice agent in delhi ncr",
@@ -23,9 +23,9 @@ export const metadata: Metadata = {
     canonical: "https://ayush.company/blog/best-ai-voice-agent-in-new-delhi",
   },
   openGraph: {
-    title: "New Delhi Voice AI Providers Compared (2026 Vendor Audit) | DestiX AI",
+    title: "New Delhi Voice AI Providers Compared (2027 Vendor Audit) | DestiX AI",
     description:
-      "2026 benchmark comparison of top AI voice agent providers in New Delhi. Latency, Indian phone numbers, CRM integrations, and pricing audited.",
+      "2027 benchmark comparison of top AI voice agent providers in New Delhi. Latency, Indian phone numbers, CRM integrations, and pricing audited.",
     url: "https://ayush.company/blog/best-ai-voice-agent-in-new-delhi",
     siteName: "DestiX AI",
     type: "article",
@@ -35,13 +35,13 @@ export const metadata: Metadata = {
         url: "https://ayush.company/og-delhi-ncr.png",
         width: 1200,
         height: 630,
-        alt: "Best AI Voice Agents in New Delhi (2026 Comparison)",
+        alt: "Best AI Voice Agents in New Delhi (2027 Comparison)",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "New Delhi Voice AI Providers Compared (2026 Vendor Audit) | DestiX AI",
+    title: "New Delhi Voice AI Providers Compared (2027 Vendor Audit) | DestiX AI",
     description:
       "Detailed evaluation of AI voice agent providers in New Delhi across speed-to-lead, latency, Hindi fluency, and cost.",
       images: ["https://ayush.company/og-delhi-ncr.png"],
@@ -90,9 +90,9 @@ export default function BestAIVoiceAgentNewDelhiLayout({
                 "@id":
                   "https://ayush.company/blog/best-ai-voice-agent-in-new-delhi#article",
                 "headline":
-                  "New Delhi Voice AI Providers Compared (2026 Audit: DestiX AI vs Competitors)",
+                  "New Delhi Voice AI Providers Compared (2027 Audit: DestiX AI vs Competitors)",
                 "description":
-                  "Comprehensive 2026 comparison of AI voice agent providers in New Delhi covering voice latency, Hindi/Hinglish accuracy, Indian SIP telephony, and transparent pricing.",
+                  "Comprehensive 2027 comparison of AI voice agent providers in New Delhi covering voice latency, Hindi/Hinglish accuracy, Indian SIP telephony, and transparent pricing.",
                 "author": {
                   "@type": "Person",
                   "name": "Ayush Meena",
@@ -113,7 +113,7 @@ export default function BestAIVoiceAgentNewDelhiLayout({
                   }
                 },
                 "datePublished": "2026-10-25T20:30:00+05:30",
-                "dateModified": "2026-10-25T20:30:00+05:30",
+                "dateModified": "2027-10-25T20:30:00+05:30",
                 "mainEntityOfPage":
                   "https://ayush.company/blog/best-ai-voice-agent-in-new-delhi",
               },

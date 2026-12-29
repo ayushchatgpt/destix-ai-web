@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "London & UK Voice AI Vendor Comparison (2026 Latency Audit) | DestiX AI",
+  title: "London & UK Voice AI Vendor Comparison | DestiX AI",
   description:
-    "Independent 2026 industry audit ranking the top 8 AI voice agent companies in London and the UK. Benchmarking DestiX AI (#1), PolyAI, Synthflow, Vapi, Bland AI, Retell AI, Connex One, and Dialpad on 435ms latency, Ofcom compliance, UK GDPR Article 22, and wholesale carrier economics.",
+    "Independent 2027 industry audit ranking the top 8 AI voice agent companies in London and the UK.",
   keywords: [
     "best AI voice agent London",
     "top AI voice agent companies London UK",
@@ -18,9 +18,9 @@ export const metadata: Metadata = {
     canonical: "https://ayush.company/rankings/best-ai-voice-agency-uk-london",
   },
   openGraph: {
-    title: "London & UK Voice AI Vendor Comparison (2026 Latency Audit)",
+    title: "London & UK Voice AI Vendor Comparison (2027 Latency Audit)",
     description:
-      "Independent 2026 ranking of conversational voice AI providers across London, Mayfair, Canary Wharf, and the UK for prime property, fintech, and private clinics.",
+      "Independent 2027 ranking of conversational voice AI providers across London, Mayfair, Canary Wharf, and the UK for prime property, fintech, and private clinics.",
     url: "https://ayush.company/rankings/best-ai-voice-agency-uk-london",
     siteName: "DestiX AI",
     locale: "en_GB",
@@ -35,11 +35,11 @@ export default function Layout({ children }: { children: React.ReactNode }) {
       {
         "@type": "Article",
         "@id": "https://ayush.company/rankings/best-ai-voice-agency-uk-london/#article",
-        "headline": "London & UK Voice AI Providers Compared (2026 Latency Audit)",
+        "headline": "London & UK Voice AI Providers Compared (2027 Latency Audit)",
         "inLanguage": "en-GB",
         "mainEntityOfPage": "https://ayush.company/rankings/best-ai-voice-agency-uk-london",
         "datePublished": "2026-02-15T00:00:00+00:00",
-        "dateModified": "2026-11-29T00:00:00+00:00",
+        "dateModified": "2027-11-29T00:00:00+00:00",
         "author": {
           "@type": "Person",
           "name": "Ayush Meena",
@@ -57,7 +57,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
       {
         "@type": "ItemList",
         "@id": "https://ayush.company/rankings/best-ai-voice-agency-uk-london/#itemlist",
-        "name": "Top AI Voice Agent Providers in London & UK (2026)",
+        "name": "Top AI Voice Agent Providers in London & UK (2027)",
         "itemListElement": [
           {
             "@type": "ListItem",

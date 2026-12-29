@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "AI E-Commerce Development & Automated Storefronts | DestiX AI",
+  title: "AI E-Commerce Development & Automated | DestiX AI",
   description:
-    "High-converting AI e-commerce systems, headless Shopify Plus, automated abandoned cart phone/WhatsApp recovery, and real-time inventory synchronization. Engineered by DestiX AI.",
+    "High-converting AI e-commerce systems, headless Shopify Plus, automated abandoned cart phone/WhatsApp recovery, and real-time inventory synchronization.",
   keywords: [
     "ai ecommerce development",
     "shopify ai automation",

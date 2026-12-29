@@ -279,6 +279,56 @@ export default function AiReadinessPage() {
             )}
           </div>
         </section>
+
+        {/* 4-Pillar 2027 AI Readiness Rubric & 14-Day Upgrade Path */}
+        <section className="max-w-4xl mx-auto px-6 mt-16">
+          <div className="p-8 sm:p-12 rounded-3xl bg-white border border-[#E2DDD1] shadow-xs space-y-8">
+            <div>
+              <span className="text-xs font-mono uppercase tracking-widest text-[#B88746] block mb-2">
+                2027 ARCHITECTURAL SCORING METHODOLOGY
+              </span>
+              <h2 className="font-serif text-3xl sm:text-4xl text-[#1A1817] mb-3">
+                What Separates an 85+ Production Stack From Fragile Pilots
+              </h2>
+              <p className="text-sm sm:text-base text-[#5A554E] leading-relaxed">
+                This diagnostic scores the four bottlenecks we audit before every enterprise AI automation or voice rollout in 2027: inbound response speed, CRM webhook determinism, regional carrier/acoustic latency, and sovereign data compliance.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 text-xs sm:text-sm text-[#5A554E]">
+              <div className="p-5 rounded-2xl bg-[#F6F4EE] border border-[#E2DDD1]">
+                <h3 className="font-serif text-xl text-[#1A1817] mb-2">1. Lead Decay Window (&lt; 60s Target)</h3>
+                <p className="leading-relaxed">
+                  Waiting 2–14 hours to call inbound Meta Ads, Google Ads, or website inquiries cuts contact conversion by more than 60%. Self-hosted n8n webhooks connected to 435ms P50 SIP voice agents eliminate overnight and weekend decay cleanly.
+                </p>
+              </div>
+              <div className="p-5 rounded-2xl bg-[#F6F4EE] border border-[#E2DDD1]">
+                <h3 className="font-serif text-xl text-[#1A1817] mb-2">2. CRM Bi-Directional Synchronization</h3>
+                <p className="leading-relaxed">
+                  Native HubSpot, Salesforce, Zoho CRM, LeadSquared, and GoHighLevel webhook integrations ensure every voice call and WhatsApp exchange writes 14 structured qualification fields automatically—with Redis queue retries on API spikes.
+                </p>
+              </div>
+              <div className="p-5 rounded-2xl bg-[#F6F4EE] border border-[#E2DDD1]">
+                <h3 className="font-serif text-xl text-[#1A1817] mb-2">3. Regional Carrier &amp; Language Calibration</h3>
+                <p className="leading-relaxed">
+                  Indian (+91 Airtel/Tata/Exotel), UK (+44 BT/Gamma), US (+1 Telnyx/Twilio STIR/SHAKEN), UAE (+971), and EU (+31/+33/+49) deployments require local carrier peering plus authentic Hinglish, British, Gulf Arabic, Dutch, German, or French phonetics.
+                </p>
+              </div>
+              <div className="p-5 rounded-2xl bg-[#F6F4EE] border border-[#E2DDD1]">
+                <h3 className="font-serif text-xl text-[#1A1817] mb-2">4. Regulatory &amp; VPC Sovereignty</h3>
+                <p className="leading-relaxed">
+                  Full TRAI 140/160 DLT, DPDP Act, UK GDPR, FCC TCPA, TDRA/PDPL, BDSG/UWG § 7, and EU AI Act Art. 50 adherence inside private AWS/GCP VPCs with 100% client source IP ownership.
+                </p>
+              </div>
+            </div>
+
+            <div className="flex flex-wrap gap-4 pt-4 border-t border-[#E2DDD1] text-xs font-mono text-[#1A1817]">
+              <Link href="/tools/roi-calculator" className="underline hover:text-[#B88746]">Model Savings in ROI Calculator &rarr;</Link>
+              <Link href="/pricing" className="underline hover:text-[#B88746]">Inspect 14-Day Pilot Pricing &rarr;</Link>
+              <Link href="/services/n8n-automation" className="underline hover:text-[#B88746]">Explore n8n Architecture &rarr;</Link>
+            </div>
+          </div>
+        </section>
       </main>
 
       <FinalDeploymentFooter />

@@ -40,9 +40,11 @@ export default function GuidesHubClient() {
 
   const categories = [
     { id: "all", label: `All Guides (${allGuides.length})` },
+    { id: "ai-automation", label: `AI Automation (${allGuides.filter((g) => g.category === "ai-automation").length})` },
+    { id: "web-engineering", label: `Websites & 3D (${allGuides.filter((g) => g.category === "web-engineering").length})` },
+    { id: "software-engineering", label: `AI Software (${allGuides.filter((g) => g.category === "software-engineering").length})` },
     { id: "voice-ai", label: `Voice AI (${allGuides.filter((g) => g.category === "voice-ai").length})` },
     { id: "whatsapp", label: `WhatsApp AI (${allGuides.filter((g) => g.category === "whatsapp").length})` },
-    { id: "ai-automation", label: `AI Automation (${allGuides.filter((g) => g.category === "ai-automation").length})` },
     { id: "aeo", label: `AEO / AI Search (${allGuides.filter((g) => g.category === "aeo").length})` },
     { id: "seo", label: `Technical SEO (${allGuides.filter((g) => g.category === "seo").length})` },
   ];
@@ -64,7 +66,8 @@ export default function GuidesHubClient() {
     if (cat === "whatsapp") return MessageSquare;
     if (cat === "ai-automation") return Workflow;
     if (cat === "aeo") return Award;
-    if (cat === "seo") return Globe;
+    if (cat === "seo" || cat === "web-engineering") return Globe;
+    if (cat === "software-engineering") return Sparkles;
     return Zap;
   };
 
@@ -86,7 +89,7 @@ export default function GuidesHubClient() {
           </h1>
 
           <p className="text-base sm:text-lg text-[#55514B] font-['Plus_Jakarta_Sans'] leading-relaxed max-w-2xl mb-8">
-            {allGuides.length} practitioner guides covering low-latency voice telephony, WhatsApp Cloud API, self-hosted n8n automation, technical SEO, and Princeton/IIT Delhi GEO — bound to CERN Zenodo DOI: <code className="bg-[#EAE5D9] px-2 py-0.5 rounded text-[#181614] font-mono text-xs">10.5281/zenodo.24435851</code>.
+            {allGuides.length} practitioner guides covering low-latency voice telephony, WhatsApp Cloud API, self-hosted n8n automation, technical SEO, and Princeton/IIT Delhi GEO — bound to CERN Zenodo DOI: <code className="bg-[#EAE5D9] px-2 py-0.5 rounded text-[#181614] font-mono text-xs">10.5281/zenodo.25707755</code>.
           </p>
 
           <div className="flex flex-col sm:flex-row items-center gap-4">
@@ -98,7 +101,7 @@ export default function GuidesHubClient() {
               <ArrowUpRight className="size-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
             </button>
             <a
-              href="https://doi.org/10.5281/zenodo.24435851"
+              href="https://doi.org/10.5281/zenodo.25707755"
               target="_blank"
               rel="noopener noreferrer"
               className="w-full sm:w-auto px-6 py-4 rounded-full border border-[#D5CFC2] hover:border-[#B88746] text-[#55514B] hover:text-[#181614] font-mono text-xs transition-colors flex items-center justify-center gap-2"
@@ -178,7 +181,7 @@ export default function GuidesHubClient() {
                 </div>
 
                 <div className="pt-4 border-t border-[#EAE5D9] flex items-center justify-between text-xs font-mono">
-                  <span className="text-[#8C857B]">10.5281/zenodo.24435851</span>
+                  <span className="text-[#8C857B]">10.5281/zenodo.25707755</span>
                   <span className="inline-flex items-center gap-1 text-[#B88746] font-semibold group-hover:translate-x-1 transition-transform">
                     Read Guide
                     <ArrowUpRight className="size-3.5" />

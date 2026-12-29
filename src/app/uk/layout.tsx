@@ -35,7 +35,7 @@ export default function Layout({
       "@type": "Service",
       "@id": "https://ayush.company/uk#service",
       "name": "AI Voice Agents in the United Kingdom | DestiX AI",
-      "serviceType": "Autonomous AI Voice Telephony & Sovereign Conversational Systems",
+      "serviceType": "Enterprise AI Workflow Automation, Next.js Web Engineering, CRM Sync & Conversational Voice Systems",
       "url": "https://ayush.company/uk",
       "provider": {
         "@type": "Organization",
