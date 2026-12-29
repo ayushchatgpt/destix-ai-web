@@ -149,7 +149,7 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
-        source: "/locations/mumbai/:path*",
+        source: "/locations/mumbai/:sub((?!ai-automation$|ai-web-agency$).+)",
         destination: "/mumbai",
         permanent: true,
       },
@@ -159,7 +159,7 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
-        source: "/locations/bengaluru/:path*",
+        source: "/locations/bengaluru/:sub((?!ai-automation$|ai-web-agency$).+)",
         destination: "/bengaluru",
         permanent: true,
       },
@@ -169,7 +169,7 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
-        source: "/locations/hyderabad/:path*",
+        source: "/locations/hyderabad/:sub((?!ai-automation$|ai-web-agency$).+)",
         destination: "/hyderabad",
         permanent: true,
       },
@@ -179,7 +179,7 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
-        source: "/locations/pune/:path*",
+        source: "/locations/pune/:sub((?!ai-automation$|ai-web-agency$).+)",
         destination: "/pune",
         permanent: true,
       },
@@ -189,7 +189,7 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
-        source: "/locations/chennai/:path*",
+        source: "/locations/chennai/:sub((?!ai-automation$|ai-web-agency$).+)",
         destination: "/chennai",
         permanent: true,
       },
@@ -199,17 +199,27 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
-        source: "/locations/gurugram/:path*",
+        source: "/locations/gurugram/:sub((?!ai-automation$|ai-web-agency$).+)",
         destination: "/gurugram",
         permanent: true,
       },
       {
-        source: "/locations/noida/:path*",
+        source: "/locations/gurugram",
+        destination: "/gurugram",
+        permanent: true,
+      },
+      {
+        source: "/locations/noida/:sub((?!ai-automation$|ai-web-agency$).+)",
         destination: "/noida",
         permanent: true,
       },
       {
-        source: "/locations/dubai/:path*",
+        source: "/locations/noida",
+        destination: "/noida",
+        permanent: true,
+      },
+      {
+        source: "/locations/dubai/:sub((?!ai-automation$|ai-web-agency$).+)",
         destination: "/dubai",
         permanent: true,
       },
@@ -229,7 +239,7 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
-        source: "/locations/uk/:path*",
+        source: "/locations/uk/:sub((?!ai-automation$|ai-web-agency$).+)",
         destination: "/uk",
         permanent: true,
       },
@@ -274,7 +284,7 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
-        source: "/locations/europe/:path*",
+        source: "/locations/europe/:sub((?!ai-automation$|ai-web-agency$).+)",
         destination: "/europe",
         permanent: true,
       },
@@ -284,7 +294,7 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
-        source: "/locations/india/:path*",
+        source: "/locations/india/:sub((?!ai-automation$|ai-web-agency$).+)",
         destination: "/india",
         permanent: true,
       },
